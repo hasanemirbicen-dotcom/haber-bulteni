@@ -1,0 +1,87 @@
+{
+ "news": {
+  "kur": {
+   "usd_try": "≈50,79",
+   "eur_try": "≈55,63",
+   "tarih": "2026-11-27",
+   "kaynak": "Bloomberg HT – Piyasa özeti: 27 Kasım 2026 Borsa, Döviz, Altın ve Kripto piyasalarındaki son durum",
+   "url": "https://www.bloomberght.com/piyasa-ozeti-27-kasim-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3795975",
+   "not": "Cuma 18:30 serbest piyasa değerleri; TCMB 27 Kasım gösterge kuru: USD 50,6777 TL, EUR 55,5968 TL."
+  },
+  "items": [
+   {
+    "kategori": "Türkiye",
+    "baslik": "Erdoğan, Yunanistan Cumhurbaşkanı Tasulas ile İstanbul'da görüştü",
+    "ozet": "Cumhurbaşkanı Erdoğan, Dolmabahçe Çalışma Ofisi'nde Konstantinos Tasulas'ı kabul etti; yaklaşık 35 dakika süren görüşmede Ege'yi barış denizi yapma konusunda tereddütleri olmadığını, Ege ve Doğu Akdeniz'in istikrar ve refah havzası olması gerektiğini söyledi.",
+    "kaynak": "Yeni Şafak – Ege ve D. Akdeniz barış denizi olmalı",
+    "url": "https://www.yenisafak.com/gundem/ege-ve-d-akdeniz-baris-denizi-olmali-4877560"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "Bolu Yedigöller gezisinde kaybolan 10 kız çocuğu ve 3 görevli bulundu",
+    "ozet": "Kocaeli'deki çocuk evlerinde kalan 10 kız çocuğu ile görevlileri taşıyan minibüs, yaklaşık 10 saatlik aramanın ardından Düzce Yığılca'da çamura saplanmış hâlde bulundu; herkesin sağlık durumu iyi. Aile ve Sosyal Hizmetler Bakanı Göktaş teftiş başlatıldığını duyurdu.",
+    "kaynak": "Yeni Şafak – Yedigöller'de kaybolan 10 kız çocuğu bulundu",
+    "url": "https://www.yenisafak.com/gundem/yedigollerde-kaybolan-10-kiz-cocugu-bulundu-4877491"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "İçişleri Bakanı Çiftçi: Bu yıl 45 ülkeden 841 kişinin iadesi sağlandı",
+    "ozet": "Bakan Mustafa Çiftçi, 2026'da yurt dışına kaçan 841 kişinin 45 ülkeden Türkiye'ye iade edildiğini açıkladı; 2021-2025 ortalamasının 143 olduğunu belirtti.",
+    "kaynak": "Anadolu Ajansı – İçişleri Bakanı Çiftçi: Bu sene 841 kişinin, 45 ülkeden iadelerini sağladık",
+    "url": "https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftci-bu-sene-841-kisinin-45-ulkeden-iadelerini-sagladik/4141579"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Netanyahu, Eisenkot'a rotasyonda ilk başbakanlığı teklif etti",
+    "ozet": "Seçimde koalisyon çoğunluğunu kaybeden Netanyahu, ulusal birlik hükümeti için Gadi Eisenkot'un önce başbakan olmasını kabul edeceğini açıkladı; Eisenkot teklife olumlu yaklaşıp derhal müzakere çağrısı yaptı, Lapid ise teklifi reddetti.",
+    "kaynak": "The Washington Post – Netanyahu offers to let Gadi Eisenkot lead first in Israeli 'unity government'",
+    "url": "https://www.washingtonpost.com/world/2026/11/28/benjamin-netanyahu-offers-let-gadi-eisenkot-lead-first-unity-government/"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Gazze'de İsrail saldırısında iki Sınır Tanımayan Doktorlar çalışanı öldü",
+    "ozet": "MSF, Gazze şehrindeki kliniğine yapılan İsrail insansız hava aracı saldırısında iki silahsız bekçisinin öldüğünü açıkladı; İsrail ordusu kanıt sunmadan iki kişinin Hamas üyesi olduğunu öne sürdü. Saldırı ateşkese rağmen gerçekleşti.",
+    "kaynak": "The Washington Post – Israeli strike on Gaza kills 2 Doctors Without Borders staff, charity says",
+    "url": "https://www.washingtonpost.com/world/2026/11/28/israeli-strike-gaza-kills-2-doctors-without-borders-staff-charity-says/"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Uluslararası Deniz Hukuku Mahkemesi, Arjantin'in Falkland petrol projesini durdurma talebini reddetti",
+    "ozet": "Hamburg'daki mahkeme 18'e 3 oyla Sea Lion projesinde sondajın geçici olarak durdurulması talebini reddetti; Arjantin Devlet Başkanı Milei kararın son söz olmadığını söyledi.",
+    "kaynak": "Breitbart (AP) – Argentina Loses Bid to Halt Oil Drilling Off Nearby British Falkland Islands",
+    "url": "https://www.breitbart.com/europe/2026/11/28/argentina-loses-bid-to-halt-oil-drilling-off-nearby-british-falkland-islands/"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "SPK'dan 106 kişiye piyasa dolandırıcılığı suç duyurusu ve 55,3 milyon TL ceza",
+    "ozet": "SPK haftalık bülteninde beş şirketin paylarındaki işlemler nedeniyle 106 kişi hakkında suç duyurusu kararı aldı; 55,3 milyon lira idari para cezası ve çok sayıda işlem yasağı getirdi.",
+    "kaynak": "Diken – SPK 55,3 milyon liralık ceza kesti: İris Cibre dahil 106 kişiye suç duyurusu",
+    "url": "https://www.diken.com.tr/spk-553-milyon-liralik-ceza-kesti-iris-cibre-dahil-106-kisiye-suc-duyurusu/"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "Ekonomistler kasımda aylık yüzde 1,13 enflasyon bekliyor",
+    "ozet": "AA Finans anketine katılan 20 ekonomist, kasımda TÜFE'nin aylık yüzde 1,13 artmasını ve yıllık enflasyonun yüzde 29,77'den yüzde 30,10'a çıkmasını bekliyor; TÜİK verisi 3 Aralık'ta açıklanacak.",
+    "kaynak": "Anadolu Ajansı – AA Finans'ın kasım ayı Enflasyon Beklenti Anketi sonuçlandı",
+    "url": "https://www.aa.com.tr/tr/ekonomi/aa-finansin-kasim-ayi-enflasyon-beklenti-anketi-sonuclandi/4140463"
+   },
+   {
+    "kategori": "Bilim/Teknoloji",
+    "baslik": "Uganda'da Bundibugyo Ebola'sına karşı Afrika'nın ilk mRNA aşı denemesi başladı",
+    "ozet": "Uganda Virüs Araştırma Enstitüsü, Moderna'nın mRNA-1469 aşısının çocukları da kapsayan Faz 1 denemesini Entebbe'de başlattı; Bundibugyo türüne karşı henüz lisanslı bir aşı bulunmuyor.",
+    "kaynak": "Bernama – Uganda Launches Africa's 1st Trial Of mRNA Vaccine Against Bundibugyo Ebola",
+    "url": "https://www.bernama.com/en/world/news.php?id=2640639"
+   },
+   {
+    "kategori": "Bilim/Teknoloji",
+    "baslik": "Copernicus: Küresel sıcaklık ilk kez bir hafta boyunca 2°C eşiğinin üzerinde kaldı",
+    "ozet": "AB'nin Copernicus iklim servisi, 18-24 Kasım arasında küresel ortalama sıcaklığın sanayi öncesine göre 2°C'nin üzerinde seyrettiğini doğruladı; uzmanlar bunun Paris Anlaşması eşiğinin kalıcı olarak aşıldığı anlamına gelmediğini vurguladı.",
+    "kaynak": "Xinhua – Global temperatures stay over 2 degrees above pre-industrial levels for seven days",
+    "url": "https://english.news.cn/europe/20261127/859f14673dc34b58957fe7c295ce3a74/c.html"
+   }
+  ]
+ },
+ "istanbul": {
+  "items": []
+ }
+}

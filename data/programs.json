@@ -8,12 +8,12 @@
    "sehir": "München",
    "kategori": "Geomatik",
    "dil": "İngilizce",
-   "basvuru_donemi": "1 Ocak – 31 Mayıs 2027 (WS 2027/28, TUMonline; tüm belgeler süre içinde yüklenmeli)",
+   "basvuru_donemi": "1 Ocak – 31 Mayıs 2027 (WS 2027/28, TUMonline; resmi program sayfasında kış dönemi için 01.01. – 31.05. teyit edildi; tüm belgeler süre içinde yüklenmeli)",
    "son_tarih": "2027-05-31",
-   "harc": "AB dışı: şu an 6.000 €/dönem (üçüncü taraf kaynaklar); TUM, AB dışı yeni öğrenciler için WS 2027/28'den itibaren yüksek lisans harcını 4.600 € veya 6.800 €/dönem'e çıkarıyor (şu an 4.000/6.000 €) → muhtemelen 6.800 €/dönem + öğrenci birliği katkı payı",
+   "harc": "AB dışı: program sayfasında hâlâ 6.000 €/dönem yazıyor; TUM resmi harç sayfasına göre AB dışı yeni öğrenciler için WS 2027/28'den itibaren yüksek lisans harcı 4.600 € veya 6.800 €/dönem (eski 4.000/6.000 €) → muhtemelen 6.800 €/dönem + öğrenci birliği katkı payı. Harç muafiyet bursları (waiver) harca mahsup edilir",
    "belgeler": "İngilizce yeterlik belgesi (başvuru süresi içinde), yetenek değerlendirmesi (aptitude assessment), APS gerekmez, uni-assist gerekmez (TUMonline)",
    "url": "https://www.tum.de/en/studies/degree-programs/detail/espace-earth-oriented-space-science-and-technology-master-of-science-msc",
-   "son_kontrol": "2026-11-19"
+   "son_kontrol": "2026-11-29"
   },
   {
    "id": "tum-geodesy-geoinformation",
@@ -38,12 +38,12 @@
    "sehir": "München (dönemler Viyana, Dresden, Enschede'de)",
    "kategori": "Geomatik",
    "dil": "İngilizce",
-   "basvuru_donemi": "31 Mayıs 2027'ye kadar (WS 2027/28; başlangıç tarihi kaynaklarda 1 Ocak veya 1 Nisan olarak farklı geçiyor). Erasmus Mundus burs başvuruları daha erken olabilir",
+   "basvuru_donemi": "Kendi finansmanıyla başvuranlar: 31 Mayıs 2027'ye kadar (WS 2027/28, TUMonline). Erasmus Mundus bursu için önceki dönemlerde son tarih 15 Mart idi (TUM tanıtım belgesi) – 2027 tarihi henüz yayımlanmadı, cartographymaster.eu'dan teyit edin",
    "son_tarih": "2027-05-31",
    "harc": "TUM sayfasına göre bu programda üçüncü ülke öğrencilerinden WS 2027/28 dahil öğrenim ücreti alınmıyor; katkı payı ayrıca ödenir",
    "belgeler": "İngilizce yeterlik belgesi (düzey belirtilmemiş), TUMonline başvurusu (uni-assist ön kontrolü başvuru yerine geçmez), APS gerekmez",
    "url": "https://www.tum.de/en/studies/degree-programs/detail/cartography-master-of-science-msc",
-   "son_kontrol": "2026-11-19"
+   "son_kontrol": "2026-11-29"
   },
   {
    "id": "tum-lmgs",
@@ -98,12 +98,12 @@
    "sehir": "Bonn",
    "kategori": "Geomatik",
    "dil": "İngilizce",
-   "basvuru_donemi": "AB dışı: 3 Ocak – 31 Mayıs 2027 (yalnızca kış dönemi, WS 2027/28); AB: 31 Ağustos 2027'ye kadar",
+   "basvuru_donemi": "AB dışı: 3 Ocak – 31 Mayıs 2027 (yalnızca kış dönemi, WS 2027/28); AB: 3 Ocak – 31 Ağustos 2027",
    "son_tarih": "2027-05-31",
    "harc": "Öğrenim ücreti yok (NRW); yalnızca dönem katkı payı – tutar belirtilmemiş",
-   "belgeler": "Onaylı belge kopyaları + gerekiyorsa tercüme (süre içinde ulaşmalı), İngilizce belgesi (lisans tamamen İngilizce ise muaf), Bonn başvuru portalı; APS yalnızca Çin/Vietnam/Hindistan için – Türkiye için gerekmez",
+   "belgeler": "Onaylı belge kopyaları + gerekiyorsa tercüme (son tarihe kadar istenen biçimde ulaşmalı, yoksa başvuru değerlendirilmez), lisans diploması henüz yoksa diplomasız başvuru mümkün (Haziran 2027 mezuniyeti için önemli), İngilizce belgesi (lisans tamamen İngilizce ise muaf), Bonn başvuru portalı; APS yalnızca Çin/Vietnam/Hindistan için – Türkiye için gerekmez",
    "url": "https://www.gug.uni-bonn.de/en/master-ge/apply",
-   "son_kontrol": "2026-11-19"
+   "son_kontrol": "2026-11-29"
   },
   {
    "id": "hannover-geodesy-geoinformatics",
@@ -203,12 +203,12 @@
    "sehir": "Delft",
    "kategori": "Geomatik",
    "dil": "İngilizce",
-   "basvuru_donemi": "Ekim 2026 – 1 Nisan 2027, 23:59 CEST (Eylül 2027 başlangıç; kayan değerlendirme – erken başvuru önerilir)",
+   "basvuru_donemi": "Ekim 2026 – 1 Nisan 2027, 23:59 CEST (Eylül 2027 başlangıç; kayan değerlendirme – erken başvuru önerilir). Not: TU Delft genel takviminde bazı programlar için AB dışı son tarih 15 Ocak; Geomatics'in 1 Nisan grubunda olduğunu program sayfasından teyit edin",
    "son_tarih": "2027-04-01",
-   "harc": "2027/28 AB dışı kurumsal ücret henüz yayımlanmadı (2026/27 ~25.600 €/yıl, üçüncü taraf); TU Delft AB dışı için toplam yaşam+ücret maliyetini ~50.000 €/yıl olarak tahmin ediyor",
-   "belgeler": "İngilizce belgesi (IELTS/TOEFL puanı Belirtilmemiş - sayfayı kontrol edin), transkript, motivasyon; GRE Belirtilmemiş - sayfayı kontrol edin; APS gerekmez (Hollanda)",
+   "harc": "2027/28 AB dışı kurumsal ücret henüz yayımlanmadı (2026/27 ~25.633 €/yıl, üçüncü taraf; artış bekleniyor); TU Delft AB dışı için toplam yaşam+ücret maliyetini ~50.000 €/yıl olarak tahmin ediyor",
+   "belgeler": "İngilizce belgesi: IELTS Academic ≥7.0 (her bölüm ≥6.5; IELTS Online kabul edilmez) veya TOEFL iBT ≥100 (her bölüm ≥22; MyBest kabul edilmez) veya Cambridge C1 Advanced ≥185 – diğer belgeler 1 Nisan'a kadar yüklenirse dil belgesi 1 Temmuz'a kadar yüklenebilir; transkript, motivasyon; GRE Belirtilmemiş - sayfayı kontrol edin; APS gerekmez (Hollanda)",
    "url": "https://www.tudelft.nl/en/education/programmes/masters/gm/msc-geomatics/admission-and-application/non-dutch-bsc-degree",
-   "son_kontrol": "2026-11-19"
+   "son_kontrol": "2026-11-29"
   },
   {
    "id": "twente-itc-gseo",
@@ -569,6 +569,21 @@
    "belgeler": "Geomatik/ölçme lisans diploması, dil yeterliği (Almanca), uni-assist/HKA portalı – Belirtilmemiş - sayfayı kontrol edin",
    "url": "https://www.h-ka.de/bewerben-fuer-master/bewerben",
    "son_kontrol": "2026-11-28"
+  },
+  {
+   "id": "tum-transportation-systems",
+   "universite": "Technische Universität München (TUM)",
+   "program": "M.Sc. Transportation Systems",
+   "ulke": "Almanya",
+   "sehir": "München",
+   "kategori": "Ulaştırma",
+   "dil": "İngilizce (2. dönem sonuna kadar temel Almanca kanıtı istenebilir – üçüncü taraf)",
+   "basvuru_donemi": "1 Ocak – 31 Mayıs 2027 (WS 2027/28, Ekim başlangıç, TUMonline)",
+   "son_tarih": "2027-05-31",
+   "harc": "AB dışı: program belgesinde 6.000 €/dönem; TUM resmi harç sayfasına göre WS 2027/28'den itibaren AB dışı yeni öğrenciler için 4.600 € veya 6.800 €/dönem → muhtemelen 6.800 €/dönem + öğrenci birliği katkı payı",
+   "belgeler": "İngilizce yeterlik belgesi (üçüncü taraf: IELTS 6.5 / TOEFL iBT 88 – resmi sayfada tanınan sertifikaları kontrol edin), yetenek değerlendirmesi, TUMonline üzerinden belge yükleme; APS gerekmez",
+   "url": "https://www.tum.de/en/studies/degree-programs/detail/transportation-systems-master-of-science-msc",
+   "son_kontrol": "2026-11-29"
   }
  ]
 }

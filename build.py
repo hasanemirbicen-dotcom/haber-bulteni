@@ -162,23 +162,43 @@ def build(daily_path):
     programs = load(os.path.join(ROOT, "data/programs.json"), {"programs": []})["programs"]
     events_all = load(os.path.join(ROOT, "data/events.json"), {"events": []})["events"]
 
-    # Etkinlikler: yalnızca bugün ve sonrası
-    events = sorted([x for x in events_all if (x.get("tarih") or "") >= iso], key=lambda x: x["tarih"])
+    # Etkinlikler: yalnızca bugün ve sonrası; başvuru son tarihine (boşlar sonda), sonra tarihe göre
+    events = [x for x in events_all if (x.get("tarih") or "") >= iso
+              and not (x.get("basvuru_son") and x["basvuru_son"] < iso)]
+    events.sort(key=lambda x: (x.get("basvuru_son") is None, x.get("basvuru_son") or "", x.get("tarih") or ""))
 
     out = [f"""<header><h1>Günlük Bültenim</h1>
 <div class="meta">{e(tr_date(today))} · Son güncelleme: {now:%H:%M} (TSİ)</div></header>"""]
 
     # Fırsat Etkinlikleri
-    out.append('<section class="alert"><h2>🎯 Fırsat Etkinlikleri</h2>')
+    out.append('<section class="alert"><h2>🎯 Fırsat Etkinlikleri – Yurtdışı Öğrenci Etkinlikleri</h2>')
     if events:
         out.append("<ul>")
         for x in events:
             d = date.fromisoformat(x["tarih"])
             kalan = (d - today).days
             k = "Bugün!" if kalan == 0 else f"{kalan} gün kaldı"
+            chips = "".join(f'<span class="tag">{e(t)}</span> ' for t in (x.get("tur"), x.get("alan")) if t)
+            rows = []
+            if x.get("ucret"):
+                rows.append(f"<b>Ücret:</b> {e(x['ucret'])}")
+            if x.get("destek"):
+                rows.append(f"<b>Destek:</b> {e(x['destek'])}")
+            bas = ""
+            if x.get("basvuru_son"):
+                bd = date.fromisoformat(x["basvuru_son"])
+                bk = (bd - today).days
+                bas = f"<b>Son başvuru:</b> {e(tr_date(bd, False))} · " + ("Başvuru bugün son!" if bk == 0 else f"Başvuruya {bk} gün")
+                if bk <= 14:
+                    bas += ' <span class="badge soon">BAŞVURU YAKLAŞIYOR</span>'
+                rows.append(bas)
+            if x.get("kabul"):
+                rows.append(f"<b>Kabul/davet mektubu:</b> {e(x['kabul'])}")
+            det = "".join(f'<div class="why">{r}</div>' for r in rows)
             out.append(f"""<li><div class="when">{e(x.get('tarih_metin') or tr_date(d))} · {e(x.get('yer'))} · {k}</div>
+<div>{chips}</div>
 <div class="title"><a href="{e(x['url'])}" target="_blank" rel="noopener">{e(x['baslik'])}</a></div>
-<div class="why"><b>Neden önemli:</b> {e(x.get('neden_onemli'))}</div>
+{det}<div class="why"><b>Neden önemli:</b> {e(x.get('neden_onemli'))}</div>
 <div class="src">{e(x.get('kaynak'))}</div></li>""")
         out.append("</ul>")
     else:
