@@ -127,6 +127,22 @@
    "neden_onemli": "ISPRS'in iki yılda bir düzenlenen çalıştay haftası; fotogrametri, LiDAR ve uzaktan algılama çalışma gruplarıyla tanışmak için ideal. Kayıt açık, erken kayıt 15 Nisan 2027'ye kadar; öğrenci ücreti henüz doğrulanamadı.",
    "url": "https://www.gsw2027.pl/",
    "kaynak": "ISPRS / Polonya Fotogrametri ve Uzaktan Algılama Derneği"
+  },
+  {
+   "id": "earth-sensing-summer-school-2027",
+   "baslik": "Earth Sensing Summer School 2027 (Dolomitler)",
+   "tur": "Yaz/Kış Okulu",
+   "alan": "Uzaktan algılama, LiDAR/lazer tarama, İHA, Geomatik",
+   "tarih": "2027-09-26",
+   "tarih_metin": "26 Eylül – 2 Ekim 2027",
+   "yer": "San Vito di Cadore, İtalya",
+   "ucret": "750 € katkı payı (7 gün tam konaklama ve yemekler, eğitim, materyal ve sensörler dahil)",
+   "destek": "Konaklama ve tüm yemekler ücrete dahil",
+   "basvuru_son": "2027-03-07",
+   "kabul": "Motivasyon mektubu (en fazla 500 kelime), 1 sayfalık CV ve en fazla 2 sayfalık çalışma özetiyle başvurulur; seçim komisyonu 25 Mart 2027'de kabul kararlarını bildirir (ödeme son günü 10 Nisan 2027). Kabul sonrası vize için davet mektubu istenebilir.",
+   "neden_onemli": "Padova Üniversitesi CIRGEO'nun ISPRS WG III/6 bağlantılı okulunda mobil/karasal lazer tarayıcılar ve İHA sensörleriyle sahada veri toplanıyor; LiDAR ve fotogrametri ilgisine birebir uyuyor. Öncelik doktora öğrencilerinde olduğundan güçlü bir motivasyon mektubu önemli.",
+   "url": "https://www.cirgeo.unipd.it/est/earth-sensing-summer-school.html/index2027.html",
+   "kaynak": "CIRGEO – Padova Üniversitesi"
   }
  ]
 }

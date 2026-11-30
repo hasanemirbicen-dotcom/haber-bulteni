@@ -22,13 +22,13 @@
    "ulke": "Almanya",
    "sehir": "München",
    "kategori": "Geomatik",
-   "dil": "Almanca ve İngilizce (karma) – sayfayı kontrol edin",
-   "basvuru_donemi": "1 Nisan – 31 Mayıs 2027 (WS 2027/28, TUMonline)",
+   "dil": "İngilizce (TUM ED program sayfası)",
+   "basvuru_donemi": "1 Nisan – 31 Mayıs 2027 (WS 2027/28, TUMonline; TUM ED ve DAAD sayfalarında 01.04.–31.05. teyit edildi, yalnızca kış dönemi kabulü)",
    "son_tarih": "2027-05-31",
    "harc": "AB dışı: şu an 6.000 €/dönem (DAAD); TUM, AB dışı yeni öğrenciler için WS 2027/28'den itibaren yüksek lisans harcını 4.600 € veya 6.800 €/dönem'e çıkarıyor (şu an 4.000/6.000 €) + öğrenci birliği katkı payı",
    "belgeler": "Dil belgesi (Almanca/İngilizce – düzey belirtilmemiş), yetenek değerlendirmesi, APS gerekmez, uni-assist gerekmez (TUMonline)",
    "url": "https://www.tum.de/en/studies/degree-programs/detail/geodesy-and-geoinformation-master-of-science-msc",
-   "son_kontrol": "2026-11-19"
+   "son_kontrol": "2026-11-30"
   },
   {
    "id": "tum-cartography",
@@ -221,9 +221,9 @@
    "basvuru_donemi": "AB dışı: 1 Mayıs 2027'ye kadar (1 Eylül 2027 başlangıç); AB: 1 Temmuz 2027",
    "son_tarih": "2027-05-01",
    "harc": "AB dışı kurumsal ücret: 2027/28 için 22.320 €/yıl (UT 'yüksek tarife' master listesi; 2026/27: 21.700 €)",
-   "belgeler": "İngilizce belgesi (puan Belirtilmemiş - sayfayı kontrol edin), transkript; ITC Early Bird ve GEM Erasmus Mundus burs fırsatları; APS gerekmez",
+   "belgeler": "İngilizce belgesi (puan Belirtilmemiş - sayfayı kontrol edin), transkript; ITC Excellence Scholarship (son başvuru 1 Mart 2027), ITC Early Bird ve GEM Erasmus Mundus burs fırsatları; APS gerekmez; İngilizce sınav tarihi başvuru son gününden önce olmalı",
    "url": "https://www.utwente.nl/en/itc/education/admission/",
-   "son_kontrol": "2026-11-19"
+   "son_kontrol": "2026-11-30"
   },
   {
    "id": "twente-spatial-engineering",
@@ -268,7 +268,7 @@
    "harc": "AB dışı: ~25.306 €/yıl (üçüncü taraf; resmi ücret tablosunu kontrol edin)",
    "belgeler": "İngilizce belgesi (puan Belirtilmemiş - sayfayı kontrol edin), transkript, motivasyon; başvuru ücreti ~100 € (doğrulanmadı); APS gerekmez",
    "url": "https://www.uu.nl/en/masters/geographical-information-management-and-applications-gima/application-and-admission/degree-from-a-non-dutch-university",
-   "son_kontrol": "2026-11-19"
+   "son_kontrol": "2026-11-30"
   },
   {
    "id": "tum-management-technology",
