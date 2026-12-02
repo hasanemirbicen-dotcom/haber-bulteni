@@ -143,6 +143,38 @@
    "neden_onemli": "Padova Üniversitesi CIRGEO'nun ISPRS WG III/6 bağlantılı okulunda mobil/karasal lazer tarayıcılar ve İHA sensörleriyle sahada veri toplanıyor; LiDAR ve fotogrametri ilgisine birebir uyuyor. Öncelik doktora öğrencilerinde olduğundan güçlü bir motivasyon mektubu önemli.",
    "url": "https://www.cirgeo.unipd.it/est/earth-sensing-summer-school.html/index2027.html",
    "kaynak": "CIRGEO – Padova Üniversitesi"
+  },
+  {
+   "id": "tudelft-just-city-summer-school-2027",
+   "baslik": "TU Delft Yaz Okulu: Planning and Design for the Just City 2027",
+   "tur": "Yaz/Kış Okulu",
+   "alan": "Kentsel planlama, akıllı/sürdürülebilir şehirler, çevre",
+   "tarih": "2027-06-21",
+   "tarih_metin": "21 Haziran – 2 Temmuz 2027",
+   "yer": "Delft, Hollanda",
+   "ucret": null,
+   "destek": "2027 ücreti henüz açıklanmadı; 2026 baskısında katılım ücreti 600 € idi ve sınırlı sayıda burs verildi (2027 için teyit edilmedi).",
+   "basvuru_son": "2027-01-31",
+   "kabul": null,
+   "neden_onemli": "Planlamacı, tasarımcı ve çevre teknolojisi öğrencilerini bir araya getiren iki haftalık yüz yüze okul; akıllı ve adil şehir konusunda disiplinler arası deneyim ve Hollanda'daki yüksek lisans hedefi için bağlantı sağlar.",
+   "url": "https://summerschooltudelft.org/",
+   "kaynak": "TU Delft – Centre for the Just City"
+  },
+  {
+   "id": "antwerp-sustainable-city-summer-school-2027",
+   "baslik": "Antwerp Summer University: The Sustainable City 2027",
+   "tur": "Yaz/Kış Okulu",
+   "alan": "Sürdürülebilir şehirler, kentsel dönüşüm, iklim",
+   "tarih": "2027-06-28",
+   "tarih_metin": "28 Haziran – 2 Temmuz 2027",
+   "yer": "Anvers, Belçika",
+   "ucret": null,
+   "destek": "2027 ücreti henüz açıklanmadı; 2026'da normal ücret 450 € idi. Üniversitenin burs ve indirimli ücret sayfası var.",
+   "basvuru_son": "2027-05-13",
+   "kabul": "Vize gereken adayların başvurusunu 11 Mart 2027'den önce yapması öneriliyor (vize süreci 3 ay sürebiliyor); başvurular henüz açılmadı.",
+   "neden_onemli": "Şehirlerin nasıl sürdürülebilir hâle geldiğini ele alan bir haftalık Avrupa yaz okulu; vize gereken öğrenciler için önceden planlanmış takvimi var.",
+   "url": "https://www.uantwerpen.be/en/summer-winter-schools/the-sustainable-city",
+   "kaynak": "University of Antwerp"
   }
  ]
 }
