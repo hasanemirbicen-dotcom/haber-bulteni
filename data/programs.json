@@ -113,12 +113,12 @@
    "sehir": "Hannover",
    "kategori": "Geomatik",
    "dil": "Büyük ölçüde İngilizce",
-   "basvuru_donemi": "AB dışı: SS 2027 için 15 Ekim – 30 Kasım 2026 (Studieren in Niedersachsen), WS 2027/28 için 31 Mayıs 2027; uni-assist VPD gerekli",
-   "son_tarih": "2026-11-30",
+   "basvuru_donemi": "SS 2027 dönemi (30 Kasım 2026) kapandı. WS 2027/28 için resmi program sayfasına göre AB dışı: 15 Nisan – 31 Mayıs; AB: 1 Haziran – 15 Temmuz. uni-assist VPD gerekli; üniversite VPD'yi son tarihten en az 8 hafta önce uni-assist'e göndermeyi öneriyor",
+   "son_tarih": "2027-05-31",
    "harc": "Öğrenim ücreti yok (Aşağı Saksonya); dönem katkı payı – tutar belirtilmemiş",
    "belgeler": "uni-assist VPD zorunlu, AB dışı için Almanca C1 veya İngilizce C1 (üçüncü taraf: Expatrio), jeodezi/geoinformatik veya yakın alanda lisans, APS gerekmez",
    "url": "https://www.uni-hannover.de/en/studium/studienangebot/info/studiengang/detail/geodesy-and-geoinformatics/",
-   "son_kontrol": "2026-11-27"
+   "son_kontrol": "2026-12-03"
   },
   {
    "id": "tuberlin-geodesy-geoinformation",
@@ -248,12 +248,12 @@
    "sehir": "Wageningen",
    "kategori": "Geomatik",
    "dil": "İngilizce",
-   "basvuru_donemi": "Eylül 2027 başvuruları henüz açılmadı. 1 Aralık 2026: burs değerlendirmesi için eksiksiz başvuru tarihi; Şubat 2027 başlayan AB dışı öğrenciler için ödeme ve belge yükleme son günü de 1 Aralık. Önceki döngüde AB dışı başvuru son tarihi 15 Nisan'dı (StudyinNL)",
-   "son_tarih": "2026-12-01",
+   "basvuru_donemi": "1 Aralık 2026 burs (Excellence) için eksiksiz başvuru tarihi geçti. Eylül 2027 için AB dışı son başvuru muhtemelen 15 Nisan 2027 (üçüncü taraf kaynaklar; önceki döngüde 15 Nisan 2026) – resmi sayfadan teyit edin",
+   "son_tarih": "2027-04-15",
    "harc": "AB dışı: 2026/27 için 21.900 €/yıl (StudyinNL); 2027/28 Belirtilmemiş - sayfayı kontrol edin",
    "belgeler": "Studielink + Osiris; en az iki alanda ≥6 AKTS (CBS, uzaktan algılama, programlama); İngilizce puanı Belirtilmemiş - sayfayı kontrol edin; APS gerekmez",
    "url": "https://www.wur.nl/en/education-programmes/master/msc-programmes/msc-geo-information-science/application-and-admission.htm",
-   "son_kontrol": "2026-11-27"
+   "son_kontrol": "2026-12-03"
   },
   {
    "id": "uu-gima",

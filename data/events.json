@@ -175,6 +175,38 @@
    "neden_onemli": "Şehirlerin nasıl sürdürülebilir hâle geldiğini ele alan bir haftalık Avrupa yaz okulu; vize gereken öğrenciler için önceden planlanmış takvimi var.",
    "url": "https://www.uantwerpen.be/en/summer-winter-schools/the-sustainable-city",
    "kaynak": "University of Antwerp"
+  },
+  {
+   "id": "uli-hines-student-competition-europe-2027",
+   "baslik": "ULI Hines Student Competition Europe 2027",
+   "tur": "Yarışma",
+   "alan": "Kentsel tasarım, arazi kullanımı, sürdürülebilir kentsel dönüşüm",
+   "tarih": "2027-04-20",
+   "tarih_metin": "1. tur başvurusu 1 Şubat 2027; 2. tur video 25 Şubat 2027; yüz yüze final 20 Nisan 2027 (Londra)",
+   "yer": "Londra, Birleşik Krallık",
+   "ucret": null,
+   "destek": "Finalistlere bir yıllık ULI üyeliği ve 7–9 Haziran 2027 ULI Europe Conference (Amsterdam) için indirimli katılım",
+   "basvuru_son": "2027-02-01",
+   "kabul": "Dört kişilik multidisipliner takımlar; takım durumu Mart 2027 ortasında bildiriliyor. Yarışma 'herhangi bir Avrupa eğitim kurumundan' öğrencilere açık – İTÜ öğrencilerinin uygunluğunu organizatörle teyit edin.",
+   "neden_onemli": "İnşaat, geomatik ve planlama öğrencilerinin birlikte gerçek bir kentsel alan için tasarım ve finansman önerisi hazırladığı prestijli bir yarışma; Londra'daki final vize için resmî davet niteliği taşır.",
+   "url": "https://europe.uli.org/programmes/awards-and-competitions/ulihinesstudentcompetition/",
+   "kaynak": "Urban Land Institute Europe & Hines"
+  },
+  {
+   "id": "fib-conceptual-design-symposium-2027-lecco",
+   "baslik": "International fib Symposium on Conceptual Design of Structures 2027",
+   "tur": "Konferans",
+   "alan": "Betonarme, yapı tasarımı, kavramsal tasarım",
+   "tarih": "2027-09-06",
+   "tarih_metin": "6–8 Eylül 2027",
+   "yer": "Lecco, İtalya (Politecnico di Milano – Lecco Kampüsü)",
+   "ucret": "Doktora öğrencileri ve 36 yaş altı: 200 € (erken kayıt, 15 Haziran 2027'ye kadar), sonrasında 250 €",
+   "destek": null,
+   "basvuru_son": "2027-06-15",
+   "kabul": "Kayıt ConfTool üzerinden; dinleyici olarak katılım için kayıt sonrası davet/katılım belgesi organizatörden istenebilir (bildiri özeti son tarihi Ekim 2026'da geçti). basvuru_son = erken kayıt son günü.",
+   "neden_onemli": "fib ve Politecnico di Milano'nun beton yapıların kavramsal tasarımı üzerine sempozyumu; genç katılımcı ücretiyle beton/yapı ilgisine doğrudan uyuyor.",
+   "url": "https://2027.fib-conceptualdesign.org/registration/",
+   "kaynak": "fib – International Federation for Structural Concrete & Politecnico di Milano"
   }
  ]
 }
