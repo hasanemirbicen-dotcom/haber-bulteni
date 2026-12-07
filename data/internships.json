@@ -1,5 +1,5 @@
 {
- "son_tarama": "2026-12-04",
+ "son_tarama": "2026-12-07",
  "internships": [
   {
    "id": "iskur-ulusal-staj-2027",
@@ -16,7 +16,7 @@
    "kaynak": "Milli Gazete / İŞKUR",
    "url": "https://ulusalstajprogrami.iskur.gov.tr",
    "eklendi": "2026-11-24",
-   "dogrulandi": "2026-12-04"
+   "dogrulandi": "2026-12-07"
   },
   {
    "id": "cimsa-global-build-on-plus-2027",
@@ -29,11 +29,11 @@
    "neden": "Çimento üreticisi; LC3 / kalsine kil tez konun ve Münih (TUM) bağlantın için çok uygun bir şirket. Not: ilanda inşaat mühendisliği bölüm listesinde yok; Ar-Ge / kalite ilgini ön yazıda vurgulayarak başvurmayı deneyebilirsin.",
    "gereksinimler": "4. sınıf lisans veya yüksek lisans öğrencisi, iyi İngilizce.",
    "son_tarih": "2026-12-04",
-   "durum": "Açık",
+   "durum": "Kapandı",
    "kaynak": "Youthall",
    "url": "https://www.youthall.com/en/cimsa/global-build-on-plus-internship-program_16/",
    "eklendi": "2026-11-24",
-   "dogrulandi": "2026-12-04"
+   "dogrulandi": "2026-12-07"
   },
   {
    "id": "tylin-turkey-tunneling-intern",
@@ -50,7 +50,7 @@
    "kaynak": "LinkedIn (Clera üzerinden)",
    "url": "https://www.getclera.com/jobs/global-infrastructure/tunneling-engineer-internship",
    "eklendi": "2026-11-24",
-   "dogrulandi": "2026-12-04"
+   "dogrulandi": "2026-12-07"
   },
   {
    "id": "alumil-nextgen-istanbul",
@@ -67,7 +67,7 @@
    "kaynak": "Workable / Glassdoor",
    "url": "https://jobs.workable.com/view/ecb6f7a8-2dd2-4a1b-81f4-2e832a1c0ff8",
    "eklendi": "2026-11-24",
-   "dogrulandi": "2026-12-04"
+   "dogrulandi": "2026-12-07"
   },
   {
    "id": "cimko-gencimko-yaz-2027",
@@ -101,7 +101,7 @@
    "kaynak": "Youthall",
    "url": "https://www.youthall.com/tr/Akcansa",
    "eklendi": "2026-11-24",
-   "dogrulandi": "2026-12-04"
+   "dogrulandi": "2026-12-07"
   },
   {
    "id": "yapi-merkezi-digital-baret",
@@ -152,7 +152,24 @@
    "kaynak": "Youthall",
    "url": "https://www.youthall.com/tr/cimsa/cimsa-colab-undergraduate-project-mentorship-program_17",
    "eklendi": "2026-12-01",
-   "dogrulandi": "2026-12-04"
+   "dogrulandi": "2026-12-07"
+  },
+  {
+   "id": "cimko-gencimko-bahar-2027",
+   "baslik": "GENÇimko Bahar Dönemi Staj Programı (Şubat–Mayıs 2027)",
+   "sirket": "ÇİMKO",
+   "sehir": "Kahramanmaraş (Narlı), Adıyaman, Bartın fabrikaları ve hazır beton tesisleri; ofisten",
+   "tur": "Uzun dönem (Şubat–Mayıs 2027, haftada 5 gün)",
+   "cv": "Construction Materials",
+   "uygunluk": "Orta",
+   "neden": "Çimento fabrikaları ve hazır beton tesislerinde sahada üretim/kalite deneyimi; LC3 çimento tezinle doğrudan ilişkili. Haftada 5 gün tesiste çalışma ve İstanbul dışında kalma gerektirdiği için ders yüküne göre değerlendirmelisin.",
+   "gereksinimler": "4. sınıf öğrencisi, GNO 2,80 üzeri, iyi İngilizce, sigortanın okul tarafından karşılanması, staj lokasyonunda ikamet edebilmek.",
+   "son_tarih": "2026-12-31",
+   "durum": "Açık",
+   "kaynak": "Youthall",
+   "url": "https://www.youthall.com/en/cimkocimento/gencimko-bahar-donem-staj-programi_3/",
+   "eklendi": "2026-12-07",
+   "dogrulandi": "2026-12-07"
   }
  ]
 }
