@@ -1,0 +1,128 @@
+{
+ "news": {
+  "kur": {
+   "usd_try": "≈51,05",
+   "eur_try": "≈55,44",
+   "tarih": "2026-12-08",
+   "kaynak": "Tiko Para – Piyasalarda gün sonu: Dolar, Euro ve Altın kaç TL oldu? (08 Aralık 2026)",
+   "url": "https://tikopara.com.tr/piyasalarda-gun-sonu-dolar-euro-ve-altin-kac-tl-oldu-08-aralik-2026/5240",
+   "not": "8 Aralık 18:15 gün sonu verisi; TCMB gösterge satış kurları dolar 51,02 TL, euro 55,35 TL."
+  },
+  "items": [
+   {
+    "kategori": "Türkiye",
+    "baslik": "İBB soruşturmasında kripto para operasyonu: Genel Sekreter Volkan Demir gözaltında",
+    "ozet": "İstanbul Cumhuriyet Başsavcılığı'nın İBB'ye yönelik yolsuzluk soruşturmasında 32 kişi hakkında gözaltı kararı verildi, aralarında İBB Genel Sekreteri Volkan Demir'in de bulunduğu 20 kişi gözaltına alındı. Savcılık, suçtan elde edildiği öne sürülen gelirlerin bir kısmının kripto para platformları üzerinden yurt dışına aktarıldığını iddia ediyor.",
+    "kaynak": "Hürriyet – İBB'ye yönelik 'yolsuzluk' soruşturmasında kripto para operasyonu: 20 kişi gözaltına alındı",
+    "url": "https://www.hurriyet.com.tr/gundem/ibbye-yonelik-yolsuzluk-sorusturmasinda-kripto-para-operasyonu-20-kisi-gozaltina-alindi-43405814"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "Kar ve buzlanma nedeniyle birçok ilde okullar tatil edildi",
+    "ozet": "Yoğun kar yağışı ve buzlanma nedeniyle Erzurum, Erzincan, Ardahan, Ağrı, Kars, Kayseri ve Düzce başta olmak üzere çok sayıda il ve ilçede 8 Aralık'ta eğitime ara verildi. İstanbul'da ise okullar açık kaldı.",
+    "kaynak": "NTV – Eğitime kar molası: Valilikler tatil kararlarını duyurdu",
+    "url": "https://www.ntv.com.tr/turkiye/galeri-bircok-il-ve-ilcede-egitime-kar-engeli-1754400"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "Anayasa Mahkemesi yeni başkanını bugün seçiyor",
+    "ozet": "AYM Başkanı Kadir Özkaya'nın 12 yıllık üyelik süresi 22 Aralık'ta dolacağı için yeni başkan seçimi 9 Aralık saat 10.00'da yapılacak. Başkan seçilmek için 15 üyeden en az 8'inin oyu gerekiyor.",
+    "kaynak": "Karar – AYM'de başkanlık seçimi 9 Aralık'ta yapılacak",
+    "url": "https://www.karar.com/guncel-haberler/aymde-baskanlik-secimi-9-aralikta-yapilacak-2087101"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Almanya'da AfD ilk kez bir eyalet hükümetinin başına geçti",
+    "ozet": "Aşırı sağcı AfD'nin adayı Ulrich Siegmund, Saksonya-Anhalt eyalet meclisinde ikinci turda 44 oyla eyalet başbakanı seçildi. Bu, İkinci Dünya Savaşı'ndan bu yana bir Alman eyaletinin başına aşırı sağcı bir ismin geçtiği ilk durum.",
+    "kaynak": "Jewish Telegraphic Agency – Far-right AfD leader sworn in as premier of Germany's Saxony-Anhalt",
+    "url": "https://www.jta.org/2026/12/08/global/far-right-afd-leader-sworn-in-as-premier-of-germanys-saxony-anhalt"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "ABD borsaları Fed kararı öncesi toparlandı",
+    "ozet": "Wall Street'te yazılım hisselerinin öncülüğünde Dow, S&P 500 ve Nasdaq yükselişle kapandı. Yatırımcıların gözü, çarşamba günü açıklanacak Fed faiz kararındaydı.",
+    "kaynak": "Yahoo Finance – Stock market today: Dow, S&P 500, Nasdaq rebound as software stocks climb, with Fed in focus",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "Dolar 51 TL'nin üzerinde kalmaya devam ediyor",
+    "ozet": "Dolar/TL 8 Aralık'ı yüzde 0,08 artışla yaklaşık 51,05 TL'den, euro/TL ise 55,44 TL civarından tamamladı.",
+    "kaynak": "Tiko Para – Piyasalarda gün sonu: Dolar, Euro ve Altın kaç TL oldu? (08 Aralık 2026)",
+    "url": "https://tikopara.com.tr/piyasalarda-gun-sonu-dolar-euro-ve-altin-kac-tl-oldu-08-aralik-2026/5240"
+   },
+   {
+    "kategori": "Bilim/Teknoloji",
+    "baslik": "NASA uzay havası görevi için Rocket Lab ve Impulse Space'i seçti",
+    "ozet": "NASA, yeniden tasarlanan Geospace Dynamics Constellation (GDC) görevi için Rocket Lab ve Impulse Space'i ilk tedarikçiler olarak açıkladı. Çok alçak Dünya yörüngesinde uzay havasını ölçecek ilk uydunun 2027 sonundan önce fırlatılması beklenmiyor.",
+    "kaynak": "Interesting Engineering – NASA backs first all-electric Photon spacecraft to study space weather",
+    "url": "https://interestingengineering.com/space/rocket-lab-nasa-all-electric-photon-space-weather-mission"
+   },
+   {
+    "kategori": "Bilim/Teknoloji",
+    "baslik": "Roman Uzay Teleskobu'ndan Karina Bulutsusu görüntüsü",
+    "ozet": "NASA'nın günün astronomi fotoğrafı (APOD) olarak paylaştığı yeni görüntü, Nancy Grace Roman Uzay Teleskobu'nun gözünden Karina Bulutsusu Kompleksi'ni gösteriyor.",
+    "kaynak": "NASA Science – APOD: 2026 December 8 - Carina Nebula Complex from Roman Space Telescope",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/"
+   }
+  ]
+ },
+ "istanbul": {
+  "items": [
+   {
+    "tur": "Tiyatro",
+    "baslik": "İnziva",
+    "aciklama": "Muammer Karaca Tiyatrosu'nun repertuvarındaki 'İnziva' oyunu bu akşam Beyoğlu'nda sahnede.",
+    "saat": "20:30",
+    "mekan": "Muammer Karaca Tiyatrosu, Beyoğlu",
+    "ucret": "329–987 TL",
+    "url": "https://oazis.app/tr/event/inziva-istanbul"
+   },
+   {
+    "tur": "Tiyatro",
+    "baslik": "Tartuffe (İBB Şehir Tiyatroları)",
+    "aciklama": "Molière'in ikiyüzlülüğü hicveden klasik komedisi Şehir Tiyatroları'nın Ümraniye Sahnesi'nde oynanıyor.",
+    "saat": "20:00",
+    "mekan": "Ümraniye Sahnesi, Ümraniye",
+    "ucret": null,
+    "url": "https://oazis.app/tr/event/tartuffe-istanbul-2026-12-09"
+   },
+   {
+    "tur": "Tiyatro",
+    "baslik": "Son Yalan",
+    "aciklama": "Bakırköy Oda Tiyatrosu'nda akşamüstü seansında sahnelenen oyun.",
+    "saat": "18:00",
+    "mekan": "Bakırköy Oda Tiyatrosu, Bakırköy",
+    "ucret": null,
+    "url": "https://oazis.app/tr/event/son-yalan-istanbul-2026-12-09"
+   },
+   {
+    "tur": "Atölye",
+    "baslik": "Mozaik Ayna Atölyesi",
+    "aciklama": "Kendi mozaik aynanızı tasarlayıp yaptığınız, malzemelerin sağlandığı akşam atölyesi.",
+    "saat": "19:30",
+    "mekan": "Ankaworkshop, Kadıköy",
+    "ucret": "800 TL",
+    "url": "https://oazis.app/tr/event/mozaik-ayna-atolyesi-istanbul-2026-12-09"
+   },
+   {
+    "tur": "Sergi",
+    "baslik": "Frank Bowling: Yaratım ve Yıkım",
+    "aciklama": "Britanyalı ressam Frank Bowling'in soyut resimlerini Francis Bacon ve Victor Willing'in müdahalesiyle bir araya getiren sergi 31 Ocak 2027'ye kadar açık.",
+    "saat": null,
+    "mekan": "Pera Müzesi, Beyoğlu",
+    "ucret": null,
+    "url": "https://www.sanatinoykusu.com/gorulecek-sergiler/"
+   },
+   {
+    "tur": "Sergi",
+    "baslik": "Akıp Giden Şehir",
+    "aciklama": "İstanbul Modern koleksiyonundan seçilmiş eserleri güncel sanat üretimleriyle buluşturan, şehir temalı sergi (27 Haziran 2027'ye kadar).",
+    "saat": null,
+    "mekan": "İstanbul Modern, Beyoğlu",
+    "ucret": null,
+    "url": "https://www.oggusto.com/sanat/sergi/istanbul-sergileri"
+   }
+  ]
+ }
+}
