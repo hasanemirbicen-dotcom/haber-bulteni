@@ -1,5 +1,5 @@
 {
- "son_tarama": "2026-12-07",
+ "son_tarama": "2026-12-10",
  "internships": [
   {
    "id": "iskur-ulusal-staj-2027",
@@ -16,7 +16,7 @@
    "kaynak": "Milli Gazete / İŞKUR",
    "url": "https://ulusalstajprogrami.iskur.gov.tr",
    "eklendi": "2026-11-24",
-   "dogrulandi": "2026-12-07"
+   "dogrulandi": "2026-12-10"
   },
   {
    "id": "cimsa-global-build-on-plus-2027",
@@ -50,7 +50,7 @@
    "kaynak": "LinkedIn (Clera üzerinden)",
    "url": "https://www.getclera.com/jobs/global-infrastructure/tunneling-engineer-internship",
    "eklendi": "2026-11-24",
-   "dogrulandi": "2026-12-07"
+   "dogrulandi": "2026-12-10"
   },
   {
    "id": "alumil-nextgen-istanbul",
@@ -67,7 +67,7 @@
    "kaynak": "Workable / Glassdoor",
    "url": "https://jobs.workable.com/view/ecb6f7a8-2dd2-4a1b-81f4-2e832a1c0ff8",
    "eklendi": "2026-11-24",
-   "dogrulandi": "2026-12-07"
+   "dogrulandi": "2026-12-10"
   },
   {
    "id": "cimko-gencimko-yaz-2027",
@@ -84,7 +84,7 @@
    "kaynak": "Youthall",
    "url": "https://www.youthall.com/tr/yetenek-programlari/cimko-gencimko-yaz-staj-programi",
    "eklendi": "2026-11-24",
-   "dogrulandi": "2026-12-04"
+   "dogrulandi": "2026-12-10"
   },
   {
    "id": "akcansa-uzun-donem-insaat",
@@ -101,7 +101,7 @@
    "kaynak": "Youthall",
    "url": "https://www.youthall.com/tr/Akcansa",
    "eklendi": "2026-11-24",
-   "dogrulandi": "2026-12-07"
+   "dogrulandi": "2026-12-10"
   },
   {
    "id": "yapi-merkezi-digital-baret",
@@ -135,7 +135,7 @@
    "kaynak": "Youthall",
    "url": "https://www.youthall.com/en/talent-programs/cimsa-build-on-yaz-staj-programi",
    "eklendi": "2026-11-28",
-   "dogrulandi": "2026-12-01"
+   "dogrulandi": "2026-12-10"
   },
   {
    "id": "cimsa-colab-proje-mentorluk",
@@ -152,7 +152,7 @@
    "kaynak": "Youthall",
    "url": "https://www.youthall.com/tr/cimsa/cimsa-colab-undergraduate-project-mentorship-program_17",
    "eklendi": "2026-12-01",
-   "dogrulandi": "2026-12-07"
+   "dogrulandi": "2026-12-10"
   },
   {
    "id": "cimko-gencimko-bahar-2027",
@@ -167,9 +167,26 @@
    "son_tarih": "2026-12-31",
    "durum": "Açık",
    "kaynak": "Youthall",
-   "url": "https://www.youthall.com/en/cimkocimento/gencimko-bahar-donem-staj-programi_3/",
+   "url": "https://www.youthall.com/en/cimkocimento/gencimko-bahar-donemi-staj-programi_3/",
    "eklendi": "2026-12-07",
-   "dogrulandi": "2026-12-07"
+   "dogrulandi": "2026-12-10"
+  },
+  {
+   "id": "ic-holding-ic-kusagi-staj-2027",
+   "baslik": "IC Kuşağı Staj Programı (yaz stajı)",
+   "sirket": "IC Holding (IC İçtaş dahil grup şirketleri)",
+   "sehir": "İstanbul, ofisten",
+   "tur": "Yaz stajı 2027 (zorunlu staj)",
+   "cv": "Construction Management",
+   "uygunluk": "Orta",
+   "neden": "İnşaat, altyapı ve enerji alanında faaliyet gösteren büyük bir holdingin staj programı; şantiye/teknik ofis ve proje yönetimi CV'ne uygun olabilir. Bölüm belirtilmemiş, yerleştirme yetkinliğe göre yapılıyor.",
+   "gereksinimler": "3. veya 4. sınıf üniversite öğrencisi, zorunlu staj. Başvuru dönemi Mayıs (geçen yıl son tarih 31 Mayıs idi).",
+   "son_tarih": null,
+   "durum": "Henüz açılmadı",
+   "kaynak": "Youthall",
+   "url": "https://www.youthall.com/en/talent-programs/ic-holding-ic-kusagi-staj-programi",
+   "eklendi": "2026-12-10",
+   "dogrulandi": "2026-12-10"
   }
  ]
 }
