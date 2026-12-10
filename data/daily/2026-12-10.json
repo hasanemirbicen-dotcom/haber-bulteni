@@ -1,0 +1,160 @@
+{
+ "news": {
+  "kur": {
+   "usd_try": "≈51,07",
+   "eur_try": "≈55,62",
+   "tarih": "2026-12-09",
+   "kaynak": "Bloomberg HT – Piyasa özeti: 9 Aralık 2026 Borsa, Döviz, Altın ve Kripto piyasalarındaki son durum",
+   "url": "https://www.bloomberght.com/piyasa-ozeti-9-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797162",
+   "not": "9 Aralık 18:30 itibarıyla serbest piyasa alış kurları (USD/TRY 51,0710; EUR/TRY 55,6166). Aynı gün BIST 100 %1,38 yükselişle 10.812 puandan kapandı."
+  },
+  "items": [
+   {
+    "kategori": "Türkiye",
+    "baslik": "Anayasa Mahkemesi'nin yeni başkanı Muhterem İnce oldu",
+    "ozet": "Kadir Özkaya'nın görev süresinin 22 Aralık'ta dolması nedeniyle AYM Genel Kurulu'nda yapılan seçimde Muhterem İnce 9 oyla salt çoğunluğu sağlayarak 4 yıllığına başkan seçildi. Diğer aday Yusuf Şevki Hakyemez 3 oy aldı, 3 oy geçersiz sayıldı.",
+    "kaynak": "Anadolu Ajansı – Anayasa Mahkemesi Başkanlığına Muhterem İnce seçildi",
+    "url": "https://aa.com.tr/tr/gundem/anayasa-mahkemesi-baskanligina-muhterem-ince-secildi/4152656"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "2027 asgari ücreti için ilk toplantı işçi tarafı olmadan yapıldı",
+    "ozet": "Asgari Ücret Tespit Komisyonu, Çalışma ve Sosyal Güvenlik Bakanlığı'nda ilk toplantısını yaptı; komisyonun yapısının değiştirilmesini isteyen TÜRK-İŞ bu yıl da masaya oturmadı. Bakan Vedat Işıkhan, çalışanların beklentileri ile işverenlerin koşullarını gözeten bir ücret hedeflediklerini söyledi.",
+    "kaynak": "Cumhuriyet – Asgari Ücret Tespit Komisyonu ilk toplantısı sona erdi: İşçi tarafı masada yok",
+    "url": "https://www.cumhuriyet.com.tr/ekonomi/asgari-ucret-tespit-komisyonu-ilk-toplantisi-sona-erdi-isci-tarafi-masada-yok-2563350"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "Bekir Bozdağ'ın vefatına ilişkin paylaşımlar için 69 hesaba erişim engeli",
+    "ozet": "Bakırköy Cumhuriyet Başsavcılığı, 8 Aralık'ta hayatını kaybeden eski Adalet Bakanı Bekir Bozdağ hakkındaki sosyal medya paylaşımlarına \"kişinin hatırasına hakaret\" ve \"halkı yanıltıcı bilgiyi alenen yayma\" suçlarından resen soruşturma başlattı. 69 hesaba erişim engeli getirildi.",
+    "kaynak": "NTV – Bekir Bozdağ'ın vefatına ilişkin paylaşım yapan 69 sosyal medya hesabına erişim engeli",
+    "url": "https://www.ntv.com.tr/gundem/bekir-bozdagin-vefatina-iliskin-paylasim-yapan-69-sosyal-medya-hesabina-erisim-engeli-1754738"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "Fed faizi 25 baz puan artırdı, Trump indirim çağrısı yaptı",
+    "ozet": "ABD Merkez Bankası yılın son toplantısında politika faizini %4-4,25 aralığına yükselterek yılın ikinci artırımını yaptı; Fed Başkanı Kevin Warsh enflasyonun hâlâ \"çok yüksek\" olduğunu söyledi. Trump ise kararın ardından faizlerin düşürülmesi çağrısını yineledi.",
+    "kaynak": "NTV – Fed kritik faiz kararını açıkladı, Trump indirim çağrısı yaptı",
+    "url": "https://www.ntv.com.tr/ntvpara/fed-kritik-faiz-kararini-acikladi-1754742"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "İsrail'de Eisenkot hükümeti için güvenoyu tarihi belli oldu",
+    "ozet": "İsrail Meclis Başkanı Matan Kahana, Gadi Eisenkot'un kurduğu ve Netanyahu dönemini sona erdirecek koalisyon hükümeti için güvenoyu oylaması ve yemin töreninin 10 Aralık'ta yapılacağını duyurdu.",
+    "kaynak": "NTV – İsrail'de Eisenkot hükümeti için güven oylaması yarın yapılacak",
+    "url": "https://www.ntv.com.tr/dunya/israilde-eisenkot-hukumeti-icin-guven-oylamasi-yarin-yapilacak-1754705"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "İran doğal gaz sıkıntısı nedeniyle kamu kurumlarını bir günlüğüne kapattı",
+    "ozet": "İran, savaşın enerji arzında yol açtığı sıkıntı ve ciddi doğal gaz açığı uyarıları üzerine yakıt tasarrufu için bir günlük resmi tatil ilan etti; devlet daireleri kapandı, okul ve üniversiteler uzaktan eğitime geçti.",
+    "kaynak": "NTV – Doğal gaz sıkıntısı çeken İran, yakıt tasarrufu için kamu kurumlarını kapattı",
+    "url": "https://www.ntv.com.tr/dunya/dogal-gaz-sikintisi-ceken-iran-yakit-tasarrufu-icin-kamu-kurumlarini-kapatti-1754712"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Almanya ordusunu yeniden yapılandırıyor: 150 yeni birlik",
+    "ozet": "Almanya Savunma Bakanı Boris Pistorius, 2029'a kadar 150 yeni askeri birlik kurulacağını ve üniformalı personel kadrosunun 230 bine çıkarılmasının hedeflendiğini açıkladı. İlk aşamada 5 yeni askeri tesis kurulacak.",
+    "kaynak": "NTV – Almanya'dan dev askeri hamle: 150 yeni birlik, 5 yeni tesis",
+    "url": "https://www.ntv.com.tr/dunya/almanyadan-dev-askeri-hamle-150-yeni-birlik-5-yeni-tesis-1754734"
+   },
+   {
+    "kategori": "Bilim/Teknoloji",
+    "baslik": "Samsung'dan 14,5 milyar dolarlık veri merkezi soğutma satın alması",
+    "ozet": "Samsung Electronics, ABD merkezli veri merkezi soğutma şirketi Modexus Solutions'ı yaklaşık 14,5 milyar dolara satın alacağını duyurdu. Anlaşma, bir Güney Kore şirketinin bugüne kadarki en büyük yurt dışı satın alması olacak.",
+    "kaynak": "NTV – Tarihin en büyüğü. Samsung'dan 14,5 milyar dolarlık veri merkezi adımı",
+    "url": "https://www.ntv.com.tr/teknoloji/tarihin-en-buyugu-samsungdan-145-milyar-dolarlik-veri-merkezi-adimi-1754692"
+   },
+   {
+    "kategori": "Bilim/Teknoloji",
+    "baslik": "Siber Güvenlik Başkanlığı kritik açık nedeniyle ülke genelinde tarama başlattı",
+    "ozet": "Başkanlık, Microsoft .NET Framework üzerinde çalışan ASP.NET uygulamalarını etkileyen \"NemesIIS\" (CVE-2026-142748) açığı nedeniyle tarama başlattığını duyurdu ve kurumları acil güncelleme yapmaya çağırdı.",
+    "kaynak": "NTV – Siber Güvenlik Başkanlığı'ndan kritik uyarı: Ülke genelinde tarama başlatıldı",
+    "url": "https://www.ntv.com.tr/turkiye/siber-guvenlik-baskanligindan-kritik-uyari-ulke-genelinde-tarama-baslatildi-1754743"
+   },
+   {
+    "kategori": "Bilim/Teknoloji",
+    "baslik": "OpenAI, ChatGPT'nin enerji ve su tüketimini açıkladı",
+    "ozet": "OpenAI'ın 9 Aralık'ta yayımladığı ilk kapsamlı rapora göre ortalama bir ChatGPT sorgusu 2,9 watt-saat elektrik ve veri merkezinde yaklaşık 1 mililitre su harcıyor; elektrik üretimi aşamasında buna 11 mililitre su ekleniyor.",
+    "kaynak": "NTV – OpenAI, ChatGPT'nin elektrik ve su tüketimini açıkladı",
+    "url": "https://www.ntv.com.tr/dunya/openai-chatgptnin-elektrik-ve-su-tuketimini-acikladi-1754773"
+   }
+  ]
+ },
+ "istanbul": {
+  "items": [
+   {
+    "tur": "Sergi",
+    "baslik": "Arşivden çıktı: Türkiye’de Sanayi Mimarlığı",
+    "aciklama": "Sümerbank fabrikalarından özel sermaye tesislerine, Cumhuriyet dönemi sanayi yapılarının mimarlık ve mühendislik hikâyesini Salt Araştırma arşivlerinden aktaran sunum.",
+    "saat": "11:00–19:00",
+    "mekan": "Salt Galata, Karaköy",
+    "ucret": "Ücretsiz",
+    "url": "https://saltonline.org/tr/arsivden-cikti-turkiye-de-sanayi-mimarligi-3109"
+   },
+   {
+    "tur": "Sergi",
+    "baslik": "İşi Olmayan Giremez",
+    "aciklama": "Fabrikadan lojistik ağlarına, üretim mekânlarının ve emeğin kentteki dönüşümünü farklı ölçeklerde ele alan grup sergisi.",
+    "saat": "11:00–19:00",
+    "mekan": "Salt Galata, Karaköy",
+    "ucret": "Ücretsiz",
+    "url": "https://saltonline.org/tr/sergi-isi-olmayan-giremez-3107"
+   },
+   {
+    "tur": "Seminer",
+    "baslik": "Bir Özgürlük Problemi: Resmin Tuttuğu Açıklık",
+    "aciklama": "Akbank Sanat Felsefe Seminerleri kapsamında Maya Mandalinci, Kant’tan Heidegger’e sanat ve özgürlük ilişkisini tartışıyor (kontenjan dolmuş görünüyor).",
+    "saat": "18:30",
+    "mekan": "Minerva Han, Karaköy",
+    "ucret": "Ücretsiz (kayıtlı)",
+    "url": "https://www.akbanksanat.com/etkinlik/bir-ozgurluk-problemi-resmin-tuttugu-aciklik-10-12-26"
+   },
+   {
+    "tur": "Sergi",
+    "baslik": "Frank Bowling: Yaratım ve Yıkım",
+    "aciklama": "Frank Bowling’in yapıtlarını Francis Bacon ve Victor Willing’in eserleriyle buluşturan, soyutlama ile figürasyon arasındaki gerilimi inceleyen sergi.",
+    "saat": "10:00–19:00",
+    "mekan": "Pera Müzesi, Beyoğlu",
+    "ucret": "450 TL (indirimli 250 TL)",
+    "url": "https://www.peramuzesi.org.tr/sergi/frank-bowling-yaratim-ve-yikim/1323"
+   },
+   {
+    "tur": "Tiyatro",
+    "baslik": "Düş Payı",
+    "aciklama": "Sait Faik ile Orhan Kemal’i Marmara Kliniği’nden Burgazada’ya uzanan masalsı bir gece yolculuğunda buluşturan oyun.",
+    "saat": "20:30",
+    "mekan": "Zorlu PSM Turkcell Platinum Sahnesi, Beşiktaş",
+    "ucret": "888–2.553 TL",
+    "url": "https://www.zorlupsm.com/etkinlikler/dus-payi?p=408c7f64-90fe-4911-8100-e53119cde7ec"
+   },
+   {
+    "tur": "Konser",
+    "baslik": "Meat The Beetles (The Beatles Experience)",
+    "aciklama": "Türkiye’nin ilk The Beatles tribute grubu, Beatles klasiklerini orijinal sound’a yakın yorumlarla sahneye taşıyor.",
+    "saat": "21:00",
+    "mekan": "%100 Studio, Zorlu PSM, Beşiktaş",
+    "ucret": "650 TL",
+    "url": "https://www.zorlupsm.com/etkinlikler/meat-the-beetles-the-beatles-experience?p=8a973aa8-88bf-490e-8a8e-c934cfd47d07"
+   },
+   {
+    "tur": "Parti",
+    "baslik": "Dear New Year: Ayhan Keser",
+    "aciklama": "Dear New Year Vol.2 kapsamında DJ Ayhan Keser funky, disco ve house setiyle Vestel Amfi’de (Zorlu PSM uygulamasından rezervasyon).",
+    "saat": "20:00",
+    "mekan": "Vestel Amfi, Zorlu PSM, Beşiktaş",
+    "ucret": "Ücretsiz",
+    "url": "https://www.zorlupsm.com/etkinlikler/dear-new-year-ayhan-keser?p=985e156d-78d7-4a26-95c7-2958c018c3fe"
+   },
+   {
+    "tur": "Söyleşi",
+    "baslik": "Deniz Gökkan ve Cem Yarmuş ile Reels Kaydırma Etkinliği",
+    "aciklama": "Üniversite öğrencilerine (18–25 yaş) yönelik, sosyal medya akışlarını algoritma analizleriyle birlikte inceleyen PSM Genç buluşması.",
+    "saat": "20:00",
+    "mekan": "PSM Genç, Zorlu PSM, Beşiktaş",
+    "ucret": "Ücretsiz",
+    "url": "https://www.zorlupsm.com/etkinlikler/deniz-gokkan-ve-cem-yarmus-ile-reels-kaydirma-etkinligi?p=aa8b9422-d2f7-4729-b73b-6d5b1ebdbb8e"
+   }
+  ]
+ }
+}

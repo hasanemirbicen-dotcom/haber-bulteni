@@ -207,6 +207,38 @@
    "neden_onemli": "fib ve Politecnico di Milano'nun beton yapıların kavramsal tasarımı üzerine sempozyumu; genç katılımcı ücretiyle beton/yapı ilgisine doğrudan uyuyor.",
    "url": "https://2027.fib-conceptualdesign.org/registration/",
    "kaynak": "fib – International Federation for Structural Concrete & Politecnico di Milano"
+  },
+  {
+   "id": "fib-2027-ai-engineering-workflow-challenge",
+   "baslik": "fib Symposium 2027 – AI Engineering Workflow Challenge",
+   "tur": "Yarışma",
+   "alan": "Yapı mühendisliği, betonarme, altyapı yönetimi, yapay zekâ",
+   "tarih": "2027-06-09",
+   "tarih_metin": "Konsept teslimi 28 Şubat 2027; finalist sunumları ve ödüller 9 Haziran 2027 (fib Sempozyumu 7–9 Haziran 2027)",
+   "yer": "Dresden, Almanya",
+   "ucret": null,
+   "destek": "İlk üç ekibe sertifika, para ödülü ve ortak yayına katkı daveti verilir. Seyahat desteği belirtilmemiş.",
+   "basvuru_son": "2027-02-28",
+   "kabul": "En fazla 5 kişilik ekipler 4 sayfalık konsept önerisini ConfTool üzerinden gönderir. 31 Mart 2027'de en fazla 5 finalist ekip bildirilir ve sempozyuma davet edilir. Vize için davet mektubu, sempozyuma kayıt olup ücreti ödedikten sonra office@fib-2027.org adresinden isteniyor.",
+   "neden_onemli": "Yapı ve altyapı mühendisliğinde yapay zekâ destekli iş akışlarını konu alan, öğrencilere açık bir fib yarışması. Finale kalan ekip, beton yapılar alanının önemli uluslararası buluşmalarından biri olan fib Sempozyumu'nda sunum yapar.",
+   "url": "https://www.fib-2027.org/competitions",
+   "kaynak": "fib / TU Dresden Institute of Concrete Structures & TUDIAS"
+  },
+  {
+   "id": "geneva-quantum-hackathon-2027",
+   "baslik": "Geneva Quantum Hackathon 2027 (CERN & UNOSAT – Uzay ve Yer Gözlemi)",
+   "tur": "Hackathon",
+   "alan": "Yer gözlemi, uzaktan algılama, kuantum teknolojileri, sürdürülebilir kalkınma",
+   "tarih": "2027-06-25",
+   "tarih_metin": "25–27 Haziran 2027",
+   "yer": "Cenevre, İsviçre (CERN IdeaSquare)",
+   "ucret": null,
+   "destek": null,
+   "basvuru_son": null,
+   "kabul": "Başvuru ayrıntıları henüz yayımlanmadı (sayfada \"More details on applying will be published soon\" yazıyor). Davet mektubu bilgisi yok.",
+   "neden_onemli": "CERN ve BM uydu merkezi UNOSAT'ın düzenlediği, dünyanın her yerinden öğrencileri bir araya getiren bir hafta sonu hackathonu. Bu yılın odağı yer gözlemi dahil uzay uygulamaları. Kuantum deneyimi gerekmiyor ve online ön eğitim veriliyor; uzaktan algılamayla ilgilenen bir geomatik öğrencisi için CERN'de ağ kurma fırsatı.",
+   "url": "https://indico.cern.ch/event/1749971/overview",
+   "kaynak": "CERN IdeaSquare & UNOSAT"
   }
  ]
 }

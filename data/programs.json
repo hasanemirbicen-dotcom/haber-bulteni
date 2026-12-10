@@ -58,7 +58,7 @@
    "harc": "Programa özel tutar doğrulanamadı; TUM genel kuralı: AB dışı 4.000/6.000 €/dönem, TUM, AB dışı yeni öğrenciler için WS 2027/28'den itibaren yüksek lisans harcını 4.600 € veya 6.800 €/dönem'e çıkarıyor (şu an 4.000/6.000 €)",
    "belgeler": "İngilizce yeterlik belgesi (düzey belirtilmemiş), yetenek değerlendirmesi, APS gerekmez, uni-assist gerekmez (TUMonline)",
    "url": "https://www.tum.de/en/studies/degree-programs/detail/land-management-and-geospatial-science-master-of-science-msc",
-   "son_kontrol": "2026-11-19"
+   "son_kontrol": "2026-12-10"
   },
   {
    "id": "stuttgart-gem",
@@ -143,12 +143,12 @@
    "sehir": "Dresden",
    "kategori": "Geomatik",
    "dil": "Almanca",
-   "basvuru_donemi": "Belirtilmemiş - sayfayı kontrol edin (üçüncü taraf: AB dışı WS için 1 Nisan – 15 Temmuz; kış veya yaz döneminde başlanabilir)",
-   "son_tarih": null,
+   "basvuru_donemi": "AB dışı (Nicht-EU): kış dönemi için 1 Nisan – 15 Temmuz 2027 (resmi TU Dresden program sayfasında teyit edildi); program kış veya yaz döneminde başlanabilir, zulassungsfrei",
+   "son_tarih": "2027-07-15",
    "harc": "Öğrenim ücreti yok (Saksonya); dönem katkı payı – tutar belirtilmemiş",
    "belgeler": "Almanca dil belgesi (DSH/TestDaF – düzey belirtilmemiş), uni-assist (son tarihten en az 1 ay önce), APS gerekmez",
    "url": "https://tu-dresden.de/sins/ma-geod",
-   "son_kontrol": "2026-11-19"
+   "son_kontrol": "2026-12-10"
   },
   {
    "id": "muenster-geoinformatics",
@@ -173,12 +173,12 @@
    "sehir": "Stuttgart",
    "kategori": "Geomatik",
    "dil": "İngilizce",
-   "basvuru_donemi": "AB dışı: 15 Nisan 2027'ye kadar (WS 2027/28); AB: 15 Temmuz. DAAD burslu başvurular için son tarih 15 Ekim 2026 (geçti)",
-   "son_tarih": "2027-04-15",
+   "basvuru_donemi": "Kendi finansmanıyla başvuru (AB dışı + AB) 5 Kasım 2026'da açıldı, son tarih 28 Şubat 2027 (resmi sayfada güncellendi; önceki 15 Nisan bilgisi geçersiz); AB vatandaşları için ikinci blok 15 Temmuz 2027. DAAD burslu başvuru son tarihi 15 Ekim 2026 (geçti)",
+   "son_tarih": "2027-02-28",
    "harc": "AB dışı: 1.500 €/dönem (Baden-Württemberg; HFT'ye özel tutar sayfada doğrulanamadı) + katkı payı",
    "belgeler": "İngilizce belgesi (puan belirtilmemiş), kabul ve seçim yönetmeliğine göre belgeler, APS gerekmez",
    "url": "https://www.hft-stuttgart.com/geomatics/master-photogrammetry-and-geoinformatics",
-   "son_kontrol": "2026-11-19"
+   "son_kontrol": "2026-12-10"
   },
   {
    "id": "wuerzburg-eagle",
@@ -238,7 +238,7 @@
    "harc": "AB dışı: 2027/28 için 22.320 €/yıl (Spatial Systems & Society factsheet'i; 2026/27: 21.700 €)",
    "belgeler": "İngilizce belgesi (puan Belirtilmemiş - sayfayı kontrol edin), transkript, motivasyon; APS gerekmez",
    "url": "https://www.utwente.nl/en/education/master/programmes/spatial-engineering/content-of-this-masters/factsheet",
-   "son_kontrol": "2026-11-19"
+   "son_kontrol": "2026-12-10"
   },
   {
    "id": "wur-geo-information-science",
