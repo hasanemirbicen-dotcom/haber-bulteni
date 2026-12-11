@@ -4,3 +4,18 @@
 - `build.py` içindeki `render_internships()` fonksiyonu, Fırsat Etkinlikleri kutusunun hemen altında "Staj İlanları – İnşaat Mühendisliği" bölümünü `data/internships.json` dosyasından üretir. Bu bölümü ve fonksiyon çağrısını silme veya kaldırma.
 - `data/internships.json` dosyası 3 günde bir çalışan ayrı bir staj tarama göreviyle güncellenir. Günlük bülten görevi bu dosyayı değiştirmez.
 - Commit etmeden önce `__pycache__` klasörünü sil. Doğrudan `main` dalına push et (önce `git pull --rebase`).
+
+## Fırsat Etkinlikleri – okuyucu tercihleri (2026-12-11, okuyucunun kendi isteği)
+- Öncelik: başvurulup **kabul/davet mektubu** alınabilen ÖĞRENCİ etkinlikleri (vize için). Profesyonel/sektör konferanslarını ve öğrenci ücreti ~150 €'yu aşan etkinlikleri ekleme; varsa listeden çıkar.
+- **Almanya ve Hollanda** öncelikli; sayfada ayrı "Öncelikli: Almanya ve Hollanda" grubunda gösterilir (`build.py` bunu `yer` alanında "Almanya"/"Hollanda" geçmesine göre yapar – `yer` alanını "Şehir, Almanya" biçiminde yaz).
+- Üniversitelerde yapılan ücretsiz/ucuz etkinlikler (yaz/bahar okulları, hackathonlar, öğrenci kongreleri) tercih edilir.
+- Mutlaka takip edilecek öğrenci birliği etkinlikleri: **IGSM** (IGSO – Uluslararası Jeodezi Öğrencileri Buluşması; 2027'de Polonya), **IACES** (kamplar, genel kurul, yerel komite etkinlikleri), **BEST** yaz kursları (başvuru genelde Şubat–Mart), YSEM (FIG Young Surveyors), EGEA, ESTIEM, ISPRS Student Consortium. Tarihi henüz açıklanmamış ama 2027'de yapılacağı resmi kaynakta teyitli etkinlikler `tarih: null` ile eklenebilir; her gün açıklanmış mı diye kontrol et.
+- Okuyucu vizeye Şubat–Mart 2027'de başvurmak istiyor: Mart–Eylül 2027 arası etkinlikler öncelikli.
+
+## Yüksek Lisans Programları – okuyucu tercihleri (2026-12-11)
+- Sıralama `build.py` içinde: Almanya > Hollanda > Belçika; ülke içinde TUM Management, IELTS gerektirmeyenler, transkript uyumu yüksek olanlar önce.
+- `data/programs.json` girdilerine ek alanlar: `ielts_gerekmez` (true/false/null), `ingilizce_kanit` (resmi sayfaya göre İngilizce kanıtı), `uyum` (1–5, İnşaat+Geomatik transkriptine uyum), `uyum_not`. Yeni programlarda bunları doldur.
+- İşletme/ekonomi lisansı, GMAT veya ön yüksek lisans (pre-master) gerektiren, uyumu ≤2 olan programları ekleme.
+
+## Kuzey Amerika hocaları
+- `data/professors.json` dosyasındaki ABD/Kanada hocaları `render_professors()` ile sayfanın sonunda listelenir; her kartta hazır e-posta (mailto) butonu var. Bu bölümü silme. E-postaları yalnızca resmi sayfadan kopyala, asla tahmin etme.

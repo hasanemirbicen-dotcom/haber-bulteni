@@ -56,6 +56,9 @@ h2{font-size:1.5rem;border-bottom:1px solid var(--line);padding-bottom:6px;margi
 .alert .when{font-weight:700;color:var(--accent);font-family:system-ui,sans-serif;font-size:.9rem}
 .alert .title{font-weight:700;font-size:1.08rem}
 .alert .why{font-size:.95rem}
+.mailbtn{display:inline-block;margin-top:8px;padding:8px 12px;border-radius:6px;background:var(--link);color:var(--bg)!important;text-decoration:none;font:700 .85rem system-ui,sans-serif}
+.mailtxt{white-space:pre-wrap;font-size:.8rem;background:var(--chip);padding:8px;border-radius:6px}
+.alert h3.grp{margin:14px 0 8px;font-family:system-ui,sans-serif}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
 .card h3{margin:4px 0 6px;font-size:1.08rem;line-height:1.35}
@@ -152,6 +155,58 @@ Construction Materials) göre 3 günde bir seçilir. Başvurmadan önce ilanın 
     return "\n".join(out)
 
 
+
+def render_professors():
+    """Kuzey Amerika (ABD/Kanada) RA/TA hocaları – data/professors.json"""
+    from urllib.parse import quote
+    profs = load(os.path.join(ROOT, "data/professors.json"), {"professors": []}).get("professors", [])
+    if not profs:
+        return ""
+    def mail(p):
+        konu = f"Prospective graduate student (Fall 2027) - {p.get('konu_baslik_en') or 'research assistantship inquiry'}"
+        govde = (f"Dear {p.get('hitap') or p.get('ad')},\n\n"
+                 "My name is Hasan Emir Biçen, and I am a final-year student at Istanbul Technical University (ITU), "
+                 "completing a double major in Civil Engineering and Geomatics Engineering (expected graduation: June 2027). "
+                 "My undergraduate thesis investigates LC3 (limestone calcined clay cement) as a low-carbon binder, and my "
+                 "geomatics coursework has given me hands-on experience with GNSS, photogrammetry, LiDAR, remote sensing and GIS.\n\n"
+                 f"I have been reading about {p.get('ozel_konu_en') or 'your research'}, and I am very interested in contributing to this line of work. "
+                 "I am planning to apply for graduate studies starting in Fall 2027, and I would like to ask whether you expect to "
+                 "have openings for a funded graduate student (research or teaching assistantship) in your group.\n\n"
+                 "I have attached my CV and transcript for your consideration. I would be grateful for the opportunity to discuss "
+                 "possible projects at your convenience.\n\n"
+                 "Thank you for your time.\n\nBest regards,\nHasan Emir Biçen\n"
+                 "Civil Engineering & Geomatics Engineering, Istanbul Technical University")
+        return konu, govde
+    out = ['<section><h2>🇺🇸🇨🇦 Kuzey Amerika – RA/TA Olarak Çalışabileceğin Hocalar</h2>',
+           '<p class="info">ABD ve Kanada\'da transkriptine (İnşaat + Geomatik, LC3 tezi) uygun, burslu yüksek lisans/doktora öğrencisi '
+           '(araştırma/öğretim asistanı) alabilecek hocalar. E-posta adresleri hocaların resmi sayfalarından alınmıştır. '
+           '"Hazır e-postayı aç" butonu e-posta uygulamanda taslağı açar; göndermeden önce CV ve transkriptini eklemeyi, metni kişiselleştirmeyi unutma.</p>']
+    gruplar = {}
+    for p in profs:
+        gruplar.setdefault(p.get("grup") or "Diğer", []).append(p)
+    for g, liste in gruplar.items():
+        liste.sort(key=lambda p: (not p.get("aliyor"), p.get("ulke") != "Kanada", p.get("universite") or ""))
+        out.append(f'<h3>{e(g)}</h3><div class="grid">')
+        for p in liste:
+            konu, govde = mail(p)
+            href = f"mailto:{p['email']}?subject={quote(konu)}&body={quote(govde)}" if p.get("email") else ""
+            linkler = [f'<a href="{e(p.get("profil_url"))}" target="_blank" rel="noopener">Profil</a>'] if p.get("profil_url") else []
+            if p.get("lab_url"):
+                linkler.append(f'<a href="{e(p["lab_url"])}" target="_blank" rel="noopener">Laboratuvar</a>')
+            alim = f'<p><b>Öğrenci alımı:</b> {e(p["alim_durumu"])}</p>' if p.get("alim_durumu") else ""
+            buton = (f'<a class="mailbtn" href="{e(href)}">✉️ Hazır e-postayı aç</a>'
+                     f'<details><summary>E-posta metnini göster</summary><p><b>Konu:</b> {e(konu)}</p>'
+                     f'<pre class="mailtxt">{e(govde)}</pre></details>') if href else ""
+            rozet = ' <span class="badge new">ÖĞRENCİ ARIYOR</span>' if p.get("aliyor") else ""
+            out.append(f"""<article class="card"><span class="tag">{e(p.get('ulke'))}</span>{rozet}
+<h3>{e(p.get('ad'))}</h3><p class="info">{e(p.get('unvan'))} · {e(p.get('bolum'))}, {e(p.get('universite'))} · {e(p.get('sehir'))}</p>
+<p><b>Çalışma alanı:</b> {e(p.get('alan'))}</p><p><b>Neden sen:</b> {e(p.get('uyum_nedeni'))}</p>{alim}
+<p><b>E-posta:</b> <a href="mailto:{e(p.get('email'))}">{e(p.get('email'))}</a></p>
+<div class="src">{' · '.join(linkler)}</div>{buton}</article>""")
+        out.append("</div>")
+    out.append("</section>")
+    return "\n".join(out)
+
 def build(daily_path):
     now = datetime.now(TZ)
     today = now.date()
@@ -163,7 +218,7 @@ def build(daily_path):
     events_all = load(os.path.join(ROOT, "data/events.json"), {"events": []})["events"]
 
     # Etkinlikler: yalnızca bugün ve sonrası; başvuru son tarihine (boşlar sonda), sonra tarihe göre
-    events = [x for x in events_all if (x.get("tarih") or "") >= iso
+    events = [x for x in events_all if (not x.get("tarih") or x["tarih"] >= iso)
               and not (x.get("basvuru_son") and x["basvuru_son"] < iso)]
     events.sort(key=lambda x: (x.get("basvuru_son") is None, x.get("basvuru_son") or "", x.get("tarih") or ""))
 
@@ -172,12 +227,23 @@ def build(daily_path):
 
     # Fırsat Etkinlikleri
     out.append('<section class="alert"><h2>🎯 Fırsat Etkinlikleri – Yurtdışı Öğrenci Etkinlikleri</h2>')
+    def oncelikli(x):
+        return any(c in (x.get("yer") or "") for c in ("Almanya", "Hollanda"))
+    gruplar = [("🇩🇪🇳🇱 Öncelikli: Almanya ve Hollanda", [x for x in events if oncelikli(x)]),
+               ("🌍 Diğer Avrupa", [x for x in events if not oncelikli(x)])]
     if events:
+      for gbaslik, gliste in gruplar:
+        if not gliste:
+            continue
+        out.append(f'<h3 class="grp">{e(gbaslik)} <span class="info">({len(gliste)})</span></h3>')
         out.append("<ul>")
-        for x in events:
-            d = date.fromisoformat(x["tarih"])
-            kalan = (d - today).days
-            k = "Bugün!" if kalan == 0 else f"{kalan} gün kaldı"
+        for x in gliste:
+            if x.get("tarih"):
+                d = date.fromisoformat(x["tarih"])
+                kalan = (d - today).days
+                k = "Bugün!" if kalan == 0 else f"{kalan} gün kaldı"
+            else:
+                d, k = None, "tarih henüz açıklanmadı"
             chips = "".join(f'<span class="tag">{e(t)}</span> ' for t in (x.get("tur"), x.get("alan")) if t)
             rows = []
             if x.get("ucret"):
@@ -195,7 +261,7 @@ def build(daily_path):
             if x.get("kabul"):
                 rows.append(f"<b>Kabul/davet mektubu:</b> {e(x['kabul'])}")
             det = "".join(f'<div class="why">{r}</div>' for r in rows)
-            out.append(f"""<li><div class="when">{e(x.get('tarih_metin') or tr_date(d))} · {e(x.get('yer'))} · {k}</div>
+            out.append(f"""<li><div class="when">{e(x.get('tarih_metin') or (tr_date(d) if d else ''))} · {e(x.get('yer'))} · {k}</div>
 <div>{chips}</div>
 <div class="title"><a href="{e(x['url'])}" target="_blank" rel="noopener">{e(x['baslik'])}</a></div>
 {det}<div class="why"><b>Neden önemli:</b> {e(x.get('neden_onemli'))}</div>
@@ -233,20 +299,34 @@ def build(daily_path):
     out.append("</div></section>")
 
     # Yüksek Lisans
+    ULKE_SIRA = {"Almanya": 0, "Hollanda": 1, "Belçika": 2}
     def key(p):
+        # Almanya > Hollanda > Belçika; ülke içinde: TUM Management, IELTS gerekmeyen, transkript uyumu yüksek, yakın son tarih
         d = p.get("son_tarih")
-        if not d:
-            return (2, "9999")
-        return (0, d) if d >= iso else (3, d)
+        kapali = bool(d and d < iso)
+        return (kapali, ULKE_SIRA.get(p.get("ulke"), 9),
+                0 if (p.get("id") or "").startswith("tum-management") else 1,
+                0 if p.get("ielts_gerekmez") is True else 1,
+                -(p.get("uyum") or 0), d or "9999")
     programs = sorted(programs, key=key)
+    def uyum_html(p):
+        u = p.get("uyum")
+        if not u:
+            return "–"
+        return f'<b>{"★" * u}{"☆" * (5 - u)}</b><br><span class="info">{e(p.get("uyum_not") or "")}</span>'
+    def ielts_html(p):
+        g = p.get("ielts_gerekmez")
+        etiket = {True: '<span class="badge new">IELTS gerekmeyebilir</span>', False: '<span class="badge wait">IELTS/TOEFL gerekli</span>'}.get(g, '<span class="badge wait">Belirsiz</span>')
+        return f'{etiket}<br><span class="info">{e(p.get("ingilizce_kanit") or "")}</span>'
     out.append("""<section><h2>🎓 Yüksek Lisans Programları</h2>
-<p class="info">Almanya ve Hollanda'da geomatik ve management programları · Sıralama: en yakın son tarih önce ·
+<p class="info">Sıralama: önce Almanya, sonra Hollanda, sonra Belçika · ülke içinde TUM Management, IELTS istemeyenler ve transkript uyumu (★) yüksek olanlar önce ·
 Son tarihler non-EU (uluslararası) başvurular içindir; başvurmadan önce resmi sayfadan teyit edin.</p>
 <div class="filters"><button class="on" data-f="all">Tümü</button><button data-f="Almanya">Almanya</button>
-<button data-f="Hollanda">Hollanda</button><button data-f="Geomatik">Geomatik</button>
+<button data-f="Hollanda">Hollanda</button><button data-f="Belçika">Belçika</button><button data-f="Geomatik">Geomatik</button>
+<button data-f="İnşaat">İnşaat</button><button data-f="Ulaştırma">Ulaştırma</button>
 <button data-f="Management">Management</button></div>
 <div class="tablewrap"><table id="prog"><thead><tr><th>Üniversite</th><th>Program</th><th>Ülke/Şehir</th><th>Dil</th>
-<th>Başvuru dönemi / son tarih</th><th>Harç ücreti</th><th>Gerekli belgeler</th><th>Link</th></tr></thead><tbody>""")
+<th>Transkript uyumu</th><th>IELTS gerekli mi?</th><th>Başvuru dönemi / son tarih</th><th>Harç ücreti</th><th>Gerekli belgeler</th><th>Link</th></tr></thead><tbody>""")
     for p in programs:
         d = p.get("son_tarih")
         badge, cls = "", ""
@@ -259,9 +339,11 @@ Son tarihler non-EU (uluslararası) başvurular içindir; başvurmadan önce res
         out.append(f"""<tr class="{cls}" data-ulke="{e(p.get('ulke'))}" data-kat="{e(p.get('kategori'))}">
 <td>{e(p.get('universite'))}</td><td><b>{e(p.get('program'))}</b><br><span class="tag">{e(p.get('kategori'))}</span></td>
 <td>{e(p.get('ulke'))} / {e(p.get('sehir'))}</td><td>{e(p.get('dil'))}</td>
+<td>{uyum_html(p)}</td><td>{ielts_html(p)}</td>
 <td>{e(p.get('basvuru_donemi'))}{badge}</td><td>{e(p.get('harc'))}</td><td>{e(p.get('belgeler'))}</td>
 <td><a href="{e(p.get('url'))}" target="_blank" rel="noopener">Sayfa</a></td></tr>""")
     out.append(f"</tbody></table></div><p class='info'>{len(programs)} program listeleniyor.</p></section>")
+    out.append(render_professors())
     out.append(f"<script>{JS}</script>")
     out.append('<footer><a href="ROOTarchive/index.html">📚 Arşiv – önceki bültenler</a></footer>')
 

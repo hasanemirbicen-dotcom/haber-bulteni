@@ -13,7 +13,11 @@
    "harc": "AB dışı: program sayfasında hâlâ 6.000 €/dönem yazıyor; TUM resmi harç sayfasına göre AB dışı yeni öğrenciler için WS 2027/28'den itibaren yüksek lisans harcı 4.600 € veya 6.800 €/dönem (eski 4.000/6.000 €) → muhtemelen 6.800 €/dönem + öğrenci birliği katkı payı. Harç muafiyet bursları (waiver) harca mahsup edilir",
    "belgeler": "İngilizce yeterlik belgesi (başvuru süresi içinde), yetenek değerlendirmesi (aptitude assessment), APS gerekmez, uni-assist gerekmez (TUMonline)",
    "url": "https://www.tum.de/en/studies/degree-programs/detail/espace-earth-oriented-space-science-and-technology-master-of-science-msc",
-   "son_kontrol": "2026-11-29"
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": true,
+   "ingilizce_kanit": "FPSO §36: TOEFL ≥88 / IELTS ≥6,5 / Cambridge YA DA lisansta İngilizce sınavlı modüllerden 30 kredi YA DA bitirme tezi İngilizce yazılmışsa kabul. TUM genel kuralı: Lisansın en az %50'si İngilizce ise transkript/diploma (dil yazmıyorsa üniversiteden resmi yazı) İngilizce kanıtı olarak kabul ediliyor → Lisans tamamen (%100) İngilizce ise kabul ediliyor; %30 İngilizce ise bu yol yetmez.",
+   "uyum": 4,
+   "uyum_not": "Fen veya mühendislik lisansı yeterli; müfredat analizi matematik, fizik ve programlama yetkinliğine bakıyor. GNSS, jeodezi, uzaktan algılama dersleri güçlü artı; fizik/programlama kredisi zayıfsa puan düşebilir (geçme ≥81 puan)."
   },
   {
    "id": "tum-geodesy-geoinformation",
@@ -28,7 +32,11 @@
    "harc": "AB dışı: şu an 6.000 €/dönem (DAAD); TUM, AB dışı yeni öğrenciler için WS 2027/28'den itibaren yüksek lisans harcını 4.600 € veya 6.800 €/dönem'e çıkarıyor (şu an 4.000/6.000 €) + öğrenci birliği katkı payı",
    "belgeler": "Dil belgesi (Almanca/İngilizce – düzey belirtilmemiş), yetenek değerlendirmesi, APS gerekmez, uni-assist gerekmez (TUMonline)",
    "url": "https://www.tum.de/en/studies/degree-programs/detail/geodesy-and-geoinformation-master-of-science-msc",
-   "son_kontrol": "2026-11-30"
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": true,
+   "ingilizce_kanit": "FPSO §36: TOEFL ≥88 / IELTS ≥6,5 / Cambridge YA DA en az 3 kredilik B2 düzeyinde dil dersi YA DA lisansta 60 kredi İngilizce modül YA DA İngilizce bitirme tezi kabul. TUM genel kuralı: Lisansın en az %50'si İngilizce ise transkript/diploma (dil yazmıyorsa üniversiteden resmi yazı) İngilizce kanıtı olarak kabul ediliyor → Lisans tamamen (%100) İngilizce ise kabul ediliyor; %30 İngilizce ise bu yol yetmez.",
+   "uyum": 5,
+   "uyum_not": "Referans TUM B.Sc. Geodäsie und Geoinformation: temel bilimler (35), jeodezik temeller – ölçme, dengeleme hesabı, referans sistemleri (40), uzmanlık – fotogrametri/UA, geoinformatik, uydu jeodezisi, kartografya (45). Geomatik çift anadalı bunlarla birebir örtüşüyor."
   },
   {
    "id": "tum-cartography",
@@ -43,7 +51,11 @@
    "harc": "TUM sayfasına göre bu programda üçüncü ülke öğrencilerinden WS 2027/28 dahil öğrenim ücreti alınmıyor; katkı payı ayrıca ödenir",
    "belgeler": "İngilizce yeterlik belgesi (düzey belirtilmemiş), TUMonline başvurusu (uni-assist ön kontrolü başvuru yerine geçmez), APS gerekmez",
    "url": "https://www.tum.de/en/studies/degree-programs/detail/cartography-master-of-science-msc",
-   "son_kontrol": "2026-11-29"
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": true,
+   "ingilizce_kanit": "Program sayfası: IELTS 6,5 / TOEFL iBT 88 / Cambridge CAE-CPE / PTE 65; 'Önceki üniversite eğitiminiz İngilizce yapıldıysa' test gerekmez – üniversiteden eğitim dilinin İngilizce olduğunu gösteren resmi belge gerekli → Lisans tamamen İngilizce ise kabul ediliyor. TUM genel kuralı: Lisansın en az %50'si İngilizce ise transkript/diploma (dil yazmıyorsa üniversiteden resmi yazı) İngilizce kanıtı olarak kabul ediliyor → Lisans tamamen (%100) İngilizce ise kabul ediliyor; %30 İngilizce ise bu yol yetmez.",
+   "uyum": 4,
+   "uyum_not": "Kartografya, coğrafya, jeodezi, geoinformasyon, jeoloji veya bilgisayar bilimi önceliklidir (FAQ); jeodezi/geomatik lisansı tercih edilen gruptadır. Seçim rekabetçi: motivasyon, not ortalaması, 2 referans mektubu."
   },
   {
    "id": "tum-lmgs",
@@ -58,7 +70,11 @@
    "harc": "Programa özel tutar doğrulanamadı; TUM genel kuralı: AB dışı 4.000/6.000 €/dönem, TUM, AB dışı yeni öğrenciler için WS 2027/28'den itibaren yüksek lisans harcını 4.600 € veya 6.800 €/dönem'e çıkarıyor (şu an 4.000/6.000 €)",
    "belgeler": "İngilizce yeterlik belgesi (düzey belirtilmemiş), yetenek değerlendirmesi, APS gerekmez, uni-assist gerekmez (TUMonline)",
    "url": "https://www.tum.de/en/studies/degree-programs/detail/land-management-and-geospatial-science-master-of-science-msc",
-   "son_kontrol": "2026-12-10"
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": true,
+   "ingilizce_kanit": "FPSO §36: TOEFL ≥88 / IELTS ≥6,5 / Cambridge YA DA en az 3 kredilik C1 düzeyinde dil dersi YA DA lisansta İngilizce sınavlı modüllerden 12 kredi → Lisans %30 İngilizce olsa bile ≥12 AKTS İngilizce ders yeterli. TUM genel kuralı: Lisansın en az %50'si İngilizce ise transkript/diploma (dil yazmıyorsa üniversiteden resmi yazı) İngilizce kanıtı olarak kabul ediliyor → Lisans tamamen (%100) İngilizce ise kabul ediliyor; %30 İngilizce ise bu yol yetmez.",
+   "uyum": 5,
+   "uyum_not": "Kabul edilen lisanslar arasında Geodäsie und Geoinformation, Geoinformatik açıkça sayılmış; müfredat analizinde 'mühendislik temelleri (matematik, fizik, ölçme, bilişim)' grubu var. Geomatik lisansı doğrudan uygun."
   },
   {
    "id": "stuttgart-gem",
@@ -73,7 +89,11 @@
    "harc": "AB dışı: 1.500 €/dönem (Baden-Württemberg) + ~184 € öğrenci hizmetleri katkı payı (sayfadaki rakamlar 2023 tarihli)",
    "belgeler": "Lisans diploması ve transkript, İngilizce belgesi (puan belirtilmemiş – gereksinimler sayfasını kontrol edin), APS gerekmez; uni-assist Belirtilmemiş - sayfayı kontrol edin",
    "url": "https://www.geomatics.uni-stuttgart.de/application",
-   "son_kontrol": "2026-11-25"
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": null,
+   "ingilizce_kanit": "Gereksinim sayfası: TOEFL (550 PBT / 213 CBT / 80 iBT) 'veya buna eşdeğer başka bir belge (ör. IELTS 6,0)'. İngilizce lisans/eğitim dili belgesinin kabul edilip edilmediği yazmıyor – bölüme sorulmalı.",
+   "uyum": 5,
+   "uyum_not": "Geomatik mühendisliği veya eşdeğer 4 yıllık lisans, ortalama 'iyi' (good) veya üstü isteniyor; geomatik çift anadalı birebir uygun. Seçim lisans notu ve bilimsel/mesleki deneyime göre."
   },
   {
    "id": "kit-rs-geoinformatics",
@@ -88,7 +108,11 @@
    "harc": "AB dışı: 1.500 €/dönem (Baden-Württemberg; DAAD 2026/27'de 1.701 € toplam gösteriyor) + ~200 € katkı payı",
    "belgeler": "İngilizce yeterlik belgesi (puan belirtilmemiş), KIT çevrimiçi portalı, APS gerekmez",
    "url": "https://www.sle.kit.edu/english/vorstudium/master-remote-sensing-geoinformatics.php",
-   "son_kontrol": "2026-11-26"
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": null,
+   "ingilizce_kanit": "B2 kanıtı: AB/AEA/İsviçre üniversitesinde tamamen İngilizce lisans (Türkiye sayılmıyor) VEYA üniversiteye giriş belgesinde (lise diploması) B2 yazması ya da 5 yıl İngilizce dersi ve yeterli not VEYA test: TOEFL iBT 4,5, IELTS 6,5, Cambridge B2 First/C1/C2, UNIcert II. İTÜ İngilizce lisansı tek başına kabul edilmiyor; lise yolu teyit edilmeli, olmazsa Cambridge B2 First gibi bir sınav gerekir.",
+   "uyum": 5,
+   "uyum_not": "En az 25 AKTS matematik/istatistik/fizik/mekanik ve en az 30 AKTS geoinformatik/görüntü işleme/UA/fotogrametri/jeodezi/kartografya şartı – geomatik dersleri karşılıyor. Yalnızca 14 kontenjan; sıralamada lisans notu 90, motivasyon mektubu 10 puan."
   },
   {
    "id": "bonn-geodetic-engineering",
@@ -101,9 +125,13 @@
    "basvuru_donemi": "AB dışı: 3 Ocak – 31 Mayıs 2027 (yalnızca kış dönemi, WS 2027/28); AB: 3 Ocak – 31 Ağustos 2027",
    "son_tarih": "2027-05-31",
    "harc": "Öğrenim ücreti yok (NRW); yalnızca dönem katkı payı – tutar belirtilmemiş",
-   "belgeler": "Onaylı belge kopyaları + gerekiyorsa tercüme (son tarihe kadar istenen biçimde ulaşmalı, yoksa başvuru değerlendirilmez), lisans diploması henüz yoksa diplomasız başvuru mümkün (Haziran 2027 mezuniyeti için önemli), İngilizce belgesi (lisans tamamen İngilizce ise muaf), Bonn başvuru portalı; APS yalnızca Çin/Vietnam/Hindistan için – Türkiye için gerekmez",
+   "belgeler": "Onaylı belge kopyaları + gerekiyorsa tercüme (son tarihe kadar istenen biçimde ulaşmalı, yoksa başvuru değerlendirilmez), lisans diploması henüz yoksa diplomasız başvuru mümkün (Haziran 2027 mezuniyeti için önemli), İngilizce belgesi: yalnızca TOEFL iBT 95 veya IELTS 7.0 (resmi sayfa öğretim dili yazısını kabul etmiyor), Bonn başvuru portalı; APS yalnızca Çin/Vietnam/Hindistan için – Türkiye için gerekmez",
    "url": "https://www.gug.uni-bonn.de/en/master-ge/apply",
-   "son_kontrol": "2026-11-29"
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": false,
+   "ingilizce_kanit": "Resmi sayfa: C1 düzeyi yalnızca resmi testle kanıtlanabilir – TOEFL iBT 95 (2026 sonrası 5) veya IELTS 7,0. 'Lisansın tamamen İngilizce olduğunu belirten eğitim dili (medium of instruction) yazısını kabul etmiyoruz.' (programs.json'daki 'lisans tamamen İngilizce ise muaf' bilgisi yanlış.)",
+   "uyum": 5,
+   "uyum_not": "En az 24 kredi matematik/fizik/programlama ve en az 48 kredi fiziksel/uydu jeodezisi, fotogrametri-UA, jeodezik ölçme, mühendislik jeodezisi, CBS, arazi yönetimi vb. alanlarından isteniyor – geomatik lisansıyla karşılanır. Açık kabul (NC yok)."
   },
   {
    "id": "hannover-geodesy-geoinformatics",
@@ -118,7 +146,11 @@
    "harc": "Öğrenim ücreti yok (Aşağı Saksonya); dönem katkı payı – tutar belirtilmemiş",
    "belgeler": "uni-assist VPD zorunlu, AB dışı için Almanca C1 veya İngilizce C1 (üçüncü taraf: Expatrio), jeodezi/geoinformatik veya yakın alanda lisans, APS gerekmez",
    "url": "https://www.uni-hannover.de/en/studium/studienangebot/info/studiengang/detail/geodesy-and-geoinformatics/",
-   "son_kontrol": "2026-12-03"
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": false,
+   "ingilizce_kanit": "Kabul yönetmeliği: Almanca C1 veya alternatif olarak İngilizce C1. LUH dil merkezi listesine göre İngilizce C1 için yalnızca: TOEFL iBT 5,0–5,5 (eski ≥95), IELTS ≥7,0, Cambridge C1 Advanced, PTE ≥76, telc English B2·C1 University, UNIcert III, LLC 'Pathway to Master's'. İngilizce lisans/eğitim dili belgesi listede yok.",
+   "uyum": 5,
+   "uyum_not": "Uygun önceki program kararını seçim komisyonu veriyor (Ek 1); jeodezi/geoinformatik lisansı doğrudan hedef kitle. Eksik dersler en fazla 30 AKTS şartla tamamlatılabilir."
   },
   {
    "id": "tuberlin-geodesy-geoinformation",
@@ -133,22 +165,11 @@
    "harc": "Öğrenim ücreti yok; dönem katkı payı yaklaşık 300 € (DAAD)",
    "belgeler": "TOEFL ≥213 (bilgisayar tabanlı) veya eşdeğeri; uluslararası başvurular uni-assist üzerinden; APS gerekmez",
    "url": "https://www.tu.berlin/en/studying/study-programs/all-programs-offered/study-course/geodesy-and-geoinformation-science-m-sc",
-   "son_kontrol": "2026-11-28"
-  },
-  {
-   "id": "tudresden-geodaesie",
-   "universite": "Technische Universität Dresden",
-   "program": "M.Sc. Geodäsie",
-   "ulke": "Almanya",
-   "sehir": "Dresden",
-   "kategori": "Geomatik",
-   "dil": "Almanca",
-   "basvuru_donemi": "AB dışı (Nicht-EU): kış dönemi için 1 Nisan – 15 Temmuz 2027 (resmi TU Dresden program sayfasında teyit edildi); program kış veya yaz döneminde başlanabilir, zulassungsfrei",
-   "son_tarih": "2027-07-15",
-   "harc": "Öğrenim ücreti yok (Saksonya); dönem katkı payı – tutar belirtilmemiş",
-   "belgeler": "Almanca dil belgesi (DSH/TestDaF – düzey belirtilmemiş), uni-assist (son tarihten en az 1 ay önce), APS gerekmez",
-   "url": "https://tu-dresden.de/sins/ma-geod",
-   "son_kontrol": "2026-12-10"
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": null,
+   "ingilizce_kanit": "Program sayfası: Almanca ana dili olmayanlar için TOEFL 213 (CBT) 'veya eşdeğeri'; 'Ana diliniz İngilizce ise ve İngilizce lise diploması ya da İngilizce lisans derecesine sahipseniz' muafsınız – ifade ana dil şartıyla birlikte, Türk öğrenci için belirsiz. TU Berlin genel listesi IELTS/TOEFL dışında Cambridge, PTE, UNIcert ve daha ucuz Oxford Test of English'i de kabul ediyor.",
+   "uyum": 5,
+   "uyum_not": "Jeodezi veya yakın alanda lisans; matematik (lineer cebir, istatistik, analiz) ve programlama (Python/MATLAB) bilgisi bekleniyor. Açık kabul."
   },
   {
    "id": "muenster-geoinformatics",
@@ -163,7 +184,11 @@
    "harc": "Öğrenim ücreti yok (NRW); başvuru ücretsiz; dönem katkı payı – tutar belirtilmemiş",
    "belgeler": "Geoinformatik veya eşdeğer lisans, İngilizce belgesi (üçüncü taraf: TOEFL 550 PBT veya eşdeğeri), ifgi çevrimiçi başvuru, APS gerekmez",
    "url": "https://ifgi.uni-muenster.de/masterapplication",
-   "son_kontrol": "2026-11-24"
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": true,
+   "ingilizce_kanit": "Resmi sayfa: TOEFL 550 PBT veya eşdeğeri (ör. IELTS 6,5); 'Diğer bir seçenek: İngilizce eğitim dilli bir programı zaten bitirmiş olmanız.' → Lisans tamamen İngilizce ise (eğitim dili belgesiyle) kabul ediliyor.",
+   "uyum": 3,
+   "uyum_not": "En az 80 AKTS, şu yetkinliklerden en az 4'ünü kapsamalı: matematik, algoritma ve veri yapıları, yazılım mühendisliği/programlama (en az 10 AKTS şart), dağıtık (mekânsal) veri depolama-işleme, mekânsal-zamansal veri istatistiği, geobilimde bilişim uygulamaları. Program yazılım/algoritma ağırlıklı; inşaat+geomatik transkriptinde programlama kredisi kritik."
   },
   {
    "id": "hft-photogrammetry-geoinformatics",
@@ -178,7 +203,11 @@
    "harc": "AB dışı: 1.500 €/dönem (Baden-Württemberg; HFT'ye özel tutar sayfada doğrulanamadı) + katkı payı",
    "belgeler": "İngilizce belgesi (puan belirtilmemiş), kabul ve seçim yönetmeliğine göre belgeler, APS gerekmez",
    "url": "https://www.hft-stuttgart.com/geomatics/master-photogrammetry-and-geoinformatics",
-   "son_kontrol": "2026-12-10"
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": null,
+   "ingilizce_kanit": "Resmi sayfa: İngilizce yeterlik 'kesinlikle' gerekli – TOEFL 550/213/80 iBT, IELTS 6,0 'veya eşdeğer kanıt'. Eğitim dili belgesinin eşdeğer sayılıp sayılmadığı yazmıyor – sorulmalı.",
+   "uyum": 5,
+   "uyum_not": "Kabul şartında İnşaat Mühendisliği ve Jeodezi açıkça sayılmış; fotogrametri/CBS dersleri tam uyumlu. 2 yıl iş deneyimi 'önerilir' (zorunlu değil)."
   },
   {
    "id": "wuerzburg-eagle",
@@ -193,7 +222,11 @@
    "harc": "EAGLE sitesine göre öğrenim ücreti yok; Würzburg Üniversitesi'ne dönem katkı payı yaklaşık 100 €/dönem (~200 €/yıl, yıla göre değişir)",
    "belgeler": "Tek PDF (İngilizce): motivasyon mektubu (~1 sayfa), 2 referanslı CV, lisans diploması + not dökümü, uzaktan algılama/mekânsal veri analizinde ≥10 AKTS, istatistik/modelleme/programlama/UA-CBS'de ≥5 AKTS; İngilizce: TOEFL 72 / IELTS 6.0 / B2 veya İngilizce lisans; Almanca A2 kabulden sonra 1 yıl içinde; APS gerekmez",
    "url": "https://eagle-science.org/apply/",
-   "son_kontrol": "2026-12-11"
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": true,
+   "ingilizce_kanit": "Resmi başvuru sayfası: 'İngilizce bir lisans/yüksek lisans programı VEYA İngilizce yeterlik belgesi (TOEFL 72, IELTS 6,0, B2)' → Lisans tamamen İngilizce ise test gerekmez. Almanca A2 kabulden sonra 1 yıl içinde.",
+   "uyum": 5,
+   "uyum_not": "En az 10 AKTS uzaktan algılama/mekânsal veri analizi ve en az 5 AKTS istatistik/modelleme/programlama/UA-CBS isteniyor – geomatik dersleriyle rahatça karşılanır."
   },
   {
    "id": "tudelft-geomatics",
@@ -208,7 +241,11 @@
    "harc": "2027/28 AB dışı kurumsal ücret henüz yayımlanmadı (2026/27 ~25.633 €/yıl, üçüncü taraf; artış bekleniyor); TU Delft AB dışı için toplam yaşam+ücret maliyetini ~50.000 €/yıl olarak tahmin ediyor",
    "belgeler": "İngilizce belgesi: IELTS Academic ≥7.0 (her bölüm ≥6.5; IELTS Online kabul edilmez) veya TOEFL iBT ≥100 (her bölüm ≥22; MyBest kabul edilmez) veya Cambridge C1 Advanced ≥185 – diğer belgeler 1 Nisan'a kadar yüklenirse dil belgesi 1 Temmuz'a kadar yüklenebilir; transkript, motivasyon; GRE Belirtilmemiş - sayfayı kontrol edin; APS gerekmez (Hollanda)",
    "url": "https://www.tudelft.nl/en/education/programmes/masters/gm/msc-geomatics/admission-and-application/non-dutch-bsc-degree",
-   "son_kontrol": "2026-11-29"
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": false,
+   "ingilizce_kanit": "TU Delft muafiyeti yalnızca Avustralya, Kanada, İrlanda, Yeni Zelanda, İngiltere, ABD vatandaşlarına tanıyor; sayfa açıkça 'başka bir ülkede lisans aldıysanız, program İngilizce olsa bile' muaf olmadığınızı söylüyor. Kabul edilen sınavlar: IELTS Academic 7.0 (her bölüm 6.5), TOEFL iBT (yalnızca iBT; 21.01.2026 sonrası 5 / bölüm 4.5) veya Cambridge C1 Advanced/C2 Proficiency ≥185 → IELTS'ten kaçınmak için Cambridge C1 tek alternatif.",
+   "uyum": 5,
+   "uyum_not": "Program sayfası İnşaat Mühendisliği, Jeodezi ve Ölçme (Surveying) lisanslarını açıkça uygun sayıyor; kalkülüs/lineer cebir ve programlama kanıtı isteniyor. Türk lisansı için TU Delft ülke kuralı: CGPA ≥3.0/4. Ön-master yok, doğrudan kabul (kayan değerlendirme)."
   },
   {
    "id": "twente-itc-gseo",
@@ -223,7 +260,11 @@
    "harc": "AB dışı kurumsal ücret: 2027/28 için 22.320 €/yıl (UT 'yüksek tarife' master listesi; 2026/27: 21.700 €)",
    "belgeler": "İngilizce belgesi (puan Belirtilmemiş - sayfayı kontrol edin), transkript; ITC Excellence Scholarship (son başvuru 1 Mart 2027), ITC Early Bird ve GEM Erasmus Mundus burs fırsatları; APS gerekmez; İngilizce sınav tarihi başvuru son gününden önce olmalı",
    "url": "https://www.utwente.nl/en/itc/education/admission/",
-   "son_kontrol": "2026-11-30"
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": false,
+   "ingilizce_kanit": "UT muafiyet listesi: Avustralya, Kanada, İrlanda, Yeni Zelanda, İngiltere, ABD (+ Hollanda diploması; bazı AB ülkeleri için ayrı liste). Türkiye listede yok; UT bireysel muafiyet vermiyor ve İngilizce için şartlı kabul yok. Sınav: IELTS 6.5 (bölüm 6.0), TOEFL iBT, Cambridge C1/C2 ≥176 (bölüm 169), PTE Academic 63, LanguageCert 70 → IELTS yerine Cambridge/PTE/LanguageCert kullanılabilir.",
+   "uyum": 5,
+   "uyum_not": "ITC doğrudan jeo-bilgi/uzaktan algılama fakültesi; CBS, uzaktan algılama, fotogrametri, jeodezi dersleri tam örtüşüyor. GPA ≥3.0/4 isteniyor. Uygun lisans alanları PDF'i okunamadı ama Geomatik altyapısı birebir uyumlu; doğrudan kabul beklenir."
   },
   {
    "id": "twente-spatial-engineering",
@@ -238,7 +279,11 @@
    "harc": "AB dışı: 2027/28 için 22.320 €/yıl (Spatial Systems & Society factsheet'i; 2026/27: 21.700 €)",
    "belgeler": "İngilizce belgesi (puan Belirtilmemiş - sayfayı kontrol edin), transkript, motivasyon; APS gerekmez",
    "url": "https://www.utwente.nl/en/education/master/programmes/spatial-engineering/content-of-this-masters/factsheet",
-   "son_kontrol": "2026-12-10"
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": false,
+   "ingilizce_kanit": "UT genel kuralı: muafiyet yalnızca listedeki ülkeler (AU, CA, IE, NZ, UK, US) ve Hollanda diploması için; Türkiye yok. IELTS 6.5 (bölüm 6.0) / Cambridge C1-C2 ≥176 / PTE 63 / LanguageCert 70 / TOEFL iBT kabul; şartlı kabul yok.",
+   "uyum": 5,
+   "uyum_not": "Spatial Systems & Society (Studielink'te 'Spatial Engineering') sayfası İnşaat Mühendisliği, GIS ve yer bilimleri lisanslarını 'doğrudan kabul edilebilir' olarak sayıyor. GPA şartı yazmıyor."
   },
   {
    "id": "wur-geo-information-science",
@@ -253,7 +298,11 @@
    "harc": "AB dışı: 2026/27 için 21.900 €/yıl (StudyinNL); 2027/28 Belirtilmemiş - sayfayı kontrol edin",
    "belgeler": "Studielink + Osiris; en az iki alanda ≥6 AKTS (CBS, uzaktan algılama, programlama); İngilizce puanı Belirtilmemiş - sayfayı kontrol edin; APS gerekmez",
    "url": "https://www.wur.nl/en/education-programmes/master/msc-programmes/msc-geo-information-science/application-and-admission.htm",
-   "son_kontrol": "2026-12-03"
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": false,
+   "ingilizce_kanit": "WUR muafiyeti: tamamen İngilizce lisans/master yalnızca Avustralya, Kanada, İrlanda, Yeni Zelanda, Singapur, Güney Afrika, İngiltere, ABD'den ise (veya Hollanda WO/HBO derecesi, Hollanda'da ≥24 AKTS İngilizce ders). Türkiye geçmiyor. Sınav: IELTS 6.5 (konuşma 6.0), TOEFL iBT 90, PTE 62, LanguageCert 67, Cambridge C1 176–210 veya C2 180–230 → Cambridge/PTE alternatif.",
+   "uyum": 5,
+   "uyum_not": "Kabul ölçütü: CBS, uzaktan algılama ve programlama konularından en az ikisinde ≥6 AKTS – öğrencinin CBS ve uzaktan algılama dersleri bunu karşılıyor. Küçük eksikler için GPA ≥7.0 (Hollanda ölçeği) şartı, büyük eksikler için ≤30 AKTS ön-master olabilir."
   },
   {
    "id": "uu-gima",
@@ -268,22 +317,11 @@
    "harc": "AB dışı: ~25.306 €/yıl (üçüncü taraf; resmi ücret tablosunu kontrol edin)",
    "belgeler": "İngilizce belgesi (puan Belirtilmemiş - sayfayı kontrol edin), transkript, motivasyon; başvuru ücreti ~100 € (doğrulanmadı); APS gerekmez",
    "url": "https://www.uu.nl/en/masters/geographical-information-management-and-applications-gima/application-and-admission/degree-from-a-non-dutch-university",
-   "son_kontrol": "2026-11-30"
-  },
-  {
-   "id": "tum-management-technology",
-   "universite": "Technische Universität München (TUM)",
-   "program": "M.Sc. Management and Technology (TUM-BWL)",
-   "ulke": "Almanya",
-   "sehir": "München",
-   "kategori": "Management",
-   "dil": "İngilizce/Almanca – sayfayı kontrol edin",
-   "basvuru_donemi": "WS 2027/28: 1 Nisan – 31 Mayıs 2027; SS 2027: 1 – 30 Kasım 2026 (şu an açık!)",
-   "son_tarih": "2026-11-30",
-   "harc": "AB dışı: şu an 4.000 €/dönem (resmi sayfa); TUM, AB dışı yeni öğrenciler için WS 2027/28'den itibaren yüksek lisans harcını 4.600 € veya 6.800 €/dönem'e çıkarıyor (şu an 4.000/6.000 €) → muhtemelen 4.600 €/dönem + katkı payı",
-   "belgeler": "İngilizce belgesi, mühendislik/fen bileşeni içeren lisans, GMAT/GRE Belirtilmemiş - sayfayı kontrol edin; APS gerekmez; TUMonline",
-   "url": "https://www.tum.de/en/studies/degree-programs/detail/management-and-technology-tum-bwl-master-of-science-msc",
-   "son_kontrol": "2026-11-23"
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": false,
+   "ingilizce_kanit": "GIMA seviyesi 'EMI-experienced'. Muafiyet yalnızca AB ülkesinden veya listelenen ülkelerden (İngiltere, ABD, Kanada, Avustralya, Singapur vb.) tamamen İngilizce derece için; Türkiye AB'de değil ve listede yok. Sınav: IELTS 6.5 (bölüm 6.0), TOEFL iBT 93 / yeni ölçek 4.5, Cambridge C1 Advanced 176 (bölüm 169) → Cambridge C1 alternatif.",
+   "uyum": 5,
+   "uyum_not": "Kabul: jeo-bilgi alanında veya mühendislik alanında BSc + GPA ≥2.4/4 (Hollanda ölçeğinde 6.5). Kurul CBS/uzaktan algılama notlarına bakıyor – İnşaat+Geomatik çift anadal tam uyumlu, doğrudan kabul."
   },
   {
    "id": "tum-management-munich",
@@ -298,7 +336,11 @@
    "harc": "AB dışı: program sayfasına göre 4.000 €/dönem + 97 € öğrenci katkı payı; TUM harç sayfasına göre WS 2027/28'den itibaren yeni AB dışı yüksek lisans öğrencileri için 4.600 € veya 6.800 €/dönem (bu program muhtemelen 4.600 € – sayfayı kontrol edin)",
    "belgeler": "İngilizce yeterlilik belgesi (son başvuru tarihinden önce), yetenek değerlendirmesi (puanlamaya göre doğrudan kabul/ret veya 40–50 soruluk çevrimiçi kabul testi); GMAT Türkiye için isteğe bağlı (iyi puan ek puan getirir; Çin, Hindistan, Pakistan, Mısır, Bangladeş için ≥%65 yüzdelik zorunlu); APS gerekmez; TUMonline",
    "url": "https://www.tum.de/en/studies/degree-programs/detail/management-main-location-munich-master-of-science-msc",
-   "son_kontrol": "2026-12-11"
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": true,
+   "ingilizce_kanit": "FPSO §36: Dil testi (TOEFL ≥88, IELTS ≥6,5, Cambridge) YA DA lisansta İngilizce sınavlı modüllerden 12 kredi YA DA İngilizce yazılmış bitirme tezi YA DA GMAT ≥%53 → İTÜ'de lisans %30 İngilizce olsa bile transkriptte ≥12 AKTS İngilizce ders varsa veya LC3 tezi İngilizce yazılırsa kabul ediliyor. TUM genel kuralı: Lisansın en az %50'si İngilizce ise transkript/diploma (dil yazmıyorsa üniversiteden resmi yazı) İngilizce kanıtı olarak kabul ediliyor → Lisans tamamen (%100) İngilizce ise kabul ediliyor; %30 İngilizce ise bu yol yetmez.",
+   "uyum": 5,
+   "uyum_not": "Yetenek değerlendirmesi (Anlage 2) mühendis/fen mezunları için tasarlanmış; referans ders grupları arasında açıkça 'Bauingenieur- und Vermessungswesen' (matematik, mekanik, statik, hidromekanik, hidroloji, ölçme bilgisi) var – işletme kredisi şartı yok. 1. aşama: 50 puan müfredat + 15 puan not (Bavyera notu ≤2,5'ten her 0,1 için 1 puan) + isteğe bağlı GMAT ≤10 puan; ≥62 doğrudan kabul, 50–61 çevrimiçi test. Türkiye için GMAT isteğe bağlı. Not: TUM program sayfasına göre Almanya dışı lisans diplomalarında genel olarak uni-assist ön incelemesi (VPD) isteniyor."
   },
   {
    "id": "tum-management-heilbronn",
@@ -313,22 +355,11 @@
    "harc": "Program sayfasında AB dışı harç belirtilmemiş (yalnızca 97 € öğrenci katkı payı). TUM harç sayfasına göre WS 2027/28'den itibaren yeni AB dışı yüksek lisans öğrencileri için 4.600 € veya 6.800 €/dönem – Belirtilmemiş - sayfayı kontrol edin",
    "belgeler": "İngilizce yeterlilik belgesi (son başvuru tarihinden önce), yetenek değerlendirmesi (40–50 soruluk çevrimiçi kabul testi: matematik, mantık, problem çözme, kısa yazı); GMAT Türkiye için isteğe bağlı (Çin, Hindistan, Pakistan, Mısır, Bangladeş için ≥%65 yüzdelik zorunlu); APS gerekmez; TUMonline",
    "url": "https://www.tum.de/en/studies/degree-programs/detail/management-main-location-heilbronn-master-of-science-msc",
-   "son_kontrol": "2026-12-11"
-  },
-  {
-   "id": "mannheim-mmm",
-   "universite": "Universität Mannheim",
-   "program": "Mannheim Master in Management (MMM)",
-   "ulke": "Almanya",
-   "sehir": "Mannheim",
-   "kategori": "Management",
-   "dil": "İngilizce (English track) veya Almanca-İngilizce",
-   "basvuru_donemi": "1 Nisan – 15 Mayıs 2027 (Güz 2027/28; yılda bir kez)",
-   "son_tarih": "2027-05-15",
-   "harc": "AB dışı: 1.500 €/dönem + 194 € dönem katkı payı (Baden-Württemberg)",
-   "belgeler": "GMAT/GRE zorunlu değil ama GMAT seçimde önemli bir kriter; İngilizce belgesi; kontenjanın %20'si English track için; APS gerekmez",
-   "url": "https://www.bwl.uni-mannheim.de/en/programs/master/mmm/application-information/",
-   "son_kontrol": "2026-11-19"
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": true,
+   "ingilizce_kanit": "FPSO §36: Dil testi (TOEFL ≥88, IELTS ≥6,5, Cambridge) YA DA lisansta İngilizce sınavlı modüllerden 12 kredi YA DA 12 kredilik İngilizce bitirme tezi YA DA GMAT ≥%53. Lisans %30 İngilizce olsa da ≥12 AKTS İngilizce ders yeterli. TUM genel kuralı: Lisansın en az %50'si İngilizce ise transkript/diploma (dil yazmıyorsa üniversiteden resmi yazı) İngilizce kanıtı olarak kabul ediliyor → Lisans tamamen (%100) İngilizce ise kabul ediliyor; %30 İngilizce ise bu yol yetmez.",
+   "uyum": 5,
+   "uyum_not": "Münih MiM ile aynı yapı: B.Sc. mühendislik/fen şartı, referans grupları arasında 'Bauingenieur- und Vermessungswesen' açıkça sayılmış; işletme kredisi istenmiyor. Seçim: müfredat + not + isteğe bağlı GMAT, sınırdakiler 40–50 soruluk çevrimiçi test (matematik, mantık, problem çözme, kısa yazı). Not: TUM program sayfasına göre Almanya dışı lisans diplomalarında genel olarak uni-assist ön incelemesi (VPD) isteniyor."
   },
   {
    "id": "esmt-mgm",
@@ -343,7 +374,11 @@
    "harc": "Öğrenim ücreti Belirtilmemiş - sayfayı kontrol edin (özel okul)",
    "belgeler": "Güçlü sayısal beceri kanıtı veya GMAT/GRE (ESMT Business Admissions Test de kabul ediliyor), İngilizce belgesi; APS gerekmez",
    "url": "https://esmt.berlin/degrees/master-programs/master-global-management/admissions",
-   "son_kontrol": "2026-11-20"
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": true,
+   "ingilizce_kanit": "Resmi sayfa: İngilizce test puanı (TOEFL, IELTS, TOEIC, LanguageCert) zorunlu değil, İngilizce mülakatta da değerlendiriliyor; ana dili İngilizce olanlara veya tamamen İngilizce eğitimli bir üniversite derecesi olanlara test muafiyeti veriliyor. Gerekirse TOEFL 5,0 / IELTS 7,0.",
+   "uyum": 4,
+   "uyum_not": "Her geçmişten başvuru kabul (mühendisler dahil); sayısal beceri kanıtı varsa GMAT/GRE/BAT zorunlu değil. Özel okul – yüksek harç."
   },
   {
    "id": "fs-mim",
@@ -358,7 +393,11 @@
    "harc": "Toplam 35.500 € öğrenim ücreti + 600 € kayıt + 100 € başvuru ücreti (2027 için değişebilir)",
    "belgeler": "İngilizce belgesi, GMAT/GRE (üçüncü taraf kaynaklara göre gerekli – doğrulanmadı); APS gerekmez",
    "url": "https://www.frankfurt-school.de/en/home/programmes/master/master-in-management",
-   "son_kontrol": "2026-11-19"
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": true,
+   "ingilizce_kanit": "Resmi SSS: 'Lisans programınız İngilizce yürütüldüyse İngilizce test şartından muaf tutulabilirsiniz' (diğer muafiyetler için masteradmissions@fs.de). Aksi halde TOEFL 5,0 iBT / IELTS 7,0 veya eşdeğeri.",
+   "uyum": 3,
+   "uyum_not": "180 AKTS lisans yeterli, işletme kredisi şartı yazmıyor; ancak GMAT/GRE veya Frankfurt School kabul testi (BT Methods) zorunlu + mülakat. Özel okul: 35.500 € harç."
   },
   {
    "id": "tudelft-mot",
@@ -373,97 +412,11 @@
    "harc": "2027/28 AB dışı kurumsal ücret henüz yayımlanmadı (2026/27 ~25.600 €/yıl, üçüncü taraf)",
    "belgeler": "İngilizce belgesi (puan Belirtilmemiş - sayfayı kontrol edin), GMAT/GRE şartı belirsiz – sayfayı kontrol edin, transkript, motivasyon; APS gerekmez",
    "url": "https://www.tudelft.nl/en/education/programmes/masters/mot/mot/application-and-admission/non-dutch-bsc-degree",
-   "son_kontrol": "2026-11-25"
-  },
-  {
-   "id": "tue-innovation-management",
-   "universite": "Eindhoven University of Technology (TU/e)",
-   "program": "MSc Innovation Management",
-   "ulke": "Hollanda",
-   "sehir": "Eindhoven",
-   "kategori": "Management",
-   "dil": "İngilizce",
-   "basvuru_donemi": "Program sayfasına göre Eylül başlangıcı için son başvuru 1 Mayıs → 1 Mayıs 2027 (Eylül 2027); en az 1 ay erken başvuru önerilir. TU/e Excellence bursu: 1 Ocak 2027 (doğrulanamadı)",
-   "son_tarih": "2027-05-01",
-   "harc": "AB dışı: ~21.700 €/yıl (üçüncü taraf, 2026/27); 2027/28 Belirtilmemiş - sayfayı kontrol edin",
-   "belgeler": "IELTS 6.5 / TOEFL iBT 90 (üçüncü taraf), programa özel ek başvuru belgesi, Osiris; uluslararası lisans için TU/e 'admissions roadmap' sayfasına bakın; APS gerekmez",
-   "url": "https://www.tue.nl/en/education/graduate-school/master-innovation-management/",
-   "son_kontrol": "2026-12-11"
-  },
-  {
-   "id": "rsm-management-innovation",
-   "universite": "Erasmus University Rotterdam – Rotterdam School of Management (RSM)",
-   "program": "MSc Management of Innovation",
-   "ulke": "Hollanda",
-   "sehir": "Rotterdam",
-   "kategori": "Management",
-   "dil": "İngilizce",
-   "basvuru_donemi": "1 Ekim 2026 – 15 Mayıs 2027 (2027/28 akademik yılı); 15 Mayıs'tan sonra test sonucu da kabul edilmez",
-   "son_tarih": "2027-05-15",
-   "harc": "AB dışı kurumsal ücret: 25.800 €/yıl (EUR 'Facts & Figures' sayfası; yıl belirtilmemiş)",
-   "belgeler": "GMAT/GRE (üçüncü taraf kaynaklara göre gerekli – doğrulayın), IELTS 7.0 (üçüncü taraf); APS gerekmez",
-   "url": "https://www.eur.nl/en/master/management-innovation/facts-figures",
-   "son_kontrol": "2026-11-19"
-  },
-  {
-   "id": "twente-business-administration",
-   "universite": "University of Twente",
-   "program": "MSc Business Administration",
-   "ulke": "Hollanda",
-   "sehir": "Enschede",
-   "kategori": "Management",
-   "dil": "İngilizce",
-   "basvuru_donemi": "Üçüncü taraf: AB dışı 1 Mayıs 2027 (Eylül 2027) / 1 Ekim 2026 (Şubat 2027 – geçti); resmi sayfada doğrulanamadı",
-   "son_tarih": null,
-   "harc": "AB dışı: 2026/27 ~18.200 €/yıl, 2027/28 ~18.720 €/yıl (üçüncü taraf) – resmi ücret sayfasını kontrol edin",
-   "belgeler": "İngilizce belgesi (puan Belirtilmemiş - sayfayı kontrol edin); UT Scholarship (3.000–22.000 €) fırsatı; APS gerekmez",
-   "url": "https://www.utwente.nl/en/education/master/programmes/business-administration/tuition-fees/",
-   "son_kontrol": "2026-11-19"
-  },
-  {
-   "id": "rug-tom",
-   "universite": "University of Groningen (RUG)",
-   "program": "MSc Technology and Operations Management",
-   "ulke": "Hollanda",
-   "sehir": "Groningen",
-   "kategori": "Management",
-   "dil": "İngilizce",
-   "basvuru_donemi": "Eylül 2027 girişi için son başvuru: 1 Mayıs 2027 (üçüncü taraf kaynaklar; resmi sayfadan teyit edin)",
-   "son_tarih": "2027-05-01",
-   "harc": "AB dışı: 22.200 €/yıl (2026/27; 2027/28 ücreti henüz açıklanmadı)",
-   "belgeler": "İngilizce yeterlik belgesi (IELTS/TOEFL; asgari puanlar resmi sayfada), lisans diploması ve transkript; APS gerekmez (Hollanda)",
-   "url": "https://www.rug.nl/masters/technology-and-operations-management/",
-   "son_kontrol": "2026-11-19"
-  },
-  {
-   "id": "whu-mim",
-   "universite": "WHU – Otto Beisheim School of Management (özel)",
-   "program": "MSc in Management (Master in Management)",
-   "ulke": "Almanya",
-   "sehir": "Vallendar / Düsseldorf",
-   "kategori": "Management",
-   "dil": "İngilizce",
-   "basvuru_donemi": "Eylül 2027 başlangıç: vize gerektiren adaylar için 30 Nisan 2027, AB/vizesiz adaylar için 31 Mayıs 2027 (üçüncü taraf kaynaklar – resmi sayfadan teyit edin)",
-   "son_tarih": "2027-04-30",
-   "harc": "Toplam ~40.400 € (120 AKTS yolu, üçüncü taraf) – resmi sayfayı kontrol edin",
-   "belgeler": "GMAT (min. ~555) veya GRE / GTEBS, İngilizce belgesi; APS Türkiye için gerekmez",
-   "url": "https://www.mimineurope.com/programs/whu-otto-beisheim/deadlines",
-   "son_kontrol": "2026-11-20"
-  },
-  {
-   "id": "stuttgart-ggi-eng",
-   "universite": "Universität Stuttgart",
-   "program": "M.Sc. Geodesy and Geoinformatics Engineering",
-   "ulke": "Almanya",
-   "sehir": "Stuttgart",
-   "kategori": "Geomatik",
-   "dil": "Almanca/İngilizce – sayfayı kontrol edin",
-   "basvuru_donemi": "Kış veya yaz döneminde başlanabilir. DAAD: AB başvuruları 1 Aralık 2026 – 15 Ocak 2027 ve 15 Mayıs – 15 Temmuz 2027 (WS 2027/28). AB dışı tarih Belirtilmemiş - sayfayı kontrol edin",
-   "son_tarih": null,
-   "harc": "AB dışı: 1.500 €/dönem (Baden-Württemberg) + dönem katkı payı",
-   "belgeler": "Lisans diploması, dil belgesi; başvuru uni-assist veya üniversite portalı üzerinden; APS gerekmez",
-   "url": "https://www.uni-stuttgart.de/en/study/study-programs/Geodesy-and-Geoinformatics-Engineering-M.Sc.",
-   "son_kontrol": "2026-11-20"
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": false,
+   "ingilizce_kanit": "TU Delft genel kuralı: muafiyet yalnızca AU/CA/IE/NZ/UK/US vatandaşlarına; başka ülkede İngilizce lisans muafiyet sağlamaz. IELTS 7.0 (bölüm 6.5), TOEFL iBT, Cambridge C1/C2 ≥185.",
+   "uyum": 4,
+   "uyum_not": "Sayfa: 'yalnızca mühendislik, teknoloji veya doğa bilimlerinde tek disiplinli BSc' kabul ediliyor – İnşaat Mühendisliği uygun. Türk lisansı için CGPA ≥3.0/4. Seçmeli kabul (deneme 1000–1500 kelime), son tarih 15 Ocak; ön-master gerekmez."
   },
   {
    "id": "hcu-geodesy-geoinformatics",
@@ -478,7 +431,11 @@
    "harc": "Öğrenim ücreti yok (Hamburg devlet üniversitesi); dönem katkı payı – tutar belirtilmemiş",
    "belgeler": "HCU genel ve programa özel kabul yönetmeliği (BZO-MSc-Geo-24) şartları, başvuru kontrol listesi; dil puanı Belirtilmemiş - sayfayı kontrol edin",
    "url": "https://www.hcu-hamburg.de/en/master/geo",
-   "son_kontrol": "2026-11-21"
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": true,
+   "ingilizce_kanit": "Kabul yönetmeliği (BZO 2024): Yalnız İngilizce 'Hidrografi' uzmanlığında İngilizce kanıtı: TOEFL iBT 88 / IELTS 6,0 / telc B2 / Cambridge PET-A veya FCE / UNIcert II / PTE 70 VEYA 'en az bir yıl İngilizce bir programda tam zamanlı öğrenim belgesi' VEYA lisede İngilizce notu 'iyi' (Alman sisteminde ≤2,3) → Lisans İngilizce ise (veya en az 1 yıl İngilizce öğrenim belgesiyle) kabul. Jeodezi ve Geoinformatik uzmanlıkları Almanca.",
+   "uyum": 5,
+   "uyum_not": "Jeodezi/geoinformatik veya ilgili teknik/mühendislik lisansı; Hidrografi için jeodezik ölçme, ağlar, dengeleme, fotogrametri, uzaktan algılama vb. listesinden en az 3 alan – geomatik lisansı karşılıyor."
   },
   {
    "id": "maastricht-ib-strategy-innovation",
@@ -489,11 +446,15 @@
    "kategori": "Management",
    "dil": "İngilizce",
    "basvuru_donemi": "Şubat 2027 başlangıcı: AB dışı son tarih 1 Aralık 2026; Eylül 2027 son tarihi henüz yayımlanmadı (önceki döngü: AB dışı 1 Mayıs)",
-   "son_tarih": "2026-12-01",
+   "son_tarih": null,
    "harc": "AB dışı (kurumsal): 21.500 €/yıl (2026/27); AB: 2.694 €",
    "belgeler": "İşletme/ekonomi altyapısı, İngilizce yeterlik belgesi (IELTS/TOEFL – puan için kabul şartları PDF'ine bakın), GMAT/GRE durumu için sayfayı kontrol edin, APS gerekmez",
    "url": "https://www.maastrichtuniversity.nl/education/master/programmes/international-business-strategy-and-innovation/admission-requirements",
-   "son_kontrol": "2026-11-21"
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": true,
+   "ingilizce_kanit": "UM SBE dil akış şeması: 'Öğretim dili yalnızca İngilizce olan bir lisans/master derecesine sahipseniz dil şartını otomatik karşılarsınız' – üniversiteden tamamen İngilizce eğitim beyan yazısı yüklenmeli (ülke kısıtı yok). Not: şema 2023 tarihli PDF; 2026/27 program sayfası AB dışı vatandaşların 'İngilizce yeterlilik kanıtı' sunmasını istiyor – beyan yazısının kabulünü masteradmissions-sbe@maastrichtuniversity.nl ile teyit edin. UM, şüphe halinde ek şart koyabilir.",
+   "uyum": 3,
+   "uyum_not": "Uluslararası lisans sahibi herkes 'kabul edilebilir'; ek olarak istatistik dersleri açıklaması ve akademik yetenek kanıtı (portföy VEYA GMAT ≥515) isteniyor. İşletme lisansı şart değil, ancak içerik tamamen işletme/strateji; mühendislik altyapısıyla doğrudan ilişkisi zayıf. Not: listedeki 2026-12-01 son tarihi Şubat 2027 girişine ait, geçti; Eylül 2027 tarihi henüz yayımlanmadı."
   },
   {
    "id": "tuberlin-imes",
@@ -508,7 +469,11 @@
    "harc": "Öğrenim ücreti yok (devlet üniversitesi); dönem katkı payı – tutar belirtilmemiş",
    "belgeler": "İngilizce C1 belgesi, lisans diploması ve imzalı başvuru formu posta ile uni-assist'e süre içinde ulaşmalı (Mastersportal); GMAT/GRE: Belirtilmemiş - sayfayı kontrol edin; University of Twente ile ortak program",
    "url": "https://www.imes.tu-berlin.de/",
-   "son_kontrol": "2026-11-22"
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": false,
+   "ingilizce_kanit": "Program: C1 İngilizce kanıtı şart. TU Berlin genel listesi: TOEFL iBT ≥5 (95+), IELTS 7, Cambridge C1 Advanced, UNIcert III, PTE 76, Oxford Test of English C1, DAAD/ZEMS değerlendirmesi. İngilizce lisans/eğitim dili belgesi listede yok (program kurulu muafiyet kararı verebilir – sorulmalı).",
+   "uyum": 4,
+   "uyum_not": "İktisat/işletme, sosyal bilimler, mühendislik, fen veya ilgili lisanslar kabul – mühendisler açıkça uygun. Sıralama lisans notu + ek kriterlerle; kısıtlı kontenjan."
   },
   {
    "id": "potsdam-rsiv",
@@ -523,22 +488,11 @@
    "harc": "Harç yok (listeleme sitelerine göre); yalnızca dönem katkı payı ödeniyor",
    "belgeler": "İngilizce yeterlik belgesi ve kabul yönetmeliğindeki ön koşullar (Zulassungsordnung). Uzaktan algılama, CBS ve görselleştirme odaklı 4 dönemlik program.",
    "url": "https://uni-potsdam.de/en/studium/what-to-study/master/remote-sensing",
-   "son_kontrol": "2026-11-23"
-  },
-  {
-   "id": "tilburg-strategic-management",
-   "universite": "Tilburg University",
-   "program": "MSc Strategic Management (Consultancy / Entrepreneurship / Leadership iz seçenekleri)",
-   "ulke": "Hollanda",
-   "sehir": "Tilburg",
-   "kategori": "Management",
-   "dil": "İngilizce",
-   "basvuru_donemi": "Şubat 2027 girişi için AB dışı son tarih 1 Ekim 2026'ydı (kapandı). Eylül 2027 girişi için Tilburg'un genel kuralı: AB dışı 1 Nisan 2027 (Ağustos sonu başlangıç). Program sayfasından teyit edin; Consultancy izi yalnızca Eylül'de başlıyor",
-   "son_tarih": "2027-04-01",
-   "harc": "AB dışı: 19.900 €/yıl (2026/27)",
-   "belgeler": "İngilizce yeterlik belgesi (IELTS/TOEFL), işletme alanında ön koşul dersleri. FUNED bursu (10.800 €, son tarih 1 Şubat 2027).",
-   "url": "https://www.tilburguniversity.edu/education/masters-programs/strategic-management",
-   "son_kontrol": "2026-11-24"
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": true,
+   "ingilizce_kanit": "Program B2 İngilizce istiyor; Potsdam dil sayfasına göre B2 için 'İngilizcenin tek öğretim dili olduğu bir programın tamamlanması' (diploma, transkript, diploma eki veya resmi eğitim dili belgesi) kabul → Lisans tamamen İngilizce ise kabul ediliyor. Ayrıca başvuruda Almanca A2 kanıtı şart.",
+   "uyum": 3,
+   "uyum_not": "Geobilim/coğrafya/fizik/matematik/çevre/bilişim veya benzeri lisans; geobilim, biyoloji, fizik, kimya veya bilişimde en az 36 kredi + 12 kredi matematik + 12 kredi geobilim isteniyor. Geomatik derslerinin 'geobilim' sayılması komisyona bağlı."
   },
   {
    "id": "hsnb-geodesy-geoinformatics",
@@ -553,7 +507,11 @@
    "harc": "Devlet üniversitesi – harç ücreti yok (dönem katkı payı ayrıca; tutarı sayfadan teyit edin)",
    "belgeler": "İngilizce yeterlik belgesi (puan için başvuru sayfasına bakın), uni-assist üzerinden başvuru, geodezi/harita/jeoloji/coğrafya/geoinformatik alanında 210 AKTS'lik lisans; gerekirse hazırlık dönemi",
    "url": "https://www.hs-nb.de/en/courses-of-study/postgraduate-courses/geodesy-and-geoinformatics-meng/application/",
-   "son_kontrol": "2026-11-26"
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": true,
+   "ingilizce_kanit": "Resmi sayfa: B2 – TOEFL 72-94, IELTS 5,5-6,0, Cambridge B2 First VEYA 'öğretim dili esas olarak İngilizce olan bir lisans derecesi' veya İngilizce konuşulan bölgede 3 yıl yaşamış olmak → Lisans İngilizce ise test gerekmez.",
+   "uyum": 5,
+   "uyum_not": "4 yıllık jeodezi, ölçme, jeoloji, coğrafya veya geoinformatik lisansı isteniyor – geomatik doğrudan uygun. AB dışı öğrenciler genelde Mart'ta başlayan hazırlık dönemine (presemester) alınıyor; uni-assist başvurusu 1 Nisan–31 Mayıs, başlangıç ertesi yıl Mart."
   },
   {
    "id": "hka-geomatics",
@@ -568,7 +526,11 @@
    "harc": "Baden-Württemberg: AB dışı öğrenciler için 1.500 €/dönem + dönem katkı payı (eyalet kuralı) – sayfadan teyit edin",
    "belgeler": "Geomatik/ölçme lisans diploması, dil yeterliği (Almanca), uni-assist/HKA portalı – Belirtilmemiş - sayfayı kontrol edin",
    "url": "https://www.h-ka.de/bewerben-fuer-master/bewerben",
-   "son_kontrol": "2026-11-28"
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": null,
+   "ingilizce_kanit": "Resmi HKA program sayfasına erişilemedi (bağlantılar 404); öğretim dili ve dil şartı doğrulanamadı. Üçüncü taraf kaynaklar çelişkili (İngilizce / Almanca), bir kaynak WS 2027/28'den 'Geodata Science' adıyla devam edeceğini yazıyor – doğrulanmadı.",
+   "uyum": 4,
+   "uyum_not": "Geomatik/ölçme lisansı mezunlarına yönelik bir master (programs.json bilgisi); resmi kabul şartları doğrulanamadığı için kesin değil."
   },
   {
    "id": "tum-transportation-systems",
@@ -583,7 +545,11 @@
    "harc": "AB dışı: program belgesinde 6.000 €/dönem; TUM resmi harç sayfasına göre WS 2027/28'den itibaren AB dışı yeni öğrenciler için 4.600 € veya 6.800 €/dönem → muhtemelen 6.800 €/dönem + öğrenci birliği katkı payı",
    "belgeler": "İngilizce yeterlik belgesi (üçüncü taraf: IELTS 6.5 / TOEFL iBT 88 – resmi sayfada tanınan sertifikaları kontrol edin), yetenek değerlendirmesi, TUMonline üzerinden belge yükleme; APS gerekmez",
    "url": "https://www.tum.de/en/studies/degree-programs/detail/transportation-systems-master-of-science-msc",
-   "son_kontrol": "2026-11-29"
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": true,
+   "ingilizce_kanit": "FPSO §36: TOEFL ≥88 / IELTS ≥6,5 / Cambridge YA DA lisansta İngilizce sınavlı modüllerden 60 kredi → İTÜ %30 İngilizce programında bile transkriptte ≥60 AKTS İngilizce ders varsa kabul (kontrol edin). TUM genel kuralı: Lisansın en az %50'si İngilizce ise transkript/diploma (dil yazmıyorsa üniversiteden resmi yazı) İngilizce kanıtı olarak kabul ediliyor → Lisans tamamen (%100) İngilizce ise kabul ediliyor; %30 İngilizce ise bu yol yetmez.",
+   "uyum": 5,
+   "uyum_not": "Kabul edilen lisanslar arasında Bauingenieurwesen (inşaat) ilk sırada. Müfredat analizinde şehir/bölge planlama, trafik mühendisliği, yol yapımı derslerinden toplam en az 15 puan şart (bu dersler 2 kat sayılır) – İTÜ inşaatın ulaştırma dersleri bunu karşılar. Geçme ≥70 puan (1. aşama)."
   },
   {
    "id": "twente-cme",
@@ -598,7 +564,144 @@
    "harc": "AB dışı (tam zamanlı): 22.320 €/yıl (2027/28); 2026/27: 21.700 €",
    "belgeler": "Mühendislik lisansı (yüksek kalite), not ortalaması azami ölçeğin ≥%75'i ve/veya sınıfın ilk %10'u, mühendislik + yönetim motivasyonu; IELTS Academic 6.5 (her bölüm ≥6.0) veya TOEFL iBT (Eylül 2027'den itibaren: Ocak 2026 öncesi testler 100/bölüm ≥25; sonrası yeni ölçek 5, konuşma ≥4.5); 2 yıl; APS gerekmez",
    "url": "https://www.utwente.nl/en/education/master/programmes/construction-management-engineering/",
-   "son_kontrol": "2026-12-11"
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": false,
+   "ingilizce_kanit": "UT muafiyet sayfası yalnızca AU/CA/IE/NZ/UK/US ve Hollanda diplomasını sayıyor; Türkiye için sonuç belirtilmemiş. CME uygunluk testinde 'Hollanda dışı derece: ≥3 yıl, o ülkede fiziksel öğrenim ve belgelerde tamamen İngilizce öğretim' koşulu da geçiyor, ancak 'üniversiteden beyan/yeterlilik yazısı sayılmaz' – Diploma Eki'nde İngilizce yazıyorsa study@utwente.nl'e sorun. Aksi halde IELTS 6.5 (bölüm 6.0), Cambridge CAE/CPE ≥176 (bölüm 169), PTE 63, LanguageCert 70, TOEFL iBT 5.0.",
+   "uyum": 5,
+   "uyum_not": "Uygunluk testi 'İnşaat Mühendisliği veya Yapı Mühendisliği gibi ilgili alan' derecesini açıkça istiyor + ≥3 aylık araştırma projesi (LC3 tezi uygun) + araştırma yöntemi dersi; GPA ülkeye göre (örn. %75 veya 3.0/4). Doğrudan kabul."
+  },
+  {
+   "id": "tum-civil-engineering",
+   "universite": "Technische Universität München (TUM)",
+   "program": "M.Sc. Civil Engineering (Bauingenieurwesen)",
+   "ulke": "Almanya",
+   "sehir": "München",
+   "kategori": "İnşaat",
+   "dil": "Almanca veya İngilizce (seçilen uzmanlık alanına göre; bazı alanlar Almanca – modül dillerini kontrol edin)",
+   "basvuru_donemi": "Kış dönemi (Ekim): 1 Nisan – 31 Mayıs 2027; yaz dönemi: 1 Kasım – 15 Ocak (TUMonline)",
+   "son_tarih": "2027-05-31",
+   "harc": "AB dışı öğrenciler: program sayfasında 6.000 €/dönem yazıyor (TUM harç sayfasında WS 2027/28 için güncellenmiş tutarları kontrol edin) + 97 € öğrenci katkı payı; harç muafiyeti/burs mümkün",
+   "belgeler": "Almanca VEYA İngilizce dil belgesi, transkript (≥140 AKTS), CV, yetenek değerlendirmesi (müfredat analizi + not; 70–79 puan arası 2. aşama), uni-assist VPD (yurt dışı lisans), APS gerekmez",
+   "url": "https://www.tum.de/en/studies/degree-programs/detail/civil-engineering-master-of-science-msc",
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": true,
+   "ingilizce_kanit": "FPSO §36: Almanca dil belgesi VEYA İngilizce test (TOEFL ≥88, IELTS ≥6,5, Cambridge). FPSO'da kredi alternatifi yok; ancak TUM genel kuralı: Lisansın en az %50'si İngilizce ise transkript/diploma (veya üniversiteden resmi yazı) kabul → Lisans tamamen İngilizce ise kabul ediliyor, %30 İngilizcede test gerekir.",
+   "uyum": 5,
+   "uyum_not": "Kabul şartı inşaat mühendisliği veya benzeri lisans; müfredat analizi TUM B.Sc. Bauingenieurwesen'e göre yapılıyor. Uzmanlıklar arasında betonarme yapılar (Concrete structures), enerji verimli ve sürdürülebilir planlama-yapım, temel/zemin mekaniği var – LC3 düşük karbonlu çimento tezine doğrudan uyuyor. Geçme ≥80 puan (1. aşama)."
+  },
+  {
+   "id": "tum-environmental-engineering",
+   "universite": "Technische Universität München (TUM)",
+   "program": "M.Sc. Environmental Engineering",
+   "ulke": "Almanya",
+   "sehir": "München",
+   "kategori": "İnşaat",
+   "dil": "İngilizce",
+   "basvuru_donemi": "Kış dönemi (Ekim): 1 Ocak – 31 Mayıs 2027; yaz dönemi: 1 Ekim – 15 Ocak (TUMonline)",
+   "son_tarih": "2027-05-31",
+   "harc": "AB dışı öğrenciler: program sayfasında 6.000 €/dönem yazıyor (TUM harç sayfasında WS 2027/28 için güncellenmiş tutarları kontrol edin) + 97 € öğrenci katkı payı; harç muafiyeti/burs mümkün",
+   "belgeler": "İngilizce yeterlik kanıtı, transkript (≥140 AKTS), CV, yetenek değerlendirmesi (müfredat + not; 60–69 puan arası mülakat), uni-assist VPD (yurt dışı lisans), APS gerekmez",
+   "url": "https://www.tum.de/en/studies/degree-programs/detail/environmental-engineering-master-of-science-msc",
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": true,
+   "ingilizce_kanit": "FPSO §36: TOEFL ≥88 / IELTS ≥6,5 / Cambridge / TUM 'English C1 Gateway to Masters' VEYA lisansta İngilizce sınavlı modüllerden 30 kredi → İTÜ %30 İngilizce programında bile transkriptte ≥30 AKTS İngilizce ders varsa kabul. Ayrıca TUM genel kuralı: lisansın ≥%50'si İngilizce ise transkript yeterli.",
+   "uyum": 4,
+   "uyum_not": "Referans TUM B.Sc. Umweltingenieurwesen: yüksek matematik (15), teknik mekanik (10), hidromekanik/termodinamik (10), kimya (10), su ve ulaştırma (hidroloji, su yapıları, ulaştırma planlama; 15). İnşaat lisansı çoğunu karşılar; kimya ve termodinamik kredisi az ise puan düşer. Geçme ≥70 puan (1. aşama)."
+  },
+  {
+   "id": "bruface-civil-engineering",
+   "universite": "Université libre de Bruxelles (ULB) & Vrije Universiteit Brussel (VUB) – Brussels Faculty of Engineering (Bruface)",
+   "program": "Master in Civil Engineering (Bruface, ortak diploma)",
+   "ulke": "Belçika",
+   "sehir": "Brüksel",
+   "kategori": "İnşaat",
+   "dil": "İngilizce",
+   "basvuru_donemi": "AB dışı: Bruface masterları için son tarih 31 Mart (ULB Brussels School of Engineering sayfası; VUB 2027-28 takviminde Bruface 31 Mart). Başvuru ULB platformundan, ULB+VUB'ye çift kayıt",
+   "son_tarih": "2027-03-31",
+   "harc": "2026/27'den itibaren Bruface öğrencileri ULB ücretini öder: AB dışı (muaf ülke listesinde olmayan) 1.194 € + 4.175 € ek = 5.369 €/yıl (ULB resmi sayfası; 2027/28 ayrıca yayımlanmadı)",
+   "belgeler": "Mühendislik bilimleri lisansı (≥3 yıl/180 AKTS); İnşaat için GPA ≥3.33/4 (B+) ve matematik ≥3.2/4; ≥20 AKTS matematik + 15 AKTS temel bilim; İngilizce kanıtı (öğretim dili İngilizce ise kurum belgesi yeterli; aksi halde TOEFL iBT 79 / IELTS 6.5 / Cambridge 170 / ITACE B2); GRE sayfada belirtilmemiş",
+   "url": "https://bruface.research.vub.be/how-to-apply/how-to-apply",
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": true,
+   "ingilizce_kanit": "Bruface/VUB sayfası: 'İngilizcenin öğretim dili olduğu bir yükseköğretim diploması' veya önceki kurumdan öğretim dilinin İngilizce olduğunu belirten belge kabul ediliyor (ülke kısıtı yok). İTÜ'nün %100 İngilizce programı için resmi yazı yeterli olmalı.",
+   "uyum": 5,
+   "uyum_not": "Doğrudan İnşaat Mühendisliği master'ı; ancak GPA ≥3.33/4 ve matematik ≥3.2/4 eşiği yüksek – not ortalaması buna uyuyorsa kabul şansı iyi, IELTS gerekmiyor."
+  },
+  {
+   "id": "ugent-civil-engineering",
+   "universite": "Ghent University (UGent)",
+   "program": "Master of Science in Civil Engineering (majör: Construction Design / Dredging and Offshore Engineering)",
+   "ulke": "Belçika",
+   "sehir": "Gent",
+   "kategori": "İnşaat",
+   "dil": "İngilizce",
+   "basvuru_donemi": "2027-28: vize gereken öğrenciler 1 Nisan 2027'den önce; vize gerekmeyenler 1 Haziran'dan önce",
+   "son_tarih": "2027-03-31",
+   "harc": "AB dışı tarife B: 305,40 € sabit + 31 €/AKTS + 81,90 €/AKTS ek → 60 AKTS için 7.079,40 €/yıl (UGent 2027-28 AB dışı ücret belgesi; Türkiye muafiyet listesinde değil)",
+   "belgeler": "Bireysel başvuru; İnşaat Mühendisliği ana dalında akademik BSc (≥3 yıl); GRE General Test (Quantitative Reasoning) sonucu zorunlu; İngilizce CEFR B2",
+   "url": "https://studiekiezer.ugent.be/2027/master-of-science-in-civil-engineering-en/starten",
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": true,
+   "ingilizce_kanit": "UGent muafiyet sayfası: Lizbon Tanıma Sözleşmesi'ni onaylayan veya Avrupa Yükseköğretim Alanı (EHEA) ülkelerinde ≥1 yıl / 60 AKTS İngilizce eğitimi resmi belgeyle tamamlayanlar muaf. Türkiye EHEA üyesi ve Lizbon Sözleşmesi tarafı → İTÜ'den ≥60 AKTS İngilizce ders belgesi ile IELTS gerekmez (yalnız B2 düzeyi isteniyor).",
+   "uyum": 5,
+   "uyum_not": "Program İnşaat Mühendisliği ana dallı BSc'yi ön koşulsuz kabul ediyor; içerik (yapı tasarımı, kıyı/offshore) birebir. Engel: GRE Quant zorunlu."
+  },
+  {
+   "id": "vub-ugent-slm-urban-land",
+   "universite": "Vrije Universiteit Brussel (VUB) & Ghent University (UGent) – ortak program",
+   "program": "Master of Science in Sustainable Land Management – Urban Land Engineering izi",
+   "ulke": "Belçika",
+   "sehir": "Gent (1. yıl) / Brüksel (2. yıl)",
+   "kategori": "Geomatik",
+   "dil": "İngilizce",
+   "basvuru_donemi": "VUB 2027-28 genel takvimi: AB dışı yabancı diplomalı adaylar 1 Nisan 2027'den önce (son gün 31 Mart); programın başvuru kanalını (VUB/UGent) teyit edin",
+   "son_tarih": "2027-03-31",
+   "harc": "Program sayfasında tutar yok; VUB AB dışı 2026/27 tarifesi çoğu master için 2.200 € sabit + 52 €/AKTS (60 AKTS ≈ 5.320 €), 2026 revizyonunda bazı programlar 2.600 € sabit. Ortak programda hangi kurumun ücretinin uygulandığı Belirtilmemiş - sayfayı kontrol edin",
+   "belgeler": "Mühendislik veya uygulamalı bilimlerde akademik lisans (İnşaat Mühendisliği açıkça sayılıyor); giriş sınavı yok; İngilizce B2 kanıtı (öğretim dili belgesi kabul); test sonuçları ≤5 yıl",
+   "url": "https://www.vub.be/en/studying-vub/all-study-programmes-vub/bachelors-and-masters-programmes-vub/master-sustainable-land-management/master-sustainable-land-management-admission-enrolment",
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": true,
+   "ingilizce_kanit": "VUB program sayfası: öğretim dilinin İngilizce olduğunu gösteren belge kabul ediliyor; alternatif TOEFL iBT 79 / IELTS 6.5 / Cambridge 170 / ITACE B2.",
+   "uyum": 4,
+   "uyum_not": "İnşaat Mühendisliği lisansı kabul listesinde açıkça var; müfredat Arazi Bilgi Sistemleri, Uzaktan Algılama, jeoistatistik, jeoteknik, taramacılık/offshore ve su dirençli kentler içeriyor – geomatik+inşaat+sürdürülebilirlik kesişimi. Ölçme/jeodezi dersi yok."
+  },
+  {
+   "id": "kuleuven-civil-engineering",
+   "universite": "KU Leuven",
+   "program": "Master of Civil Engineering (120 AKTS)",
+   "ulke": "Belçika",
+   "sehir": "Leuven",
+   "kategori": "İnşaat",
+   "dil": "İngilizce",
+   "basvuru_donemi": "AB dışı vatandaşlar: 1 Mart; AB/AEA: 1 Haziran (resmi kabul koşulları sayfası; geç başvurular da alınabiliyor ama önerilmiyor)",
+   "son_tarih": "2027-03-01",
+   "harc": "AB dışı: ~9.493 €/yıl (2026/27, üçüncü taraf); 2027 girişi için 11.889,40 € gösteren üçüncü taraf kaynak da var – resmi KU Leuven ücret hesaplayıcısını kontrol edin",
+   "belgeler": "KU Leuven İnşaat Mühendisliği BSc'sine denk diploma; GRE zorunlu (AEA/İngiltere/İsviçre lisansı olanlar hariç; ETS kodu 0749); Mühendislik Fakültesi resmi dil şartları",
+   "url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_55799916/toelatingsvoorwaarden",
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": false,
+   "ingilizce_kanit": "Mühendislik Fakültesi dil şartı: bilinen muafiyetler yalnızca Avustralya, İngilizce konuşulan Kanada, İrlanda, Yeni Zelanda, İngiltere, ABD'de İngilizce derece (ve Flaman/Belçika diploması). Türkiye için muafiyet yok; IELTS yerine TOEFL iBT veya Cambridge CAE/CPE (fakülte sayfalarında 176, bölüm 169) kullanılabilir.",
+   "uyum": 5,
+   "uyum_not": "Doğrudan İnşaat Mühendisliği master'ı, İTÜ lisansı içerik olarak denk; fakat GRE zorunlu, dil sınavı şart ve son tarih erken (1 Mart)."
+  },
+  {
+   "id": "kuleuven-vub-geography",
+   "universite": "KU Leuven & Vrije Universiteit Brussel (ortak diploma)",
+   "program": "Master of Geography (Geo-information Sciences modülü)",
+   "ulke": "Belçika",
+   "sehir": "Leuven / Brüksel",
+   "kategori": "Geomatik",
+   "dil": "İngilizce",
+   "basvuru_donemi": "Başvuru KU Leuven Admissions Office üzerinden; uluslararası başvurular için kabul komisyonu Haziran sonuna kadar karar veriyor. AB dışı son tarih kabul koşulları sayfasında Belirtilmemiş - sayfayı kontrol edin",
+   "son_tarih": null,
+   "harc": "Belirtilmemiş - sayfayı kontrol edin (KU Leuven ücret hesaplayıcısı)",
+   "belgeler": "Ön koşul AKTS: 6 beşeri coğrafya, 6 fiziki coğrafya, 6 CBS, 9 matematik/istatistik, 3 temel programlama; ilgili derslerin İngilizce ders tanımları ve not sistemi açıklaması (QS/THE ilk 200 üniversite mezunları muaf); İngilizce sınavı",
+   "url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_56208770/toelatingsvoorwaarden",
+   "son_kontrol": "2026-12-11",
+   "ielts_gerekmez": false,
+   "ingilizce_kanit": "Sayfa: muafiyet yalnızca AU, İngilizce Kanada, İrlanda, NZ, UK, ABD'de tamamen İngilizce derece veya Belçika diploması; 'tamamen İngilizce bir program izlemiş olsa bile başka hiçbir diploma kabul edilmez'. Sınav: TOEFL iBT 94 (yeni ölçek 4.5), IELTS 7.0, Cambridge C1/C2 ≥185 → IELTS yerine Cambridge/TOEFL.",
+   "uyum": 3,
+   "uyum_not": "Geo-information Sciences modülü (Advanced Earth Observation, GIS Programming, Geo-AI) geomatik ilgisine uyuyor; ancak beşeri ve fiziki coğrafya ön koşulları (6'şar AKTS) İnşaat+Geomatik transkriptinde eksik kalabilir."
   }
  ]
 }
