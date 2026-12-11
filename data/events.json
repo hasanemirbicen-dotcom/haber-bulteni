@@ -239,6 +239,22 @@
    "neden_onemli": "CERN ve BM uydu merkezi UNOSAT'ın düzenlediği, dünyanın her yerinden öğrencileri bir araya getiren bir hafta sonu hackathonu. Bu yılın odağı yer gözlemi dahil uzay uygulamaları. Kuantum deneyimi gerekmiyor ve online ön eğitim veriliyor; uzaktan algılamayla ilgilenen bir geomatik öğrencisi için CERN'de ağ kurma fırsatı.",
    "url": "https://indico.cern.ch/event/1749971/overview",
    "kaynak": "CERN IdeaSquare & UNOSAT"
+  },
+  {
+   "id": "jisdm-2027-delft",
+   "baslik": "JISDM 2027 – 7th Joint International Symposium on Deformation Monitoring",
+   "tur": "Konferans",
+   "alan": "Deformasyon izleme, jeodezi, GNSS, LiDAR, fotogrametri",
+   "tarih": "2027-04-14",
+   "tarih_metin": "14–16 Nisan 2027",
+   "yer": "Delft, Hollanda",
+   "ucret": "BSc ve MSc öğrencileri: 100 € (erken kayıt, 19 Şubat 2027'ye kadar), 150 € (normal kayıt, 31 Mart 2027'ye kadar)",
+   "destek": null,
+   "basvuru_son": "2027-01-07",
+   "kabul": "Vize davet mektubu için kabul edilmiş bildiri, JISDM 2027 kaydı ve e-postayla gönderilen CV gerekiyor.",
+   "neden_onemli": "FIG Komisyon 6, IAG Komisyon 4 ve ISPRS Komisyon II'nin ortak düzenlediği bu sempozyum, jeodezi ile yapı mühendisliğini deformasyon izlemede buluşturuyor. Lisans öğrencileri 100–150 € gibi düşük bir ücretle TU Delft'te katılabiliyor. Bildiri özeti son tarihi 7 Ocak 2027; katılım kaydı 31 Mart 2027'ye kadar açık.",
+   "url": "https://jisdm2027.tudelft.nl/registration",
+   "kaynak": "TU Delft / FIG Komisyon 6, IAG Komisyon 4, ISPRS Komisyon II"
   }
  ]
 }

@@ -188,12 +188,12 @@
    "sehir": "Würzburg",
    "kategori": "Geomatik",
    "dil": "İngilizce",
-   "basvuru_donemi": "Her yıl 15 Mayıs'a kadar → 15 Mayıs 2027 (Ekim 2027 başlangıç)",
+   "basvuru_donemi": "Her yıl 15 Mayıs gece yarısına (CEST) kadar → 15 Mayıs 2027 (Ekim 2027 kış dönemi başlangıcı); geç başvurular o yıl değerlendirilmez",
    "son_tarih": "2027-05-15",
-   "harc": "EAGLE sitesine göre ~100 €/dönem (katkı payı); öğrenim ücreti belirtilmemiş",
-   "belgeler": "EAGLE çevrimiçi başvuru formu, İngilizce belgesi (puan belirtilmemiş), APS gerekmez",
-   "url": "https://eagle-science.org/",
-   "son_kontrol": "2026-11-19"
+   "harc": "EAGLE sitesine göre öğrenim ücreti yok; Würzburg Üniversitesi'ne dönem katkı payı yaklaşık 100 €/dönem (~200 €/yıl, yıla göre değişir)",
+   "belgeler": "Tek PDF (İngilizce): motivasyon mektubu (~1 sayfa), 2 referanslı CV, lisans diploması + not dökümü, uzaktan algılama/mekânsal veri analizinde ≥10 AKTS, istatistik/modelleme/programlama/UA-CBS'de ≥5 AKTS; İngilizce: TOEFL 72 / IELTS 6.0 / B2 veya İngilizce lisans; Almanca A2 kabulden sonra 1 yıl içinde; APS gerekmez",
+   "url": "https://eagle-science.org/apply/",
+   "son_kontrol": "2026-12-11"
   },
   {
    "id": "tudelft-geomatics",
@@ -293,12 +293,12 @@
    "sehir": "München",
    "kategori": "Management",
    "dil": "İngilizce",
-   "basvuru_donemi": "DAAD'a göre her yıl 1 Nisan – 31 Mayıs (WS); resmi TUM sayfasında doğrulanamadı",
-   "son_tarih": null,
-   "harc": "AB dışı: 4.000 €/dönem (DAAD); TUM, AB dışı yeni öğrenciler için WS 2027/28'den itibaren yüksek lisans harcını 4.600 € veya 6.800 €/dönem'e çıkarıyor (şu an 4.000/6.000 €)",
-   "belgeler": "İngilizce belgesi, GMAT (TUM broşürüne göre ≥640 istenebilir – kontrol edin), yetenek değerlendirmesi; APS gerekmez; TUMonline",
+   "basvuru_donemi": "Kış dönemi için 1 Nisan – 31 Mayıs (resmi TUM sayfası) → 31 Mayıs 2027 (WS 2027/28); tüm belgeler bu süre içinde TUMonline'a yüklenmeli",
+   "son_tarih": "2027-05-31",
+   "harc": "AB dışı: program sayfasına göre 4.000 €/dönem + 97 € öğrenci katkı payı; TUM harç sayfasına göre WS 2027/28'den itibaren yeni AB dışı yüksek lisans öğrencileri için 4.600 € veya 6.800 €/dönem (bu program muhtemelen 4.600 € – sayfayı kontrol edin)",
+   "belgeler": "İngilizce yeterlilik belgesi (son başvuru tarihinden önce), yetenek değerlendirmesi (puanlamaya göre doğrudan kabul/ret veya 40–50 soruluk çevrimiçi kabul testi); GMAT Türkiye için isteğe bağlı (iyi puan ek puan getirir; Çin, Hindistan, Pakistan, Mısır, Bangladeş için ≥%65 yüzdelik zorunlu); APS gerekmez; TUMonline",
    "url": "https://www.tum.de/en/studies/degree-programs/detail/management-main-location-munich-master-of-science-msc",
-   "son_kontrol": "2026-11-19"
+   "son_kontrol": "2026-12-11"
   },
   {
    "id": "tum-management-heilbronn",
@@ -308,12 +308,12 @@
    "sehir": "Heilbronn",
    "kategori": "Management",
    "dil": "İngilizce",
-   "basvuru_donemi": "DAAD'a göre her yıl 1 Nisan – 31 Mayıs (WS 2027/28); resmi TUM sayfasında doğrulanamadı",
-   "son_tarih": null,
-   "harc": "Kaynaklar çelişkili (DAAD: ücret yok; TUM 2024/25'ten beri AB dışından ücret alıyor). TUM, AB dışı yeni öğrenciler için WS 2027/28'den itibaren yüksek lisans harcını 4.600 € veya 6.800 €/dönem'e çıkarıyor (şu an 4.000/6.000 €) – Belirtilmemiş - sayfayı kontrol edin",
-   "belgeler": "İngilizce belgesi (üçüncü taraf: IELTS 6.5), GMAT ≥640 (TUM broşürü; bazı ülkeler için zorunlu, Türkiye için kontrol edin), yetenek değerlendirmesi; başvuru ücreti ~75 € (doğrulanmadı); APS gerekmez",
+   "basvuru_donemi": "Kış dönemi için 1 Nisan – 31 Mayıs (resmi TUM sayfası) → 31 Mayıs 2027 (WS 2027/28); tüm belgeler bu süre içinde TUMonline'a yüklenmeli",
+   "son_tarih": "2027-05-31",
+   "harc": "Program sayfasında AB dışı harç belirtilmemiş (yalnızca 97 € öğrenci katkı payı). TUM harç sayfasına göre WS 2027/28'den itibaren yeni AB dışı yüksek lisans öğrencileri için 4.600 € veya 6.800 €/dönem – Belirtilmemiş - sayfayı kontrol edin",
+   "belgeler": "İngilizce yeterlilik belgesi (son başvuru tarihinden önce), yetenek değerlendirmesi (40–50 soruluk çevrimiçi kabul testi: matematik, mantık, problem çözme, kısa yazı); GMAT Türkiye için isteğe bağlı (Çin, Hindistan, Pakistan, Mısır, Bangladeş için ≥%65 yüzdelik zorunlu); APS gerekmez; TUMonline",
    "url": "https://www.tum.de/en/studies/degree-programs/detail/management-main-location-heilbronn-master-of-science-msc",
-   "son_kontrol": "2026-11-19"
+   "son_kontrol": "2026-12-11"
   },
   {
    "id": "mannheim-mmm",
@@ -383,12 +383,12 @@
    "sehir": "Eindhoven",
    "kategori": "Management",
    "dil": "İngilizce",
-   "basvuru_donemi": "1 Ekim 2026 – 1 Mayıs 2027, 23:59 CET (Eylül 2027); en az 1 ay erken başvuru önerilir. TU/e Excellence bursu: 1 Ocak 2027",
+   "basvuru_donemi": "Program sayfasına göre Eylül başlangıcı için son başvuru 1 Mayıs → 1 Mayıs 2027 (Eylül 2027); en az 1 ay erken başvuru önerilir. TU/e Excellence bursu: 1 Ocak 2027 (doğrulanamadı)",
    "son_tarih": "2027-05-01",
    "harc": "AB dışı: ~21.700 €/yıl (üçüncü taraf, 2026/27); 2027/28 Belirtilmemiş - sayfayı kontrol edin",
-   "belgeler": "IELTS 6.5 / TOEFL iBT 90 (üçüncü taraf), programa özel ek başvuru belgesi, Osiris; APS gerekmez",
+   "belgeler": "IELTS 6.5 / TOEFL iBT 90 (üçüncü taraf), programa özel ek başvuru belgesi, Osiris; uluslararası lisans için TU/e 'admissions roadmap' sayfasına bakın; APS gerekmez",
    "url": "https://www.tue.nl/en/education/graduate-school/master-innovation-management/",
-   "son_kontrol": "2026-11-19"
+   "son_kontrol": "2026-12-11"
   },
   {
    "id": "rsm-management-innovation",
@@ -584,6 +584,21 @@
    "belgeler": "İngilizce yeterlik belgesi (üçüncü taraf: IELTS 6.5 / TOEFL iBT 88 – resmi sayfada tanınan sertifikaları kontrol edin), yetenek değerlendirmesi, TUMonline üzerinden belge yükleme; APS gerekmez",
    "url": "https://www.tum.de/en/studies/degree-programs/detail/transportation-systems-master-of-science-msc",
    "son_kontrol": "2026-11-29"
+  },
+  {
+   "id": "twente-cme",
+   "universite": "University of Twente",
+   "program": "MSc Construction Management & Engineering",
+   "ulke": "Hollanda",
+   "sehir": "Enschede",
+   "kategori": "Management",
+   "dil": "İngilizce",
+   "basvuru_donemi": "Eylül 2027 başlangıcı için AB dışı son başvuru: 1 Mayıs 2027 (Studielink)",
+   "son_tarih": "2027-05-01",
+   "harc": "AB dışı (tam zamanlı): 22.320 €/yıl (2027/28); 2026/27: 21.700 €",
+   "belgeler": "Mühendislik lisansı (yüksek kalite), not ortalaması azami ölçeğin ≥%75'i ve/veya sınıfın ilk %10'u, mühendislik + yönetim motivasyonu; IELTS Academic 6.5 (her bölüm ≥6.0) veya TOEFL iBT (Eylül 2027'den itibaren: Ocak 2026 öncesi testler 100/bölüm ≥25; sonrası yeni ölçek 5, konuşma ≥4.5); 2 yıl; APS gerekmez",
+   "url": "https://www.utwente.nl/en/education/master/programmes/construction-management-engineering/",
+   "son_kontrol": "2026-12-11"
   }
  ]
 }
