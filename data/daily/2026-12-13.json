@@ -1,0 +1,97 @@
+{
+ "news": {
+  "kur": {
+   "usd_try": "≈51,15",
+   "eur_try": "≈55,33",
+   "tarih": "2026-12-13",
+   "kaynak": "Bloomberg HT – Döviz sayfası",
+   "url": "https://www.bloomberght.com/doviz",
+   "not": "13 Aralık 2026 saat 08:12 itibarıyla gösterilen değerler (USD/TRY 51,1503; EUR/TRY 55,3328). Hafta sonu olduğu için piyasalar kapalı; değerler cuma kapanışına yakın."
+  },
+  "items": [
+   {
+    "kategori": "Türkiye",
+    "baslik": "Bahçeli, Özgür Özel'in dokunulmazlığının kaldırılmasına karşı çıktı",
+    "ozet": "MHP Genel Başkanı Devlet Bahçeli, Yeni Parti lideri Özgür Özel hakkında hazırlanan dokunulmazlık fezlekesi için bir parti liderinin dokunulmazlığının kaldırılmasını siyaseten doğru bulmadığını söyledi. Bahçeli ayrıca kayyum atanan belediye başkanlarının görevlerine dönmesi çağrısı yaptı.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/12/bahceliden-ozgur-ozelin-dokunulmazlik-fezlekesine-itiraz-dogru-bulmuyorum"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "Beyaz Saray: Trump, G20'de Erdoğan ile ikili görüşme yapacak",
+    "ozet": "Beyaz Saray, Trump'ın 15 Aralık Salı günü Miami'deki G20 Liderler Zirvesi'nin marjında Cumhurbaşkanı Erdoğan ile baş başa görüşeceğini duyurdu. Trump aynı gün Ermenistan, Azerbaycan, Özbekistan ve Kazakistan liderleriyle Orta Asya ve Güney Kafkasya ortak bildirisini imzalayacak.",
+    "kaynak": "Bloomberg HT",
+    "url": "https://www.bloomberght.com/beyaz-saray-trump-g20-de-erdogan-ile-ikili-gorusme-yapacak-3797543"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "Şimşek: 2027'de vergi ve harç güncellemelerinde enflasyon hedefi dikkate alınabilir",
+    "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, TBMM'de enflasyonun 2026 sonunda %29,5'e, 2027'de %21'e inmesinin beklendiğini ve 2026 bütçe açığının GSYH'nin %3,1'inde (hedef %3,5) kalacağını söyledi. Vergi ve harçlarda yeniden değerleme oranı yerine enflasyon hedefinin esas alınmasının değerlendirileceğini belirtti.",
+    "kaynak": "Bloomberg HT",
+    "url": "https://www.bloomberght.com/simsek-vergi-ve-harclarda-enflasyonu-dikkate-almayi-degerlendirecegiz-3797546"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "Doğrudan yabancı yatırım 10 ayda %17 azaldı",
+    "ozet": "YASED'in Merkez Bankası verilerine dayanan bültenine göre Türkiye'ye doğrudan yabancı yatırım girişi Ocak–Ekim döneminde yıllık %17 düşüşle 9,4 milyar dolar oldu. En büyük kaynak ülke %19 payla Hollanda (1,34 milyar dolar) oldu.",
+    "kaynak": "Bloomberg HT",
+    "url": "https://www.bloomberght.com/turkiye-ye-dogrudan-yatirim-girisi-10-ayda-yuzde-17-azaldi-3797538"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Trump: Putin Ukrayna'da iki geçici Noel ateşkesini kabul etti",
+    "ozet": "Trump, Putin ile telefon görüşmesinin ardından 31 Aralık–2 Ocak ve 6–8 Ocak tarihlerini kapsayan iki geçici ateşkesin kabul edildiğini, Zelenskiy'nin de önerileri desteklediğini açıkladı. Toplam 3.404 esirin karşılıklı takasının tamamlandığı bildirildi.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/12/trump-putin-noel-doneminde-ateskesi-kabul-etti-zelenskiy-destekledi"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Sırbistan'da patlayıcı fabrikasında patlama: en az 11 ölü, 1.300'ü aşkın yaralı",
+    "ozet": "Belgrad'ın yaklaşık 30 km güneybatısındaki Barič'te bulunan Prva Iskra patlayıcı fabrikasında cumartesi sabahı çıkan yangın ve patlamalar sonrası yaklaşık 6.000 nüfuslu kasaba tahliye edildi. Yetkililer ölü sayısının artabileceği uyarısında bulundu.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/12/sirbistanda-fabrikada-patlama-yuzlerce-kisi-yaralandi-kasaba-tahliye-edildi"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Belçika'da bütçe krizi hükümeti düşürdü",
+    "ozet": "Başbakan Bart De Wever liderliğindeki beş partili koalisyon, vergi artışları ve harcama kesintilerinde uzlaşamayınca istifa etti; Kral Philippe istifayı 12 Aralık'ta kabul etti. Hükümet yalnızca günlük işleri yürütecek.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/12/belcikada-butce-krizi-hukumeti-dusurdu-kral-istifayi-kabul-etti"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "AB'de Rusya'ya 22. yaptırım paketi için ön uzlaşı",
+    "ozet": "AB büyükelçileri, Bulgaristan'ın vetosunu kaldırmasıyla bankaları, kripto platformlarını ve 'gölge filo' gemilerini hedefleyen 22. paket üzerinde ön anlaşmaya vardı. Paket Rus sporcuların Avrupa etkinliklerinde Rus bayrağıyla yarışmasını yasaklıyor ve pazartesi dışişleri bakanlarının onayına sunulacak.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/12/abden-rusyaya-yeni-yaptirim-paketi-sporcular-askerler-ve-bankalar-hedefte"
+   },
+   {
+    "kategori": "Bilim/Teknoloji",
+    "baslik": "Roma'da Klaudyus Su Kemeri restorasyon şantiyesi ilk kez halka açıldı",
+    "ozet": "MS 38–52 yılları arasında inşa edilen ve Roma'ya saniyede yaklaşık 13 m³ su taşıyan su kemerinin restorasyon alanı 12–13 Aralık'ta ziyaretçilere açıldı. Şantiye aynı zamanda restorasyon ürün ve malzemelerinin test edildiği deneysel bir proje; sonuçlar ileride yapılacak onarımda kullanılacak.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/12/roma-klaudyus-su-kemeri-restorasyon-santiyesini-ilk-kez-halka-acti"
+   },
+   {
+    "kategori": "Bilim/Teknoloji",
+    "baslik": "Kai-Fu Lee: Orta gelirli ülkeler ABD–Çin yapay zekâ yarışına girmek yerine modelleri kullanmalı",
+    "ozet": "01.AI kurucusu Kai-Fu Lee, Doha Forumu'nda gelişmekte olan ülkelere mevcut yapay zekâ modellerini kullanmayı önerdi ve yapay zekânın birçok beyaz yaka işini ortadan kaldıracağı uyarısında bulundu.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/12/kai-fu-lee-abd-cin-yapay-zeka-yarisina-takilmayin-modelleri-kullanin"
+   }
+  ]
+ },
+ "istanbul": {
+  "items": [
+   {"tur": "Fuar", "baslik": "43. Uluslararası İstanbul Kitap Fuarı (2. gün)", "aciklama": "12–20 Aralık. Bugün Can Yayınları'nın \"Para Gürültüsü\" programı ile Matt Haig, Francesc Miralles ve Hannah Gold'un okur buluşmaları var.", "saat": "10:00–20:00", "mekan": "TÜYAP Fuar ve Kongre Merkezi, Beylikdüzü", "ucret": "Öğrenci, öğretmen, emekli ve engellilere ücretsiz", "url": "https://globalbakis.com/haber/43-uluslararasi-istanbul-kitap-fuari-12-aralikta-basliyor-432482"},
+   {"tur": "Konser", "baslik": "\"Müziğin Parfümü\" – kokularla eşlik edilen dinleti", "aciklama": "İstanbul Devlet Opera ve Balesi ile Fransız Kültür Merkezi'nin birlikte düzenlediği, müziğe kokuların eşlik ettiği sıra dışı konser.", "saat": "15:00", "mekan": "AKM Tiyatro Salonu, Taksim", "ucret": null, "url": "https://www.istanbulgazetesi.com.tr/muzige-kokular-eslik-edecek-akmde-sira-disi-dinleti"},
+   {"tur": "Konser", "baslik": "Milli Reasürans Oda Orkestrası – 30. Yıl Konseri", "aciklama": "Orkestranın 30. yılı için AKM'de verilecek konser (AA'nın haftalık kültür-sanat derlemesinde listelenmiş; saat ve bilet için AKM sitesine bakın).", "saat": null, "mekan": "AKM Tiyatro Salonu, Taksim", "ucret": null, "url": "https://www.aa.com.tr/tr/kultur/istanbulda-bu-hafta-bircok-etkinlik-sanatseverlerle-bulusacak/4150451"},
+   {"tur": "Sergi", "baslik": "\"Hayat Ağacı\" sergisi – son gün", "aciklama": "AKM Galeri'deki sergi bugün kapanıyor.", "saat": null, "mekan": "AKM Galeri, Taksim", "ucret": null, "url": "https://www.aa.com.tr/tr/kultur/istanbulda-bu-hafta-bircok-etkinlik-sanatseverlerle-bulusacak/4150451"},
+   {"tur": "Tiyatro", "baslik": "Cadı", "aciklama": "Taksim İstiklal Sahne'de sahnelenen oyun.", "saat": "18:15", "mekan": "Taksim İstiklal Sahne, Beyoğlu", "ucret": "300 TL (Biletix)", "url": "https://oazis.app/tr/event/cadi-istanbul-2026-12-13"},
+   {"tur": "Konser", "baslik": "Aleksandrov Kızılordu Korosu ve Dans Topluluğu ile Hayko Cepkin", "aciklama": "Rus koro ve dans topluluğu ile Hayko Cepkin'in ortak konseri.", "saat": "19:00", "mekan": "İstanbul Kongre Merkezi Harbiye Oditoryumu, Şişli", "ucret": null, "url": "https://cherricherri.com/tr/etkinlik/aleksandrov-rus-kizilordu-korosu-ve-dans-toplulugu-ile-hayko-cepkin-istanbul-2026-12-13-z1hyzzymzk9bapuy"},
+   {"tur": "Konser", "baslik": "Ali Doğan Gönültaş & Saîdê Goyî", "aciklama": "Kürtçe ve Türkçe ezgilerden oluşan akşam konseri.", "saat": "19:00", "mekan": "Şişli Cemil Candaş Kent Kültür Merkezi", "ucret": null, "url": "https://cherricherri.com/tr/etkinlik/ali-dogan-gonultas-ve-saide-goyi-istanbul-2026-12-13-z2hyzzymzkcjvfvve"},
+   {"tur": "Konser", "baslik": "Coşkun Karademir Trio – Folk'n'Jazz (Beykoz Kundura'da Bir Akşamüstü)", "aciklama": "Bağlama ustası Coşkun Karademir'in halk müziği ile cazı buluşturan trio konseri, tarihi Beykoz Kundura fabrikasında.", "saat": "21:00", "mekan": "Beykoz Kundura, Beykoz", "ucret": null, "url": "https://cherricherri.com/tr/etkinlik/beykoz-kundurada-bir-aksamustu-konser-serisi-coskun-karademir-trio-istanbul-2026-12-13-z2hyzzymzkg4l5vve"},
+   {"tur": "Konser", "baslik": "Yalın – Bir Büyülü Gece", "aciklama": "Yalın'ın \"Bir Büyülü Gece\" konser serisinin final sezonu.", "saat": "21:00", "mekan": "Volkswagen Arena, Maslak", "ucret": "3.000 TL'den (Biletix)", "url": "https://oazis.app/tr/event/yalin-bir-buyulu-gece-istanbul-2026-12-13"}
+  ]
+ }
+}
