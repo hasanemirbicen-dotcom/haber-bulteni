@@ -1,0 +1,146 @@
+{
+ "news": {
+  "kur": {
+   "usd_try": "≈51,23",
+   "eur_try": "≈55,30",
+   "tarih": "2026-12-14",
+   "kaynak": "Bloomberg HT – Döviz sayfası",
+   "url": "https://www.bloomberght.com/doviz",
+   "not": "14 Aralık 2026 saat 08:12 itibarıyla Bloomberg HT verisi: USD/TRY 51,2295 (+%0,15), EUR/TRY 55,2975 (-%0,06)."
+  },
+  "items": [
+   {
+    "kategori": "Türkiye",
+    "baslik": "Ankara'da sendikalar ve muhalefetten yoksulluk ve demokrasi mitingi",
+    "ozet": "DİSK, KESK, TMMOB ve TTB öncülüğünde Tandoğan Meydanı'nda düzenlenen 'Gelirde Adalet, Vergide Adalet, Halk İçin Bütçe, Demokratik Türkiye' mitingine binlerce kişi katıldı; mitinge YENİ Parti lideri Özgür Özel ile DEM Parti eş genel başkanları da katıldı. TÜİK verilerine göre yıllık enflasyon Kasım'da %30,08'e yükseldi.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/13/sendikalar-ve-muhalefetten-ankarada-yoksulluk-ve-demokrasi-mitingi"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "Muş'taki lisanslı depoda 13 bin ton buğday eksik çıktı",
+    "ozet": "Ticaret Bakanlığı ve TMO, Muş Bulanık'taki bir lisanslı depoda yaklaşık 13 bin 100 ton buğday eksikliği tespit edildiğini açıkladı; şirket yetkilileri tutuklandı, savcılık ve bakanlık müfettişleri soruşturmayı sürdürüyor. Bakanlığa göre tahılın altına yerleştirilen strafor düzenek ölçümleri yanılttı.",
+    "kaynak": "Bloomberg HT",
+    "url": "https://www.bloomberght.com/ticaret-bakanligi-ve-tmo-dan-13-bin-ton-bugday-aciklamasi-3797556"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Türkiye'ye sürgün teklifi iddiasının ardından Trump'tan Küba mesajı",
+    "ozet": "Trump, Küba'ya askeri müdahaleyi henüz değerlendirmediklerini ancak yakın gelecekte Küba'yla ilgili 'bir şey olacağını' söyledi. New York Times, Washington'un Díaz-Canel ve Raúl Castro dahil 3-6 Kübalı yetkiliye Türkiye'de sürgünü önerdiğini yazmıştı; ABD bunu resmen doğrulamadı.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/13/turkiyeye-surgun-teklifi-iddiasinin-ardindan-trumptan-kuba-mesaji"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Sırbistan'da mühimmat fabrikasındaki patlama: 3 günlük ulusal yas",
+    "ozet": "Belgrad yakınlarındaki Barič'te Prva Iskra patlayıcı fabrikasında 12 Aralık gecesi meydana gelen patlamada ölü sayısı artarken 1.700'ü aşkın kişi yaralandı ve yaklaşık 6 bin kişi tahliye edildi. Sırbistan 3 günlük ulusal yas ilan etti; yetkililer sabotaj ihtimalini dışlamıyor.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/13/sirbistanda-muhimmat-fabrikasindaki-patlamanin-ardindan-3-gunluk-ulusal-yas"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Trump: Putin savaşı tırmandırmayı bırakacak; 3.404 esir takas edilecek",
+    "ozet": "Trump, Putin'in Ukrayna'daki savaşı tırmandırmayı bırakacağından emin olduğunu söyledi ve her iki taraftan 1.702'şer, toplam 3.404 esirin takası konusunda anlaşmaya varıldığını duyurdu. Trump ayrıca Putin'in Miami'deki G20 zirvesine Zoom üzerinden katılacağını belirtti.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/13/trump-putin-ukraynadaki-savasi-tirmandirmayi-birakacak"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "Türkiye'nin petrol ve doğalgaz ithalatı Ekim'de azaldı",
+    "ozet": "EPDK verilerine göre Ekim'de petrol ve petrol ürünleri ithalatı yıllık %3,70 azalarak 4,28 milyon tona, doğalgaz ithalatı ise %0,32 düşüşle 4,09 milyar metreküpe geriledi. Ham petrol ithalatı %20,3 artarken motorin ithalatı %39,9 azaldı.",
+    "kaynak": "Bloomberg HT",
+    "url": "https://www.bloomberght.com/turkiye-nin-petrol-ve-dogalgaz-ithalati-ekim-de-azaldi-3797552"
+   },
+   {
+    "kategori": "Bilim/Teknoloji",
+    "baslik": "Firavun Sahure'nin gerçek mezar odası 4.500 yıllık piramitte bulundu",
+    "ozet": "Würzburg Üniversitesi'nden Mohamed Ismail Khaled liderliğindeki Mısır-Alman ekip, Abusir'deki piramitte yaklaşık 190 yıldır mezar odası sanılan bölümün aslında bir ön oda olduğunu, asıl odanın batıda yer aldığını ortaya koydu. Yaklaşık 32 metrekarelik oda, 5. ve 6. hanedanlıkların doğrulanmış en büyük kraliyet mezar odası.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/13/misir-alman-ekip-firavun-sahurenin-gercek-mezar-odasini-190-yil-sonra-buldu"
+   },
+   {
+    "kategori": "Bilim/Teknoloji",
+    "baslik": "ESA, 10 yılda 10 milyar euroluk Ay ve uzay stratejisi hazırlıyor",
+    "ozet": "Avrupa, NASA'nın küçülttüğü Lunar Gateway katkısından açığa çıkan 263 milyon euroyu Avrupalı astronotları Ay yüzeyine göndermek, robotik Ay görevleri ve kendi mürettebat taşıma sistemi için kullanmayı planlıyor. Fon öncelikleri salı günü Roma'daki ESA bakanlar toplantısında belirlenecek.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/13/avrupanin-ay-ve-uzay-stratejisi-esa-on-yilda-10-milyar-avroyu-seferber-etmeyi-hedefliyor"
+   }
+  ]
+ },
+ "istanbul": {
+  "items": [
+   {
+    "tur": "Fuar",
+    "baslik": "43. Uluslararası İstanbul Kitap Fuarı (3. gün)",
+    "aciklama": "Onur yazarı Latife Tekin olan fuar 12–20 Aralık'ta sürüyor. Bugün çocuk atölyeleri, söyleşiler ve gün boyu imza etkinlikleri var. Öğrenciler ücretsiz giriyor (öğrenci belgesiyle).",
+    "saat": "10:00–19:00",
+    "mekan": "TÜYAP Fuar ve Kongre Merkezi, Büyükçekmece",
+    "ucret": "50 TL; öğrenci, öğretmen, çocuk, emekli ve engelliler ücretsiz",
+    "url": "https://tuyapkitapfuarlari.com.tr/istanbul/etkinlik-takvimi"
+   },
+   {
+    "tur": "Söyleşi",
+    "baslik": "Kitap Fuarı paneli: Türkiye and China Across the Middle Corridor",
+    "aciklama": "Zayed Aldhaheri'nin yöneteceği panelde Batu Coşkun ve Dr. Serhat S. Çubukçuoğlu, Orta Koridor üzerinden Türkiye–Çin ilişkilerini konuşuyor (Trends Group). Fuar programındaki etkinliklerden biri.",
+    "saat": "11:00",
+    "mekan": "TÜYAP, Salon 10 İnteraktif Etkinlik Alanı, Büyükçekmece",
+    "ucret": "Fuar girişine dahil",
+    "url": "https://tuyapkitapfuarlari.com.tr/istanbul/etkinlik-takvimi"
+   },
+   {
+    "tur": "Festival",
+    "baslik": "Dear New Year Vol. 2",
+    "aciklama": "Zorlu PSM ve Hybrid Community'nin 14–30 Aralık'taki yılbaşı festivali. Konserler, DJ performansları, atölyeler, söyleşiler ve ücretsiz Yılbaşı Pazarı var.",
+    "saat": "17:00",
+    "mekan": "Zorlu PSM, Zincirlikuyu, Beşiktaş",
+    "ucret": "Ücretsiz",
+    "url": "https://www.zorlupsm.com/etkinlikler/dear-new-year-vol-2?p=46d9b776-030a-4459-96e2-6a3d77eef83b"
+   },
+   {
+    "tur": "Film",
+    "baslik": "Açık hava gösterimi: Charlie'nin Çikolata Fabrikası",
+    "aciklama": "Dear New Year Vol. 2 kapsamında ücretsiz film gösterimi. Zorlu PSM uygulamasından kayıt olup QR kodla giriliyor. Kapasite sınırlı ve fiziksel kimlik gerekiyor.",
+    "saat": "20:30",
+    "mekan": "Zorlu PSM Vestel Amfi, Beşiktaş",
+    "ucret": "Ücretsiz (uygulamadan kayıt gerekli)",
+    "url": "https://www.zorlupsm.com/etkinlikler/dear-new-year-charlie-nin-cikolata-fabrikasi?p=533ddb18-bb08-44cf-8704-da52a32e6019"
+   },
+   {
+    "tur": "Tiyatro",
+    "baslik": "Baba (Florian Zeller) – Haluk Bilginer",
+    "aciklama": "Florian Zeller'in 'Le Père' oyunu, Muharrem Özcan'ın yönetiminde ve Haluk Bilginer'in başrolünde. Tek perde, 85 dakika.",
+    "saat": "20:30",
+    "mekan": "Zorlu PSM Turkcell Platinum Sahnesi, Beşiktaş",
+    "ucret": "1.500–2.600 TL; 18–25 yaş için sınırlı Garanti BBVA Genç indirimi",
+    "url": "https://www.zorlupsm.com/etkinlikler/baba?p=3298e4b3-5ac2-4c22-b822-2239ff5270ea"
+   },
+   {
+    "tur": "Söyleşi",
+    "baslik": "Saffet Emre Tonguç'la Saray ve Müze Geceleri",
+    "aciklama": "Saffet Emre Tonguç, Versailles'dan Hermitage'a yedi ünlü saray ve müzede geçirdiği geceleri anlatıyor. Etkinlikte bu mekânlardan esinlenen bir tadım menüsü de var (Dear New Year Vol. 2).",
+    "saat": "20:00",
+    "mekan": "Zorlu PSM Sky Lounge, Beşiktaş",
+    "ucret": "3.900 TL",
+    "url": "https://www.zorlupsm.com/etkinlikler/saffet-emre-tonguc-la-saray-ve-muze-geceleri-dear-new-year-vol2-curated-cheers?p=c376c055-5598-429c-b93a-7cc3cb51650a"
+   },
+   {
+    "tur": "Gösteri",
+    "baslik": "İlker Ayrık'la \"Gerçekler Acıdır\"",
+    "aciklama": "Çiftlerin sahnede birbirleriyle ilgili sorulara cevap verdiği interaktif ilişki şovu. 18 yaş ve üzeri içindir.",
+    "saat": "20:30",
+    "mekan": "Zorlu PSM Turkcell Sahnesi, Beşiktaş",
+    "ucret": null,
+    "url": "https://www.zorlupsm.com/etkinlikler/ilker-ayrikla-gercekler-acidir?p=3e8aeab8-7444-4619-b49c-0d20c99f09d7"
+   },
+   {
+    "tur": "Sergi",
+    "baslik": "Hayatın Arka Odası – Zehra ve İrfan Korkmazlar",
+    "aciklama": "Zehra ve İrfan Korkmazlar'ın ortak sergisi 31 Aralık'a kadar sürüyor. Pazar hariç her gün açık olduğu için pazartesi de gezilebilir (çoğu müze pazartesi kapalı).",
+    "saat": null,
+    "mekan": "Galeri Selvin, Arnavutköy",
+    "ucret": null,
+    "url": "https://www.gazetebirlik.com/kultur-sanat/istanbul-sanat-rotasinda-aralik-hareketliligi-one-cikan-5-guncel-sergi/1127540"
+   }
+  ]
+ }
+}
