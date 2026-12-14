@@ -11,6 +11,7 @@
 - Üniversitelerde yapılan ücretsiz/ucuz etkinlikler (yaz/bahar okulları, hackathonlar, öğrenci kongreleri) tercih edilir.
 - Mutlaka takip edilecek öğrenci birliği etkinlikleri: **IGSM** (IGSO – Uluslararası Jeodezi Öğrencileri Buluşması; 2027'de Polonya), **IACES** (kamplar, genel kurul, yerel komite etkinlikleri), **BEST** yaz kursları (başvuru genelde Şubat–Mart), YSEM (FIG Young Surveyors), EGEA, ESTIEM, ISPRS Student Consortium. Tarihi henüz açıklanmamış ama 2027'de yapılacağı resmi kaynakta teyitli etkinlikler `tarih: null` ile eklenebilir; her gün açıklanmış mı diye kontrol et.
 - Okuyucu vizeye Şubat–Mart 2027'de başvurmak istiyor: Mart–Eylül 2027 arası etkinlikler öncelikli.
+- (2026-12-14, okuyucunun kendi isteği) Konular yalnızca geomatik olmasın: **inşaat/yapı mühendisliği, beton/yapı malzemeleri, çevre mühendisliği, su, iklim, sürdürülebilirlik, ulaşım** etkinliklerini de her gün ara ve listede dengeli tut. **Şubat 2027**'de yapılan etkinlikler okuyucu için ayrıca iyi; (45 gün kuralına uyan) Şubat etkinliklerini özellikle ara.
 
 ## Yüksek Lisans Programları – okuyucu tercihleri (2026-12-11)
 - Sıralama `build.py` içinde: Almanya > Hollanda > Belçika; ülke içinde TUM Management, IELTS gerektirmeyenler, transkript uyumu yüksek olanlar önce.
@@ -19,3 +20,4 @@
 
 ## Kuzey Amerika hocaları
 - `data/professors.json` dosyasındaki ABD/Kanada hocaları `render_professors()` ile sayfanın sonunda listelenir; her kartta hazır e-posta (mailto) butonu var. Bu bölümü silme. E-postaları yalnızca resmi sayfadan kopyala, asla tahmin etme.
+- 2026-12-14 taramasında Şubat 2027 için açık başvurulu uygun etkinlik bulunamadı (çoğunun başvurusu Kasım'da kapandı ya da yalnızca ortak üniversitelere açık). Ocak–Şubat 2027'de tekrar kontrol et: Bauhaus Summer School NextGen Engineers 2027 ücreti, ChargeUp 2.0 (Šibenik) 2027 çağrısı, AEGEE Summer University 2027, BEST yaz kursları çağrısı.
