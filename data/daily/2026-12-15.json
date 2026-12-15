@@ -1,0 +1,153 @@
+{
+ "news": {
+  "kur": {
+   "usd_try": "≈51,26",
+   "eur_try": "≈55,07",
+   "tarih": "2026-12-15",
+   "kaynak": "Bloomberg HT Döviz",
+   "url": "https://www.bloomberght.com/doviz",
+   "not": "Bloomberg HT sayfasında 15.12.2026 08:06:13 itibarıyla USD/TRY 51,2563 (alış 51,2600 / satış 51,2520), EUR/TRY 55,0695 (alış 55,0916 / satış 55,0687)."
+  },
+  "items": [
+   {
+    "kategori": "Türkiye",
+    "baslik": "Erdoğan, Miami'deki G20 zirvesinde Trump ile görüştü",
+    "ozet": "Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi için gittiği Miami'de ABD Başkanı Trump ile basına kapalı bir görüşme yaptı. İletişim Başkanlığına göre Erdoğan, Türkiye'nin F-35 programına dönüşüyle ilgili diyaloğun olumlu ilerlemesinden memnun olduklarını ve savunma iş birliğini güçlendirmek istediklerini söyledi.",
+    "kaynak": "Milliyet",
+    "url": "https://www.milliyet.com.tr/gundem/g20de-cumhurbaskani-erdogan-trump-gorusmesi-iletisim-baskanligindan-aciklama-7721849"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "Endonezya: Türkiye'den S-400 alma kararımız ya da planımız yok",
+    "ozet": "Endonezya Savunma Bakanlığı, Middle East Eye'ın Türkiye'nin S-400'lerini Endonezya'ya satmayı kabul ettiği yönündeki haberini yalanladı ve şu an böyle bir karar ya da plan olmadığını açıkladı. Trump daha önce, Türkiye S-400'lerden kurtulursa F-35 alabileceğini söylemişti.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/14/endonezya-turkiyeden-s-400-alma-kararimiz-veya-planimiz-yok"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "Siyasi partilere 2027'de 9,26 milyar liralık Hazine yardımı",
+    "ozet": "Partilere 2027'de yapılacak Hazine yardımı yüzde 44 artarak 9 milyar 260 milyon liraya çıktı. En büyük payı AK Parti (3,683 milyar TL) ve CHP (2,622 milyar TL) alıyor; 2023 seçimine katılmayan 89 milletvekilli YENİ Parti ise yardım alamayacak.",
+    "kaynak": "NTV",
+    "url": "https://www.ntv.com.tr/turkiye/2027-hazine-yardimlari-belli-oldu-hangi-parti-ne-kadar-para-alacak-1755483"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "G20 Miami zirvesi başladı: Lula'dan gümrük vergisi tepkisi",
+    "ozet": "Brezilya Devlet Başkanı Lula da Silva, Miami'deki G20 zirvesinin açılış oturumunda gümrük vergilerinin ayrımcı biçimde ve \"silah olarak\" kullanılmasını eleştirdi. Lula, Trump'ın savunduğu kuralsızlaştırmayı \"felaket reçetesi\" diye niteledi ve Güney Afrika'nın zirveye çağrılmamasını eleştirdi.",
+    "kaynak": "Anadolu Ajansı (Foreks üzerinden)",
+    "url": "https://www.foreks.com/haber/detay/6b20b0b45623134edb2dc3aa/AA/tr/brezilya-lideri-lula-da-silva-dan-gumruk-vergilerinin-silah-olarak-kullanilmasina-tepki-15-12-26/"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Kolombiya, Küba ve Nikaragua ile diplomatik ilişkilerini kesti",
+    "ozet": "Kolombiya Devlet Başkanı Abelardo De La Espriella, insan hakları ihlallerini gerekçe göstererek Küba ve Nikaragua ile diplomatik ilişkileri resmen kestiğini açıkladı. İki ülkenin diplomatlarından 24 saat içinde Kolombiya'yı terk etmeleri istendi.",
+    "kaynak": "Anadolu Ajansı",
+    "url": "https://www.aa.com.tr/tr/dunya/kolombiya-kuba-ve-nikaragua-ile-diplomatik-iliskilerini-resmen-kesti/4159240"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "ECB yeni euro banknotlarını seçti: \"Rivers and birds\"",
+    "ozet": "Avrupa Merkez Bankası Yönetim Konseyi, yaklaşık 10 milyon kişinin oy verdiği kamuoyu yoklamasında öne çıkan \"Rivers and birds\" (Nehirler ve kuşlar) tasarımını yeni euro banknotları için onayladı. Lagarde, yeni banknotların 2030'da, en geç 2031'de tedavüle girmesini umduğunu söyledi; mevcut banknotlar geçerli kalacak.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/14/avrupa-merkez-bankasi-yeni-euro-banknotlarini-tanitti-rivers-and-birds-serisi"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "Euro, AB'deki borç sıkıntılarıyla dolar ve yen karşısında geriliyor",
+    "ozet": "Euro/dolar yaklaşık 1,076'ya geriledi; bu, ocak ayındaki zirvenin yaklaşık yüzde 11 altında. Belçika'da hükümetin bütçe kesintileri yüzünden düşmesi ve Fransa'daki borç baskısı euroyu zayıflatırken AB'nin 2028-2034 bütçe görüşmeleri ocak ayına ertelendi.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/14/euro-dolar-ve-yen-karsisinda-dusuyor-abdeki-borc-sikintilari-baskiyi-artiriyor"
+   },
+   {
+    "kategori": "Bilim/Teknoloji",
+    "baslik": "ABD, kuantum ve gelişmiş çip teknolojilerinin ihracatına küresel lisans şartı getirdi",
+    "ozet": "ABD Ticaret Bakanlığı'na bağlı BIS, kuantum bilgisayarlarda kullanılan büyük helyum soğutma sistemleri, kriyojenik çip tasarım yazılımları, ultra kararlı optik rezonatörler ve arkadan güç beslemeli çip teknolojisinin tüm ülkelere ihracatını lisansa bağladı. 15 Aralık'ta yürürlüğe giren kuralın amacı, askeri şifreleri kırabilecek kuantum bilgisayarların geliştirilmesini yavaşlatmak.",
+    "kaynak": "The Quantum Insider",
+    "url": "https://thequantuminsider.com/2026/12/14/u-s-restricts-exports-of-critical-quantum-computing-technologies/"
+   },
+   {
+    "kategori": "Bilim/Teknoloji",
+    "baslik": "WhatsApp, Instagram ve Facebook'ta küresel erişim sorunu",
+    "ozet": "14 Aralık sabahı Türkiye dahil birçok ülkede WhatsApp, Instagram ve Facebook'ta mesaj gönderme, akış yenileme ve içerik yükleme sorunları yaşandı. Meta, BBC'ye yaptığı açıklamada sorunun teknik bir aksaklıktan kaynaklandığını, giderildiğini söyledi ve özür diledi.",
+    "kaynak": "Cumhuriyet",
+    "url": "https://www.cumhuriyet.com.tr/bilim-teknoloji/whatsapp-instagram-ve-facebook-coktu-meta-dan-ilk-aciklama-geldi-2564840"
+   }
+  ]
+ },
+ "istanbul": {
+  "items": [
+   {
+    "tur": "Fuar",
+    "baslik": "43. Uluslararası İstanbul Kitap Fuarı",
+    "aciklama": "Onur yazarı Latife Tekin olan fuarın bu yılki teması \"Edebiyatın Gerçeği, Gerçeğin Edebiyatı\". 15 Aralık programında 30 etkinlik var: söyleşiler, şiir dinletisi (\"Ahmet Telli Şiirlerle Anılıyor\") ve atölyeler. Öğrenciler, öğrenci kimliği ya da e-Devlet öğrenci belgesiyle ücretsiz giriyor.",
+    "saat": "10:00–19:00",
+    "mekan": "Tüyap Fuar ve Kongre Merkezi, Büyükçekmece",
+    "ucret": "50 TL (öğrencilere ücretsiz)",
+    "url": "https://tuyapkitapfuarlari.com.tr/istanbul/etkinlik-takvimi"
+   },
+   {
+    "tur": "Sergi",
+    "baslik": "Arşivden çıktı: Türkiye'de Sanayi Mimarlığı",
+    "aciklama": "Salt Araştırma arşivinden derlenen bu sunum, 20. yüzyılda Türkiye'nin etkin mimarlarının tasarladığı fabrikalara odaklanıyor. Aynı binada, emeği bedenden kente ve küresel ağlara kadar inceleyen \"İşi Olmayan Giremez\" sergisi de görülebilir (14 Şubat 2027'ye kadar).",
+    "saat": "11:00–19:00",
+    "mekan": "Salt Galata, Beyoğlu",
+    "ucret": "Ücretsiz",
+    "url": "https://saltonline.org/tr/arsivden-cikti-turkiye-de-sanayi-mimarligi-3109"
+   },
+   {
+    "tur": "Sergi",
+    "baslik": "Akıp Giden Şehir",
+    "aciklama": "İstanbul'u Boğaz, Haliç ve tatlı su ekosistemleri üzerinden suyla ilişkisi içinde ele alan koleksiyon sergisi. 18. yüzyıldan bugüne kentin nasıl görüldüğünü ve resmedildiğini izliyor (19 Kasım 2026 – 27 Haziran 2027).",
+    "saat": "10:00–18:00",
+    "mekan": "İstanbul Modern, Tophane, Beyoğlu",
+    "ucret": null,
+    "url": "https://www.istanbulmodern.org/sergi/akip-giden-sehir"
+   },
+   {
+    "tur": "Film",
+    "baslik": "Genç Salı Film Programı: Tir Tir Salı – Zombi Ekspresi",
+    "aciklama": "Genç Salı serisinde Yeon Sang-ho'nun Zombi Ekspresi (Train to Busan, 2016, 118 dk., Korece ve İngilizce) gösteriliyor.",
+    "saat": "19:00",
+    "mekan": "İstanbul Modern Sinema, Beyoğlu",
+    "ucret": "Ücretsiz",
+    "url": "https://www.istanbulmodern.org/etkinlikler/genc-sali-film-programi-tir-tir-sali"
+   },
+   {
+    "tur": "Söyleşi",
+    "baslik": "Frank Bowling: Yaratım ve Yıkım – Küratör Eşliğinde Sergi Turu",
+    "aciklama": "Küratör Alistair Hicks ve Frank Bowling Stüdyosu yöneticisi Ben Bowling'in katıldığı İngilizce özel sergi turu. Katılım için müzeye e-postayla kayıt gerekiyor; tura müze giriş biletiyle katılınıyor.",
+    "saat": "15:00",
+    "mekan": "Pera Müzesi, Beyoğlu",
+    "ucret": "Müze girişi: tam 450 TL, indirimli 250 TL",
+    "url": "https://www.peramuzesi.org.tr/etkinlik/frank-bowling-yaratim-ve-yikim-sergi-turu/7742"
+   },
+   {
+    "tur": "Festival",
+    "baslik": "Dear New Year Vol. 2",
+    "aciklama": "Zorlu PSM ile Hybrid Community'nin yılbaşı festivali bugün başlıyor ve 30 Aralık'a kadar sürüyor. Programda konserler, DJ performansları, atölyeler, söyleşiler ve ücretsiz bir Noel pazarı var. Hafta içi program 17:00'de başlıyor.",
+    "saat": "17:00",
+    "mekan": "Zorlu PSM, Zincirlikuyu, Beşiktaş",
+    "ucret": "Ücretsiz",
+    "url": "https://www.zorlupsm.com/etkinlikler/dear-new-year-vol-2"
+   },
+   {
+    "tur": "Konser",
+    "baslik": "Dear New Year: Jamie S",
+    "aciklama": "Disco, funk, caz ve soul etkili setleriyle bilinen DJ Jamie S, Dear New Year kapsamında sahne alıyor. Giriş için Zorlu PSM mobil uygulamasından kayıt gerekiyor; kapasite sınırlı.",
+    "saat": "18:30",
+    "mekan": "Vestel Amfi, Zorlu PSM, Beşiktaş",
+    "ucret": "Ücretsiz (kayıtlı)",
+    "url": "https://www.zorlupsm.com/etkinlikler/dear-new-year-jamie-s"
+   },
+   {
+    "tur": "Tiyatro",
+    "baslik": "Satıcının Ölümü",
+    "aciklama": "Arthur Miller'ın Pulitzer ödüllü oyununu Rufus Norris yönetiyor; Willy Loman'ı Halit Ergenç oynuyor. Süre arasız 150 dakika, 16 yaş ve üzeri içindir.",
+    "saat": "20:30",
+    "mekan": "Turkcell Sahnesi, Zorlu PSM, Beşiktaş",
+    "ucret": "₺1.750–₺5.500 (18–25 yaş için %25–50 indirim)",
+    "url": "https://www.zorlupsm.com/etkinlikler/saticinin-olumu"
+   }
+  ]
+ }
+}
