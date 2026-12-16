@@ -113,22 +113,6 @@
    "kaynak": "BEST – Board of European Students of Technology"
   },
   {
-   "id": "fig-ysn-conference-2027-stavanger",
-   "baslik": "11th FIG Young Surveyors Network Conference 2027",
-   "tur": "Konferans",
-   "alan": "Harita/geomatik, arazi yönetimi, genç meslek mensupları ve öğrenciler",
-   "tarih": "2027-05-22",
-   "tarih_metin": "22–23 Mayıs 2027 (21 Mayıs akşamı icebreaker)",
-   "yer": "Stavanger, Norveç",
-   "ucret": "100 €",
-   "destek": "FIG Foundation Young Surveyor Grant (4 kişi): kayıt, seyahat, konaklama ve gala yemeğini karşılıyor; hibe son başvurusu 15 Aralık 2026, 17:00 GMT.",
-   "basvuru_son": "2026-12-15",
-   "kabul": "Resmî sayfada YSN konferansı için davet mektubu bilgisi yok; FIG Working Week sayfası vize sürecine erken başlanmasını öneriyor",
-   "neden_onemli": "Norveç Schengen'de; FIG Working Week 2027'nin ön etkinliği olarak genç haritacılar ve öğrencilere 100 €'ya iki günlük program. Ana FIG Working Week öğrenci kaydı ise 450 €'dan başlıyor (erken kayıt 10 Şubat 2027).",
-   "url": "https://www.fig.net/fig2027/youngsurveyors.htm",
-   "kaynak": "FIG Young Surveyors Network"
-  },
-  {
    "id": "iaces-2027-etkinlikleri",
    "baslik": "IACES 2027 etkinlikleri (ACCESS, Mid-Term Meeting, ICEC, yerel komite haftaları)",
    "tur": "Zirve/Kongre",
@@ -383,6 +367,22 @@
    "neden_onemli": "Üniversite kampüsünde, öğrencilere ücretsiz bir günlük BIM kongresi; Mart tarihi vize takvimine uygun. Ayrı öğrenci programı yok, ek etkinlik olarak düşünülmeli.",
    "url": "https://www.jade-hs.de/veranstaltung/oldenburger-bimtag/",
    "kaynak": "Jade Hochschule"
+  },
+  {
+   "id": "fib-2027-ai-engineering-workflow-challenge-dresden",
+   "baslik": "fib Symposium 2027 – AI Engineering Workflow Challenge",
+   "tur": "Yarışma",
+   "alan": "Betonarme/yapı mühendisliği, beton, yapay zekâ destekli mühendislik iş akışları",
+   "tarih": "2027-06-07",
+   "tarih_metin": "7–9 Haziran 2027 (ödül töreni 9 Haziran)",
+   "yer": "Dresden, Almanya",
+   "ucret": null,
+   "destek": null,
+   "basvuru_son": "2027-02-28",
+   "kabul": "Yarışma sayfasına göre finalistler 31.03.2027'de bildiriliyor ve sempozyumda özel oturumda sunum yapıyor. Vize davet mektubu, sempozyuma kayıt olup katılım ücreti ödendikten sonra veriliyor (fib-2027.org vize sayfası). Sempozyumun öğrenci ücreti, sayfadaki tablo görsel olduğu için okunamadı; office@fib-2027.org adresine sorulmalı.",
+   "neden_onemli": "Öğrencilere de açık (en fazla 5 kişilik takım), konsept önerisi 28 Şubat 2027'ye kadar gönderiliyor. Finale kalırsa TU Dresden'de yapılan uluslararası beton sempozyumunda sunum yapacak; bu, inşaat mühendisliği profiline uygun ve Almanya'da.",
+   "url": "https://www.fib-2027.org/competitions",
+   "kaynak": "fib Symposium 2027 / TU Dresden Institut für Massivbau ve TUDIAS"
   }
  ]
 }

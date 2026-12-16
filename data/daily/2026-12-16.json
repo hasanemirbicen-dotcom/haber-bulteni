@@ -1,0 +1,160 @@
+{
+  "news": {
+    "kur": {
+      "usd_try": "≈51,28",
+      "eur_try": "≈55,13",
+      "tarih": "2026-12-16",
+      "kaynak": "Bloomberg HT",
+      "url": "https://www.bloomberght.com/doviz",
+      "not": "16.12.2026 08:07:41 itibarıyla USD/TRY 51,2818 (+%0,04), EUR/TRY 55,1257 (-%0,16); veriler Foreks kaynaklı, gecikmeli olabilir."
+    },
+    "items": [
+      {
+        "kategori": "Türkiye",
+        "baslik": "Zengezur Koridoru imzalandı; Trump: Türkiye'nin F-35 ve F-16'ları hazır",
+        "ozet": "Miami'deki G20 zirvesi kapsamında, Azerbaycan'ı Nahçıvan üzerinden Türkiye'ye bağlayan yaklaşık 43 km'lik 'Trump Rotası' (TRIPP) projesinin imza töreni Erdoğan ve Aliyev'in katılımıyla yapıldı. Trump, Türkiye'nin beklediği F-35 ve F-16 uçaklarının büyük kısmının hazır olduğunu söyledi.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/15/zengezur-koridorunun-imza-toreninde-konusan-trumptan-turkiyeye-f-35-ve-f-16lariniz-hazir"
+      },
+      {
+        "kategori": "Türkiye",
+        "baslik": "Bloomberg: Türkiye S-400'leri Endonezya'ya devretmeye başladı",
+        "ozet": "Bloomberg, adı açıklanmayan bir kaynağa dayanarak Türkiye'nin S-400 sistemlerini Endonezya'ya devretmeye başladığını yazdı; Endonezya Savunma Bakanlığı böyle bir plan olmadığını söyledi. Kremlin ise S-400'ler konusunda Türkiye ile temas halinde olduğunu açıkladı.",
+        "kaynak": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/dunya/bloomberg-turkiye-s-400-leri-endonezya-ya-devretmeye-basladi-2565085"
+      },
+      {
+        "kategori": "Türkiye",
+        "baslik": "Muş'tan sonra Van'da da tonlarca TMO buğdayı kayıp: tutuklamalar var",
+        "ozet": "Muş Bulanık'taki lisanslı depoda 13.100 ton buğday eksik çıkmasının ardından aynı firmanın Van'daki deposunda da 5.100 ton eksik tespit edildi. Van Ticaret Borsası Meclis Başkanı Metin Şevgin ve bir firma yetkilisi tutuklandı.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/15/mustan-sonra-vanda-da-tonlarca-bugday-kayip-iki-kisi-tutuklandi"
+      },
+      {
+        "kategori": "Ekonomi",
+        "baslik": "Asgari ücrette ikinci toplantı rakamsız sona erdi",
+        "ozet": "Asgari Ücret Tespit Komisyonu'nun ikinci toplantısı TÜRK-İŞ'in katılmamasıyla yaklaşık 1,5 saat sürdü; Hazine, Ticaret Bakanlığı ve TÜİK ekonomik verileri sundu ancak zam rakamı konuşulmadı. Yeni ücretin 31 Aralık'a kadar açıklanması, 1 Ocak 2027'de yürürlüğe girmesi hedefleniyor.",
+        "kaynak": "Cumhuriyet",
+        "url": "https://www.cumhuriyet.com.tr/ekonomi/asgari-ucret-tespit-komisyonu-ikinci-toplantisi-sona-erdi-2565015"
+      },
+      {
+        "kategori": "Ekonomi",
+        "baslik": "ABD ile Hindistan G20'de en az 500 milyar dolarlık ticaret anlaşması imzaladı",
+        "ozet": "Hindistan, önümüzdeki beş yılda ABD'den enerji, uçak, teknoloji ürünleri ve kömür alımı için 500 milyar dolarlık taahhütte bulundu ve ABD ürünlerine gümrük vergilerini indirmeyi kabul etti. Hindistan ürünlerine uygulanacak nihai vergi oranı ise henüz netleşmedi.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/15/abd-hindistan-ticaret-anlasmasi-g20de-en-az-500-milyar-dolar"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "G20'de Putin Ukrayna işgalini inkâr etti, Avrupalı liderler sert tepki gösterdi",
+        "ozet": "Florida'daki G20 zirvesine video bağlantısıyla katılan Putin, Batı yaptırımlarını eleştirip Ukrayna'yı işgal ettiğini reddetti; Macron, Meloni, Merz ve Burnham Moskova'yı savaşı sona erdirmeye çağırdı. Rusya Savunma Bakanlığı Noel ve yılbaşı ateşkesine uyulacağını açıkladı.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/15/putin-ukrayna-isgalini-inkar-etti-g20de-avrupali-liderlerden-sert-tepki"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "İran'dan ABD savaş gemilerine tehdit: 'Ablukayı aşma girişimleri başladı'",
+        "ozet": "İran Ulusal Güvenlik Yüksek Konseyi Sekreteri Muhsin Rızai, ABD'nin deniz ablukasını aşma girişimlerinin başladığını ve belirlenen mesafeden fazla yaklaşan ABD savaş gemilerinin hedef alınacağını söyledi.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/15/irandan-abd-savas-gemilerine-tehdit-ablukayi-asma-girisimleri-basladi"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "Çin'deki depremde ölü sayısı 62'ye çıktı, depremzedeler dondurucu soğukta",
+        "ozet": "Gansu eyaletinin Huining ilçesinde 14 Aralık'ta meydana gelen depremde (Çin'e göre 5,8, USGS'ye göre 5,4) en az 62 kişi öldü, 150'den fazla kişi yaralandı. 7 binden fazla kişi yerinden edildi; sıcaklığın -15 dereceye düşmesi bekleniyor.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/15/cindeki-depremde-evlerinden-olanlar-dondurucu-soguklarla-karsi-karsiya"
+      },
+      {
+        "kategori": "Bilim/Teknoloji",
+        "baslik": "Tesla'nın destekli sürüş yazılımına AB genelinde yeşil ışık",
+        "ozet": "AB üye ülkeleri 15 Aralık'ta nitelikli çoğunlukla Tesla'nın 'Tam Otonom Sürüş (Gözetimli)' yazılımının 27 ülkede kullanılmasının önünü açtı; Avrupa Komisyonu'nun resmi onayının Ocak 2027'de çıkması bekleniyor.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/15/teslanin-destekli-surus-yaziliminin-abnin-27-ulkesine-yayilmasinin-onu-acildi"
+      },
+      {
+        "kategori": "Bilim/Teknoloji",
+        "baslik": "Meta'nın yapay zekâ eğitimi için 20 milyon kitap taramayı planladığı ortaya çıktı",
+        "ozet": "Telif davalarında ortaya çıkan şirket içi belgelere göre Meta, 'Project Vellum' kapsamında yaklaşık 20 milyon basılı kitabı satın alıp dijitalleştirmeyi planlıyor; amaç korsan içerik kaynaklı hukuki riskten kaçınmak.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/15/metanin-yapay-zeka-egitimi-icin-20-milyon-kitabi-taramayi-planladigi-ortaya-cikti"
+      }
+    ]
+  },
+  "istanbul": {
+    "items": [
+      {
+        "tur": "Festival",
+        "baslik": "Dear New Year Vol. 2 – Yılbaşı Festivali",
+        "aciklama": "Zorlu PSM'de 16–30 Aralık arasında konserler, DJ performansları, atölyeler, söyleşiler ve ücretsiz Noel Pazarı. Hafta içi program 17:00'de başlıyor.",
+        "saat": "17:00",
+        "mekan": "Zorlu PSM, Beşiktaş",
+        "ucret": "Ücretsiz",
+        "url": "https://www.zorlupsm.com/etkinlikler/dear-new-year-vol-2?p=52ffd0db-5229-4c24-a824-9c2050c158dc"
+      },
+      {
+        "tur": "Konser",
+        "baslik": "Dear New Year: Öner Karaçuha Quartet feat. Dipnot",
+        "aciklama": "Alternatif hip-hop ile çağdaş cazı harmanlayan, canlı akustik davul eşliğinde konser. Zorlu PSM uygulamasından kayıt ve QR kod gerekli; giriş kapasiteyle sınırlı.",
+        "saat": "20:00",
+        "mekan": "Vestel Amfi, Zorlu PSM",
+        "ucret": "Ücretsiz (uygulamadan kayıt)",
+        "url": "https://www.zorlupsm.com/etkinlikler/dear-new-year-oner-karacuha-quartet-feat-dipnot?p=05936ee2-8e01-4451-8bc0-24eb73095968"
+      },
+      {
+        "tur": "Tiyatro",
+        "baslik": "Satıcının Ölümü",
+        "aciklama": "Halit Ergenç'in Willy Loman'ı, Zerrin Tekindor'un da kadroda olduğu Arthur Miller uyarlaması; yaklaşık 150 dakika, arasız.",
+        "saat": "20:30",
+        "mekan": "Turkcell Sahnesi, Zorlu PSM",
+        "ucret": "1.750–5.500 TL (18–25 yaş Genç bilette %25–50 indirim)",
+        "url": "https://www.zorlupsm.com/etkinlikler/saticinin-olumu?p=52b8c972-72e4-41c0-85e6-629f6e3ae9c0"
+      },
+      {
+        "tur": "Tiyatro",
+        "baslik": "Kel Diva",
+        "aciklama": "Haluk Bilginer ve Devrim Yakut'un oynadığı Ionesco klasiği; tek perde, 80 dakika.",
+        "saat": "20:30",
+        "mekan": "Turkcell Platinum Sahnesi, Zorlu PSM",
+        "ucret": "1.500–2.600 TL (öğrenci kimliğiyle Genç bilette %25–50 indirim, sınırlı kontenjan)",
+        "url": "https://www.zorlupsm.com/etkinlikler/kel-diva?p=d18a6795-6b99-43f9-8275-2792d98edd6d"
+      },
+      {
+        "tur": "Konser",
+        "baslik": "Unforgettables by Cemil \"New Year Comes\"",
+        "aciklama": "Cemil Sağyaşar'dan Sinatra, Nat King Cole, Tom Jones gibi isimlerin unutulmaz şarkıları ve film melodileri. 18 yaş sınırı var.",
+        "saat": "21:00",
+        "mekan": "Touché by N Kolay, Zorlu PSM",
+        "ucret": "1.100–1.300 TL",
+        "url": "https://www.zorlupsm.com/etkinlikler/unforgettables-by-cemil-new-year-comes?p=8136293d-f94d-4d53-99f1-5348412c7490"
+      },
+      {
+        "tur": "Kariyer",
+        "baslik": "İstanbul Marketing Summit 2026 – 2. gün",
+        "aciklama": "\"COSMIC SHIFT\" temalı zirvede sektör liderleri pazarlamadaki dönüşümü, marka stratejilerini ve yaratıcılığı tartışıyor.",
+        "saat": "09:00",
+        "mekan": "Zorlu PSM, Beşiktaş",
+        "ucret": null,
+        "url": "https://www.zorlupsm.com/etkinlikler/istanbul-marketing-summit?p=bde0fc38-5443-4c34-8018-ebcc85296a0b"
+      },
+      {
+        "tur": "Sergi",
+        "baslik": "Pera Müzesi – Genç Çarşamba: Frank Bowling ve diğer sergiler",
+        "aciklama": "Her çarşamba öğrenciler müzeyi ücretsiz geziyor; \"Frank Bowling: Yaratım ve Yıkım\", \"Cumhuriyetin Kamera Arkası\" ve Osman Hamdi Bey sergileri görülebilir.",
+        "saat": "10:00–19:00",
+        "mekan": "Pera Müzesi, Beyoğlu",
+        "ucret": "Öğrencilere ücretsiz; tam 450 TL, indirimli 250 TL",
+        "url": "https://www.peramuzesi.org.tr/"
+      },
+      {
+        "tur": "Sergi",
+        "baslik": "İstanbul Modern – \"Akıp Giden Şehir\" ve \"Manuel Çıtak: Kendine Ait Bir Ada\"",
+        "aciklama": "İstanbul Modern'de 19 Kasım 2026–27 Haziran 2027 arasındaki \"Akıp Giden Şehir\" ile 23 Mayıs 2027'ye kadar sürecek Manuel Çıtak sergisi; Aralık boyunca atölyeler de var.",
+        "saat": "10:00–18:00",
+        "mekan": "İstanbul Modern, Karaköy",
+        "ucret": null,
+        "url": "https://www.istanbulmodern.org/"
+      }
+    ]
+  }
+}
