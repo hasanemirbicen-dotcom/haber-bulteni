@@ -1,5 +1,5 @@
 {
- "son_tarama": "2026-12-13",
+ "son_tarama": "2026-12-16",
  "internships": [
   {
    "id": "iskur-ulusal-staj-2027",
@@ -12,11 +12,11 @@
    "neden": "Kamu kurumları ve büyük özel şirketler (inşaat, altyapı, belediyeler) staj tekliflerini bu platformdan veriyor. Tek başvuruyla çok sayıda inşaat mühendisliği teklifine açık olursun.",
    "gereksinimler": "Üniversite öğrencisi; 1 Ocak 1992 veya sonrası doğumlu; e-Devlet ile başvuru.",
    "son_tarih": "2026-12-14",
-   "durum": "Açık",
+   "durum": "Kapandı",
    "kaynak": "Milli Gazete / İŞKUR",
    "url": "https://ulusalstajprogrami.iskur.gov.tr",
    "eklendi": "2026-11-24",
-   "dogrulandi": "2026-12-13"
+   "dogrulandi": "2026-12-16"
   },
   {
    "id": "cimsa-global-build-on-plus-2027",
@@ -50,7 +50,7 @@
    "kaynak": "LinkedIn (Clera üzerinden)",
    "url": "https://www.getclera.com/jobs/global-infrastructure/tunneling-engineer-internship",
    "eklendi": "2026-11-24",
-   "dogrulandi": "2026-12-13"
+   "dogrulandi": "2026-12-16"
   },
   {
    "id": "alumil-nextgen-istanbul",
@@ -84,7 +84,7 @@
    "kaynak": "Youthall",
    "url": "https://www.youthall.com/tr/yetenek-programlari/cimko-gencimko-yaz-staj-programi",
    "eklendi": "2026-11-24",
-   "dogrulandi": "2026-12-13"
+   "dogrulandi": "2026-12-16"
   },
   {
    "id": "akcansa-uzun-donem-insaat",
@@ -118,7 +118,7 @@
    "kaynak": "Youthall",
    "url": "https://www.youthall.com/tr/talent-programs/yapi-merkezi-digital-baret",
    "eklendi": "2026-11-28",
-   "dogrulandi": "2026-11-28"
+   "dogrulandi": "2026-12-16"
   },
   {
    "id": "cimsa-build-on-yaz-2027",
@@ -135,7 +135,7 @@
    "kaynak": "Youthall",
    "url": "https://www.youthall.com/en/talent-programs/cimsa-build-on-yaz-staj-programi",
    "eklendi": "2026-11-28",
-   "dogrulandi": "2026-12-13"
+   "dogrulandi": "2026-12-16"
   },
   {
    "id": "cimsa-colab-proje-mentorluk",
@@ -169,7 +169,7 @@
    "kaynak": "Youthall",
    "url": "https://www.youthall.com/en/cimkocimento/gencimko-bahar-donem-staj-programi_3/",
    "eklendi": "2026-12-07",
-   "dogrulandi": "2026-12-13"
+   "dogrulandi": "2026-12-16"
   },
   {
    "id": "ic-holding-ic-kusagi-staj-2027",
@@ -186,7 +186,7 @@
    "kaynak": "Youthall",
    "url": "https://www.youthall.com/en/talent-programs/ic-holding-ic-kusagi-staj-programi",
    "eklendi": "2026-12-10",
-   "dogrulandi": "2026-12-10"
+   "dogrulandi": "2026-12-16"
   },
   {
    "id": "iaeste-turkiye-yaz-2027",
@@ -204,6 +204,40 @@
    "url": "https://iaeste.itu.edu.tr/en/students/how-to-apply-for-students",
    "eklendi": "2026-12-13",
    "dogrulandi": "2026-12-13"
+  },
+  {
+   "id": "enka-yaz-staj-2027",
+   "baslik": "ENKA Öğrenci Yaz Staj Programı 2027 (merkez ofis ve şantiyeler)",
+   "sirket": "ENKA İnşaat",
+   "sehir": "İstanbul merkez ofis veya ENKA şantiyeleri, ofisten/sahada",
+   "tur": "Yaz stajı 2027 (Haziran–Eylül, tam zamanlı)",
+   "cv": "Construction Management",
+   "uygunluk": "Yüksek",
+   "neden": "Türkiye'nin en büyük uluslararası müteahhitlerinden birinde ofis veya şantiye stajı; teknik ofis, planlama ve saha verisi deneyimin ile 3,40 GNO'n program şartlarını karşılıyor.",
+   "gereksinimler": "Mühendislik vb. fakültelerde 2., 3. veya 4. sınıf öğrencisi, zorunlu ofis/saha stajı olan, en az 3,00 GNO, çok iyi yazılı ve sözlü İngilizce, haftada 5 gün tam zamanlı. İlanlar genellikle Ocak–Şubat'ta ENKA'nın LinkedIn sayfasında yayımlanıyor; seçim Mart'ta.",
+   "son_tarih": null,
+   "durum": "Henüz açılmadı",
+   "kaynak": "ENKA kariyer sayfası",
+   "url": "https://www.enka.com/tr/merkez-gruplari/insan-kaynaklari/mesleki-gelisim/ogrenci-staj-programi/",
+   "eklendi": "2026-12-16",
+   "dogrulandi": "2026-12-16"
+  },
+  {
+   "id": "imo-istanbul-staj-2027",
+   "baslik": "İMO İstanbul Şubesi Staj Programı (Staj'27 bekleniyor)",
+   "sirket": "TMMOB İnşaat Mühendisleri Odası İstanbul Şubesi",
+   "sehir": "İstanbul (şube aracılığıyla eşleşilen firmalar)",
+   "tur": "Yaz stajı 2027 (staj yeri bulma desteği)",
+   "cv": "Her ikisi",
+   "uygunluk": "Orta",
+   "neden": "İstanbul'daki inşaat mühendisliği öğrencilerine staj yeri bulmada destek veriyor; şantiye, tasarım ofisi veya laboratuvar stajı için ek bir kanal. 2026'da başvurular 27 Nisan–8 Mayıs arasındaydı; 2027 çağrısı henüz duyurulmadı.",
+   "gereksinimler": "İstanbul'daki bir üniversitede inşaat mühendisliği öğrencisi ve genç-İMO İstanbul üyesi olmak.",
+   "son_tarih": null,
+   "durum": "Henüz açılmadı",
+   "kaynak": "İMO İstanbul Şubesi",
+   "url": "https://obs.imo.org.tr/bulten/news/3820/istanbul-subemizde-staj26-basvurulari-basladi/144501",
+   "eklendi": "2026-12-16",
+   "dogrulandi": "2026-12-16"
   }
  ]
 }
