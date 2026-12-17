@@ -1,0 +1,169 @@
+{
+  "news": {
+    "kur": {
+      "usd_try": "≈51,31",
+      "eur_try": "≈54,92",
+      "tarih": "2026-12-17",
+      "kaynak": "Bloomberg HT",
+      "url": "https://www.bloomberght.com/doviz",
+      "not": "17.12.2026 08:01 itibarıyla USD/TRY 51,3054, EUR/TRY 54,9155 (Bloomberg HT döviz sayfası)."
+    },
+    "items": [
+      {
+        "kategori": "Türkiye",
+        "baslik": "Hrant Dink cinayetinde yeni bulgular: Samast tek tetikçi olmayabilir",
+        "ozet": "Dink ailesi ve avukatları, tüm atışların Ogün Samast tarafından yapıldığı kabulünü sorgulayan iki bağımsız raporu İstanbul Cumhuriyet Başsavcılığı'na sundu. Aile yeni soruşturma, bağımsız bilirkişi heyeti ve yeniden balistik inceleme talep ediyor.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/16/hrant-dink-cinayetinde-yeni-bulgular-ogun-samast-tek-tetikci-olmayabilir"
+      },
+      {
+        "kategori": "Türkiye",
+        "baslik": "Cevdet Yılmaz: Emeklilere yönelik iyileştirmeleri yeterli bulmuyoruz",
+        "ozet": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, 2027 bütçesini TBMM Genel Kurulu'nda sunarken emeklilere yapılan iyileştirmelerin yetersiz olduğunu ve çalışmaların sürdüğünü söyledi. Bütçedeki mali alanın üretimi desteklemek ve emekliler başta olmak üzere geniş kesimlerin refahı için kullanılacağını belirtti.",
+        "kaynak": "Bloomberg HT",
+        "url": "https://www.bloomberght.com/yilmaz-emeklilere-yonelik-iyilestirmeleri-yeterli-bulmuyoruz-3797960"
+      },
+      {
+        "kategori": "Türkiye",
+        "baslik": "Kozinoğlu soruşturması: Kurtlar Vadisi Pusu'nun iki oyuncusu gözaltında",
+        "ozet": "Eski MİT mensubu Kaşif Kozinoğlu'nun 2011'de Silivri Cezaevi'ndeki ölümüne ilişkin yeniden başlatılan soruşturmada oyuncular Erdem Ergüney ve Adnan Erdoğan gözaltına alındı. Soruşturma, dizideki bir ölüm sahnesi ile Kozinoğlu'nun ölümü arasındaki benzerlik ve zamanlamaya odaklanıyor.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/16/kasif-kozinoglu-sorusturmasi-kurtlar-vadisi-pusunun-2-oyuncusu-gozaltina-alindi"
+      },
+      {
+        "kategori": "Ekonomi",
+        "baslik": "\"Made in Europe\" taslağına Türkiye'den tepki: Gümrük Birliği ve otomotiv endişesi",
+        "ozet": "AB'nin \"Made in Europe\" taslağında Türkiye'nin otomotivde tercihli uygulamaların dışında tutulması tepki çekti; Erdoğan düzenlemenin Gümrük Birliği'ne aykırı olduğunu söyledi, TÜSİAD ve Ford Otosan da endişelerini dile getirdi. Taslağın nihai hali AP ile AB Konseyi arasındaki müzakerelerle belirlenecek.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/16/made-in-europe-taslagina-turkiyeden-tepkiler-gumruk-birligi-ve-otomotiv-endisesi"
+      },
+      {
+        "kategori": "Ekonomi",
+        "baslik": "Türkiye'nin ABD tahvili portföyünde savaştan beri en hızlı düşüş",
+        "ozet": "Türkiye'nin ABD Hazine tahvili portföyü Ekim'de 953 milyon dolar azalarak 8 milyar dolara geriledi; bu, İran savaşından bu yana en sert aylık düşüş oldu. Portföy Temmuz–Eylül'de 9 milyar dolara çıkmış, Şubat 2025'te 20,4 milyar dolarla zirve görmüştü.",
+        "kaynak": "Bloomberg HT",
+        "url": "https://www.bloomberght.com/turkiye-nin-abd-tahvili-portfoyunde-savastan-beri-en-hizli-gerileme-3797893"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "İsrail'den Suriye'de BM üssüne saldırı: 2 Nepalli barış gücü askeri öldü",
+        "ozet": "İsrail'in Suriye'nin güneyindeki UNDOF üssüne düzenlediği saldırıda 2 Nepalli asker öldü, 12 asker yaralandı. İsrail saldırının kasıtlı olmadığını savunarak soruşturma başlattı; Suriye saldırıyı kınadı.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/16/israilden-suriyede-bm-ussune-saldiri-2-nepalli-baris-gucu-askeri-oldu"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "Macron'dan Trump'a yanıt: Ukrayna egemenliğinden vazgeçmeyecek",
+        "ozet": "Trump'ın Putin'in anlaşma istediğini, Zelenskiy'nin istemediğini söylemesine tepki gösteren Macron, Ukrayna'nın teslimiyet içermeyen adil ve kalıcı bir barış istediğini vurguladı. Zelenskiy'nin Paris ziyareti, Trump'ın Ukrayna'yı Florida'daki G20 Zirvesi'ne davet etmemesinin ardından gerçekleşti.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/16/macrondan-trumpa-yanit-ukrayna-egemenliginden-vazgecmeyecek"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "Ukrayna-Rusya esir takasının ikinci aşaması Belarus'ta tamamlandı",
+        "ozet": "ABD arabuluculuğundaki takasın ikinci aşamasında taraflar 16 Aralık'ta 502'şer esiri serbest bıraktı; bir gün önce 500'er esir takas edilmişti. Rusya'nın Belarus Büyükelçisi, yıl sonuna kadar her iki taraftan 700'e kadar esirin daha takas edilebileceğini söyledi.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/16/ukrayna-rusya-esir-takasinin-ikinci-asamasi-belarusta-tamamlandi"
+      },
+      {
+        "kategori": "Bilim/Teknoloji",
+        "baslik": "Yapay zeka 500 makalede olası \"sahte veri\" buldu: Nobel ödüllü Baker da listede",
+        "ozet": "Blacklight Science, yapay zeka destekli araçlarla bir milyondan fazla makaleyi taradı ve 500'ünde gerçek deney verisi yerine bilgisayarla üretilmiş rastgele sayılar kullanılmış olabileceğini öne sürdü; listede 2024 Nobel Kimya ödüllü David Baker'ın bir Nature makalesi de var. Bulgular henüz bağımsız olarak doğrulanmadı.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/16/yapay-zeka-500-makalede-sahte-veri-buldu-nobel-odullu-bilim-insani-da-zan-altinda"
+      },
+      {
+        "kategori": "Bilim/Teknoloji",
+        "baslik": "OpenAI: Yapay zeka modelimiz 1 milyon dolarlık Beal varsayımını kanıtladı",
+        "ozet": "OpenAI, bir yapay zeka modelinin 1 milyon dolar ödüllü Beal varsayımını kanıtladığını açıkladı; ispat Lean diline aktarılarak adım adım denetlenebilir hale getirildi. İddia henüz bağımsız araştırmacılarca doğrulanmadı.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/16/openai-yapay-zeka-modeliyle-1-milyon-dolarlik-beal-varsayimini-cozdugu-iddiasi"
+      }
+    ]
+  },
+  "istanbul": {
+    "items": [
+      {
+        "tur": "Konser",
+        "baslik": "Erdal Erzincan & Kayhan Kalhor",
+        "aciklama": "Bağlama ustası Erdal Erzincan ile İranlı kamança virtüözü Kayhan Kalhor, Anadolu ve İran müzik geleneklerini buluşturan ortak bir konser veriyor.",
+        "saat": "21:00",
+        "mekan": "İstanbul Kongre Merkezi Harbiye Oditoryumu, Şişli",
+        "ucret": "970 TL'den başlayan",
+        "url": "https://konserbilet.com/etkinlikler/erdal-erzincan-and-kayhan-kahlor-istanbul-kongre-merkezi-harbiye-oditoryumu-2026-12-17-biletix"
+      },
+      {
+        "tur": "Festival",
+        "baslik": "Dear New Year Vol. 2",
+        "aciklama": "Hybrid Community ile düzenlenen yeni yıl festivalinde konserler, DJ performansları, atölyeler, söyleşiler ve herkese açık bir Yılbaşı Pazarı var.",
+        "saat": "17:00",
+        "mekan": "Zorlu PSM, Beşiktaş",
+        "ucret": "Ücretsiz",
+        "url": "https://www.zorlupsm.com/etkinlikler/dear-new-year-vol-2?p=d6a8e2e5-9385-417b-9fa8-5aa2f253d9d5"
+      },
+      {
+        "tur": "Tiyatro",
+        "baslik": "Satıcının Ölümü",
+        "aciklama": "Arthur Miller'ın klasiği, Rufus Norris rejisiyle; Willy Loman rolünde Halit Ergenç, yanında Zerrin Tekindor. 150 dakika, arasız; 18–25 yaş için Genç Bilet'te %25–50 indirim var.",
+        "saat": "20:30",
+        "mekan": "Zorlu PSM Turkcell Sahnesi, Beşiktaş",
+        "ucret": "1.750 TL'den başlayan",
+        "url": "https://www.zorlupsm.com/etkinlikler/saticinin-olumu?p=71c77859-7ba9-40d3-8919-c6c1c5d26b41"
+      },
+      {
+        "tur": "Söyleşi",
+        "baslik": "Sohbet: Cemal Kafadar",
+        "aciklama": "Tarihçi Cemal Kafadar, Denizaşırı: Özer Kabaş ve Zamanları sergisi kapsamında 1960'ların kültürel ve düşünsel iklimini anlatıyor. Öncesinde, 18:30'da Sezer Tansuğ'un kısa filmleri gösteriliyor.",
+        "saat": "19:00",
+        "mekan": "Salt Beyoğlu, Beyoğlu",
+        "ucret": "Ücretsiz",
+        "url": "https://saltonline.org/tr/sohbet-cemal-kafadar-3133"
+      },
+      {
+        "tur": "Sergi",
+        "baslik": "Arşivden Çıktı: Türkiye'de Sanayi Mimarlığı",
+        "aciklama": "Sümerbank tekstil kompleksleri gibi Cumhuriyet dönemi fabrikalarını ve 1950 sonrası özel sanayi yapılarını, Salt Araştırma arşivinden mimarlık ve mühendislik gözüyle ele alıyor.",
+        "saat": null,
+        "mekan": "Salt Galata (3. kat), Beyoğlu",
+        "ucret": null,
+        "url": "https://saltonline.org/tr/arsivden-cikti-turkiye-de-sanayi-mimarligi-3109"
+      },
+      {
+        "tur": "Sergi",
+        "baslik": "Akıp Giden Şehir",
+        "aciklama": "Suyu odağa alıp İstanbul'un doğal ve yapılı çevresini inceleyen sergi; Boğaz, Haliç ve tatlı su ekosistemlerini 18. yüzyıldan bugüne eserlerle izliyor.",
+        "saat": "10:00–18:00",
+        "mekan": "İstanbul Modern, Beyoğlu (Karaköy)",
+        "ucret": null,
+        "url": "https://www.istanbulmodern.org/sergi/akip-giden-sehir"
+      },
+      {
+        "tur": "Söyleşi",
+        "baslik": "Yazar-Editör Sohbetleri: Müge Gürsoy Sökmen ile Savaş Kılıç",
+        "aciklama": "Metis Çeviri dergisi ve yeni derleme Metis Çeviri+ üzerine; çeviri ve editörlük deneyimleri konuşuluyor. Rezervasyon alınmıyor.",
+        "saat": "19:00",
+        "mekan": "Pera Müzesi Oditoryumu, Beyoğlu",
+        "ucret": "Ücretsiz",
+        "url": "https://www.peramuzesi.org.tr/etkinlik/yazar-editor-sohbetleri-muge-gursoy-sokmen-ile-savas-kilic/7688"
+      },
+      {
+        "tur": "Sergi",
+        "baslik": "Frank Bowling: Yaratım ve Yıkım",
+        "aciklama": "Frank Bowling'in Türkiye'deki ilk sergisi; eserleri Francis Bacon ve Victor Willing'in işleriyle birlikte sunuluyor, Harita serisinden örnekler de var.",
+        "saat": "10:00–19:00",
+        "mekan": "Pera Müzesi, Beyoğlu",
+        "ucret": "450 TL (indirimli 250 TL)",
+        "url": "https://www.peramuzesi.org.tr/sergi/frank-bowling-yaratim-ve-yikim/1323"
+      },
+      {
+        "tur": "Kariyer",
+        "baslik": "17. Kurumsal Sorumluluk Zirvesi",
+        "aciklama": "Türkiye Kurumsal Sorumluluk Derneği'nin zirvesinde sürdürülebilirliğin iş değeri, TSRS raporlaması ve KSS projelerinin ölçülebilir etkisi tartışılıyor; Sürdürülebilirliğe Değer Katan Kuruluş ödülleri veriliyor. Kayıt turkiyeksd.org üzerinden.",
+        "saat": null,
+        "mekan": "Kadir Has Üniversitesi, Fatih",
+        "ucret": null,
+        "url": "https://www.ekoiq.com/17-kurumsal-sorumluluk-zirvesi-17-aralikta/"
+      }
+    ]
+  }
+}
