@@ -1,0 +1,153 @@
+{
+  "news": {
+    "kur": {
+      "usd_try": "≈51,42",
+      "eur_try": "≈55,21",
+      "tarih": "2026-12-18",
+      "kaynak": "Bloomberg HT",
+      "url": "https://www.bloomberght.com/doviz",
+      "not": "18.12.2026 08:01 itibarıyla USD/TRY 51,4150, EUR/TRY 55,2083 (Bloomberg HT döviz sayfası)."
+    },
+    "items": [
+      {
+        "kategori": "Türkiye",
+        "baslik": "İstanbul'da aylık öğrenci abonmanı 653 TL'den 200 TL'ye indi",
+        "ozet": "İBB Meclisi'nde oy birliğiyle kabul edilen teklifle İstanbulkart aylık öğrenci abonman ücreti 653 liradan 200 liraya düşürüldü. 1 Ocak 2027'den itibaren geçerli olacak düzenlemede 200 geçiş hakkı tanınıyor; kullanılmayan haklar bir sonraki aya devretmiyor.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/17/istanbulda-aylik-ogrenci-abonman-ucretinde-indirime-gidildi"
+      },
+      {
+        "kategori": "Türkiye",
+        "baslik": "ABD'nin Doğu Akdeniz tasarısında Türkiye'ye yer verilmedi",
+        "ozet": "ABD Temsilciler Meclisi, Doğu Akdeniz'i dış politikada öncelikli bölge yapmayı amaçlayan H.R. 3307 sayılı tasarıyı kabul ederek Senato'ya gönderdi. Tasarı bölge ülkeleri olarak Mısır, Yunanistan, Güney Kıbrıs ve İsrail'i sayarken Türkiye, Libya, Lübnan ve Suriye listede yer almadı.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/17/abdnin-dogu-akdeniz-tasarisinda-turkiye-lubnan-libya-ve-suriyeye-yer-verilmedi"
+      },
+      {
+        "kategori": "Ekonomi",
+        "baslik": "ECB bu yıl üçüncü kez faiz artırdı",
+        "ozet": "Avrupa Merkez Bankası, İran savaşının yarattığı enerji şokuyla yüksek seyreden enflasyon nedeniyle mevduat faizini %2,50'den %2,75'e, ana refinansman faizini %2,90'a çıkardı. Euro Bölgesi'nde kasım enflasyonu %3,7; yeni oranlar 23 Aralık'tan itibaren geçerli.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/17/ecb-2026da-ucuncu-kez-faiz-artirdi-enerji-soku-avro-bolgesi-enflasyonunu-yuksek-tutuyor"
+      },
+      {
+        "kategori": "Ekonomi",
+        "baslik": "Tanker saldırıları sonrası petrol ikinci gün de yükseldi",
+        "ozet": "Brent petrolün varili perşembe sabahı %1,9 artışla 87,79 dolara çıktı. Basra Körfezi ve Hürmüz Boğazı çevresinde gemilere yönelik saldırılar arz kaygısını artırırken ABD ham petrol stoklarındaki beklenmedik düşüş de fiyatları destekledi.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/17/petrol-fiyatlari-ikinci-gunde-de-yukseldi-tanker-saldirilari-arz-korkularini-artiriyor"
+      },
+      {
+        "kategori": "Ekonomi",
+        "baslik": "Döviz: Dolar 51,42, euro 55,21 TL",
+        "ozet": "18 Aralık sabahı (08:01) USD/TRY 51,4150, EUR/TRY 55,2083 seviyesinde işlem görüyor. Euro, ECB'nin faiz artırımının ardından TL karşısında 55 lirayı aştı.",
+        "kaynak": "Bloomberg HT",
+        "url": "https://www.bloomberght.com/doviz"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "AB'den TikTok'a 1,91 milyar euroluk rekor ceza",
+        "ozet": "Avrupa Komisyonu, bağımlılık yaratan tasarım özelliklerinin risklerini yeterince gidermediği gerekçesiyle TikTok'a Dijital Hizmetler Yasası kapsamında 1,91 milyar euro ceza verdi ve sonsuz kaydırma gibi özelliklerin değiştirilmesini istedi. TikTok kararı AB mahkemelerine taşıyacağını açıkladı.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/17/ab-tiktoka-191-milyar-avro-ceza-kesti-bagimlilik-ozellikleri-yenilenecek"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "Trump, daha fazla Epstein belgesinin yayımlanmasını öngören tasarıyı veto etti",
+        "ozet": "Trump, \"Epstein Dosyalarında Şeffaflık Yasası II\" tasarısını veto etti. Kongre'nin vetoyu aşması için her iki kanatta üçte iki çoğunluk gerekiyor; Temsilciler Meclisi'nin perşembe günü oylama yapması planlanıyor.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/17/trump-daha-fazla-epstein-belgesinin-yayimlanmasini-ongoren-tasariyi-veto-etti-kongre-vetoy"
+      },
+      {
+        "kategori": "Bilim/Teknoloji",
+        "baslik": "Yapay zekâya hazırlık endeksi: Türkiye 196 ülke arasında 51'inci",
+        "ozet": "Oxford Insights'ın 2026 Devletlerin Yapay Zekâya Hazırlık Endeksi'nde Türkiye 51. sırada yer aldı. İlk üçte ABD, Fransa ve Birleşik Krallık var; Almanya ve Kanada onları izliyor.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/17/kuresel-yapay-zeka-hazirlik-endeksi-aciklandi-turkiye-196-ulke-arasinda-51inci"
+      },
+      {
+        "kategori": "Bilim/Teknoloji",
+        "baslik": "Yeni Covid-19 varyantı \"Perijove\" (PJ.2.1) yayılıyor",
+        "ozet": "Sivri uçlu proteininde 24 amino asit farkı bulunan PJ.2.1 varyantı, DSÖ tarafından 19 Kasım'da en düşük risk kategorisinde izlemeye alındı. Mevcut veriler daha ağır hastalığa yol açtığını göstermiyor; güncel aşıların antikorları varyantı nötralize edebiliyor.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/17/yeni-covid-19-varyanti-perijove-yayiliyor-tek-bir-evrimsel-sicramada-cok-sayida-degisiklik"
+      }
+    ]
+  },
+  "istanbul": {
+    "items": [
+      {
+        "tur": "Konser",
+        "baslik": "Bergüzar Korel – \"Hatırladıkça\"",
+        "aciklama": "Bergüzar Korel sevilen şarkıları aralarına anlatılar katarak seslendiriyor. Ücretsiz; Zorlu PSM uygulamasından kayıt ve QR kod gerekli, kapasite sınırlı (QR kod girişi garanti etmiyor).",
+        "saat": "20:00",
+        "mekan": "Zorlu PSM Vestel Amfi, Beşiktaş",
+        "ucret": "Ücretsiz (kayıtlı)",
+        "url": "https://www.zorlupsm.com/etkinlikler/berguzar-korel-hatirladikca-amfi?p=6eff5329-7566-46f1-984d-fb157e8640d9"
+      },
+      {
+        "tur": "Festival",
+        "baslik": "Dear New Year Vol. 2",
+        "aciklama": "Zorlu PSM'deki yeni yıl festivali sürüyor: konserler, DJ performansları, atölyeler ve Yılbaşı Pazarı. Gün içinde 15:00'te ücretsiz Muscent parfüm atölyesi de var.",
+        "saat": "12:00",
+        "mekan": "Zorlu PSM, Beşiktaş",
+        "ucret": "Ücretsiz",
+        "url": "https://www.zorlupsm.com/etkinlikler/dear-new-year-vol-2?p=32d63aa9-305b-4850-b556-efbad2ca7568"
+      },
+      {
+        "tur": "Konser",
+        "baslik": "Ferit Odman Quintet",
+        "aciklama": "Türk caz davulunun öncü isimlerinden Ferit Odman, \"Autumn in New York\" ve \"Nommo\" albümlerinden hard-bop düzenlemeleri çalıyor. 18–25 yaş Genç Bilet'te %25–50 indirim var.",
+        "saat": "21:00",
+        "mekan": "Touché by N Kolay, Zorlu PSM, Beşiktaş",
+        "ucret": "1.300 TL'den başlayan",
+        "url": "https://www.zorlupsm.com/etkinlikler/ferit-odman-quintet?p=df8c47e8-49f5-448c-aa7a-12ea05a221a9"
+      },
+      {
+        "tur": "Konser",
+        "baslik": "Triggerfinger & The Ringo Jets",
+        "aciklama": "Belçikalı rock grubu Triggerfinger yeni single ve albümle sahneye dönüyor; açılışı İstanbul'un The Ringo Jets'i yapıyor (21:00 Ringo Jets, 22:30 Triggerfinger).",
+        "saat": "21:00",
+        "mekan": "%100 Studio, Zorlu PSM, Beşiktaş",
+        "ucret": "943,50 TL (Super Early Bird)",
+        "url": "https://www.zorlupsm.com/etkinlikler/coca-cola-presents-triggerfinger-the-ringo-jets?p=74a11bd1-aeb0-4161-b7d7-14d431e2ed8b"
+      },
+      {
+        "tur": "Sergi",
+        "baslik": "Frank Bowling: Yaratım ve Yıkım (cuma 18:00 sonrası ücretsiz)",
+        "aciklama": "Frank Bowling'in Türkiye'deki ilk sergisi, Francis Bacon ve Victor Willing'in işleriyle birlikte. Müze cuma 22:00'ye kadar açık ve 18:00'den sonra giriş ücretsiz.",
+        "saat": "10:00–22:00",
+        "mekan": "Pera Müzesi, Beyoğlu",
+        "ucret": "450 TL (indirimli 250 TL); 18:00 sonrası ücretsiz",
+        "url": "https://www.peramuzesi.org.tr/sergi/frank-bowling-yaratim-ve-yikim/1323"
+      },
+      {
+        "tur": "Sergi",
+        "baslik": "Arşivden Çıktı: Türkiye'de Sanayi Mimarlığı",
+        "aciklama": "Sümerbank kompleksleri gibi Cumhuriyet dönemi fabrikalarını ve 1950 sonrası özel sanayi yapılarını Salt Araştırma arşivinden mimarlık ve mühendislik gözüyle ele alıyor (14 Şubat 2027'ye kadar).",
+        "saat": null,
+        "mekan": "Salt Galata, Beyoğlu",
+        "ucret": null,
+        "url": "https://saltonline.org/tr/arsivden-cikti-turkiye-de-sanayi-mimarligi-3109"
+      },
+      {
+        "tur": "Sergi",
+        "baslik": "İşi Olmayan Giremez",
+        "aciklama": "Fabrikaları, emeği ve işçi bedenini Merve Bedir, Dilşad Aladağ, Sultan Gökdemir gibi sanatçıların işleriyle inceleyen karma sergi (14 Şubat 2027'ye kadar).",
+        "saat": null,
+        "mekan": "Salt Galata, Beyoğlu",
+        "ucret": null,
+        "url": "https://saltonline.org/tr/sergi-isi-olmayan-giremez-3107"
+      },
+      {
+        "tur": "Sergi",
+        "baslik": "Akıp Giden Şehir",
+        "aciklama": "Suyu odağa alarak İstanbul'un doğal ve yapılı çevresini; Boğaz, Haliç ve tatlı su ekosistemlerini 18. yüzyıldan bugüne izleyen sergi (27 Haziran 2027'ye kadar).",
+        "saat": null,
+        "mekan": "İstanbul Modern, Beyoğlu (Karaköy)",
+        "ucret": null,
+        "url": "https://www.istanbulmodern.org/sergi/akip-giden-sehir"
+      }
+    ]
+  }
+}
