@@ -399,6 +399,38 @@
       "neden_onemli": "FIG Genç Haritacılar Ağı'nın (YSEM'i düzenleyen ağ) yıllık konferansı; geomatik öğrencisi için doğrudan alanında, 100 EUR ile ucuz ve Schengen ülkesi Norveç'te. Ücret ödendikten sonra davet mektubu alınabildiği için Şubat–Mart vize başvurusuna uygun.",
       "url": "https://www.fig.net/fig2027/youngsurveyors.htm",
       "kaynak": "FIG Young Surveyors Network / GCA Young and Emerging Professionals (FIG Working Week 2027)"
+    },
+    {
+      "id": "black-forest-hackathon-smart-energy-2027",
+      "baslik": "Black Forest Hackathon: SMART ENERGY",
+      "tur": "Hackathon",
+      "alan": "Enerji dönüşümü, akıllı şebekeler, fiziksel altyapı, sürdürülebilirlik, akıllı şehirler",
+      "tarih": "2027-03-12",
+      "tarih_metin": "12–14 Mart 2027",
+      "yer": "Offenburg, Almanya",
+      "ucret": "Ücretsiz (\"completely free of charge\"); yemek ve içecekler sağlanıyor",
+      "destek": "Konaklama sağlanmıyor; sayfada yakındaki oteller ve gençlik hosteli listeleniyor (ör. tek kişilik oda 32 €'dan). Toplam 6.000 € ödül.",
+      "basvuru_son": null,
+      "kabul": "Kayıt badencampus.de üzerinden, kontenjan dolana kadar açık (110 kişi; 19.12.2026'da 67 yer boştu). Sayfada davet mektubu bilgisi yok; vize için info@blackforesthackathon.de adresine sorulmalı.",
+      "neden_onemli": "Almanya'da, Mart penceresinde, ücretsiz ve İngilizce bir hackathon; şebeke, altyapı ve sürdürülebilirlik teması inşaat ve çevre ilgisine uyuyor. Üniversite değil, Black Forest Innovation GmbH düzenliyor.",
+      "url": "https://blackforesthackathon.de/",
+      "kaynak": "Black Forest Innovation GmbH / BadenCampus"
+    },
+    {
+      "id": "infrastructure-ai-hackathon-dornbirn-2027",
+      "baslik": "Infrastructure and AI Hackathon 2027",
+      "tur": "Hackathon",
+      "alan": "Altyapı, yapay zekâ",
+      "tarih": "2027-05-15",
+      "tarih_metin": "15–16 Mayıs 2027",
+      "yer": "Dornbirn, Avusturya",
+      "ucret": "Ücretsiz (\"Free to participate\")",
+      "destek": null,
+      "basvuru_son": null,
+      "kabul": "Başvurular henüz açılmadı (\"Applications opening soon\"); mekân belli değil. Sayfada davet mektubu bilgisi yok.",
+      "neden_onemli": "Altyapı odaklı, ücretsiz bir hackathon ve Mayıs tarihi vize takvimine uyuyor. Düzenleyen küçük bir girişim (Hackmack); ayrıntılar netleşene kadar düşük öncelikli.",
+      "url": "https://infra-ai-hackathon.com/",
+      "kaynak": "Hackmack"
     }
   ]
 }

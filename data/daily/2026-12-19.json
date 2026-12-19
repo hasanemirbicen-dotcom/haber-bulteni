@@ -1,0 +1,169 @@
+{
+ "news": {
+  "kur": {
+   "usd_try": "≈51,38",
+   "eur_try": "≈54,86",
+   "tarih": "2026-12-19",
+   "kaynak": "Bloomberg HT",
+   "url": "https://www.bloomberght.com/doviz",
+   "not": "19.12.2026 08:01 itibarıyla USD/TRY 51,3838, EUR/TRY 54,8561 (Bloomberg HT döviz sayfası)."
+  },
+  "items": [
+   {
+    "kategori": "Türkiye",
+    "baslik": "TFF yöneticisi Tahir Ediz Kıray yasa dışı bahis soruşturmasında gözaltına alındı",
+    "ozet": "TFF'nin milli takımlardan sorumlu yönetim kurulu üyesi Tahir Ediz Kıray, yasa dışı bahis ve kara para aklama soruşturması kapsamında İstanbul'da gözaltına alındı. Soruşturmada, Kıray'ın yönettiği bir bilişim şirketiyle bağlantılı olduğu öne sürülen bir şüphelinin bahisçilerin hesaplarından yaklaşık 700 milyon TL elde ettiği iddia ediliyor.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/18/yasa-disi-bahis-operasyonu-tff-yoneticisi-tahir-ediz-kiray-gozaltina-alindi"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "Türkiye 2025'te dünyanın en çok turist çeken 4. ülkesi oldu",
+    "ozet": "BM Turizm verilerine göre Türkiye 2025'te 62 milyon uluslararası ziyaretçiyle İspanya, ABD ve Fransa'nın ardından dördüncü sırada yer aldı. Turizm gelirinde ise 65,2 milyar dolarla dünya yedincisi oldu.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/18/turkiye-2025te-dunyanin-en-cok-turist-ceken-4-ulkesi-oldu"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "Japonya Merkez Bankası faizi %1,5'e çıkararak 31 yılın zirvesine taşıdı",
+    "ozet": "Japonya Merkez Bankası 18 Aralık'ta politika faizini %1,25'ten %1,5'e yükseltti; bu 31 yılın en yüksek seviyesi. Banka, enflasyonu yaklaşık %2 hedefine çekmek için haziran ve eylülde de faiz artırmıştı.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/18/japonya-merkez-bankasi-faizi-yuzde-15e-cikararak-31-yilin-zirvesine-tasidi"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "Hürmüz çevresinde iki günde en az altı tanker vuruldu",
+    "ozet": "İngiltere'nin deniz güvenliği birimi UKMTO, 17–18 Aralık'ta Hürmüz Boğazı çevresinde her gün üçer tankerin vurulduğunu bildirdi; İran Devrim Muhafızları gemi trafiğini denetlemede 'yeni bir aşama' ilan etti. İran dört tankerin izinsiz rotalarda mayına çarptığını söylerken ABD Merkez Komutanlığı bunu reddetti.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/18/hurmuz-cevresinde-en-az-alti-tanker-vuruldu-devrim-muhafizlari-denetimi-artiriyor"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "Döviz: Dolar 51,38, euro 54,86 TL",
+    "ozet": "19 Aralık sabahı (08:01) USD/TRY 51,3838, EUR/TRY 54,8561 seviyesinde. Euro, dünkü 55,21 seviyesinden TL karşısında geriledi.",
+    "kaynak": "Bloomberg HT",
+    "url": "https://www.bloomberght.com/doviz"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "ABD Kongresi, Trump'ın Epstein belgeleri vetosunu ezici çoğunlukla aştı",
+    "ozet": "Temsilciler Meclisi 415'e karşı 5, Senato 98'e karşı 1 oyla Trump'ın vetosunu geçersiz kıldı ve daha fazla Epstein belgesinin yayımlanmasını öngören tasarı yasalaştı. Adalet Bakanlığı, gizlilik gerekçesiyle tuttuğu milyonlarca belgenin bir kısmını daha yayımlamak zorunda kalacak.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/18/abd-kongresi-trumpin-epstein-dosyalarini-engelleyen-vetosunu-ezici-cogunlukla-asti"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Japonya açıklarında 7,2 büyüklüğünde deprem",
+    "ozet": "Japonya Meteoroloji Ajansı, 18 Aralık akşamı Hokkaido'nun doğu kıyısı açıklarında yaklaşık 40 km derinlikte 7,2 büyüklüğünde deprem kaydetti; ilk raporlarda hasar ya da yaralı bildirilmedi. Japon yetkililer tsunami tehlikesi olmadığını açıklarken ABD tsunami uyarı sistemi uyarı yayımladı.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/18/japonya-aciklarinda-72-buyuklugunde-deprem-abdden-tsunami-uyarisi"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Polonya'nın enerji devi Orlen'e siber saldırı",
+    "ozet": "Orlen'e yönelik siber saldırı şirketin Polonya, Litvanya ve Çekya'daki faaliyetlerini aksattı ve Polonya Enerji Borsası'ndaki doğalgaz işlemleri durduruldu. Rafineriler çalışmaya devam ediyor; AFP saldırıyı doğrulanmamış bilgilere göre Rusya bağlantılı bir grupla ilişkilendirdi.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/18/polonyanin-enerji-devi-orlene-siber-saldiri-3-ulkede-faaliyetler-aksadi"
+   },
+   {
+    "kategori": "Bilim/Teknoloji",
+    "baslik": "Çocukların bademciklerinin tamamında mikroplastik bulundu",
+    "ozet": "Stanford Üniversitesi araştırmacıları, ameliyatla alınan 30 çocuğun bademcik örneklerinin hepsinde mikro ve nanoplastik parçacık tespit etti (npj Emerging Contaminants). En yaygın plastikler PET (%97), ABS (%90) ve polietilen (%83) oldu.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/18/cocuklarin-bademcikleri-her-ornekte-mikroplastik-parcacik-bulundu"
+   },
+   {
+    "kategori": "Bilim/Teknoloji",
+    "baslik": "Nvidia hisseleri yaklaşık %12 yükseldi",
+    "ozet": "ABD Ticaret Bakanı Howard Lutnick'in, gelişmiş yapay zeka çiplerinin Çin'e kaçırılması soruşturmasında CEO Jensen Huang'a dava açılmaması gerektiğini söylemesinin ardından Nvidia hisseleri perşembe günü %11,75 değer kazandı. Yükseliş AMD ve Broadcom'a da yayıldı.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/18/nvidia-hisseleri-lutnickin-huanga-dava-acilmamali-demesiyle-yuzde-12ye-yakin-yukseldi"
+   }
+  ]
+ },
+ "istanbul": {
+  "items": [
+   {
+    "tur": "Festival",
+    "baslik": "Dear New Year Vol. 2",
+    "aciklama": "Zorlu PSM ile Hybrid Community'nin 19–30 Aralık arasındaki yeni yıl festivali bugün başlıyor. Programda konserler, DJ setleri, atölyeler, söyleşiler ve herkese açık ücretsiz bir Noel Pazarı var.",
+    "saat": "12:00",
+    "mekan": "Zorlu PSM, Beşiktaş",
+    "ucret": "Ücretsiz",
+    "url": "https://www.zorlupsm.com/etkinlikler/dear-new-year-vol-2?p=d2c90ee7-62f6-48c1-b02c-36fe02b6b314"
+   },
+   {
+    "tur": "Söyleşi",
+    "baslik": "YGA Zirvesi",
+    "aciklama": "Küresel sorunlara kalıcı çözüm arayan lise ve üniversite öğrencileri için bir günlük zirve. Konuşmacılar arasında Paul Polman, Prof. Mehmet Toner ve Esra Eczacıbaşı var; katılım için başvuru gerekiyor.",
+    "saat": "09:00",
+    "mekan": "Zorlu PSM, Beşiktaş",
+    "ucret": null,
+    "url": "https://www.zorlupsm.com/etkinlikler/yga-zirvesi?p=39b6494d-578f-4d1b-8fbd-20177c0910d9"
+   },
+   {
+    "tur": "Söyleşi",
+    "baslik": "Mimari Modeller Ne İşe Yarar? – Kamil Dalkır",
+    "aciklama": "Mimar, araştırmacı ve küratör Kamil Dalkır, mimari maketlerin tasarım değerlendirmesinde, sinemada, tiyatroda ve mahkemelerde kanıt olarak nasıl kullanıldığını anlatıyor. Söyleşi Türkçe; İngilizce bölümler Türkçeye çevriliyor.",
+    "saat": "15:00",
+    "mekan": "Salt Galata, Beyoğlu",
+    "ucret": "Ücretsiz",
+    "url": "https://saltonline.org/tr/mimari-modeller-ne-ise-yarar-kamil-dalkir-3130"
+   },
+   {
+    "tur": "Sergi",
+    "baslik": "İşi Olmayan Giremez",
+    "aciklama": "Üretimi işçinin bedeni, işyeri ve kent ile küresel ticaret ağları ölçeğinde ele alan sergi; fabrika tarihlerini, otomasyonu ve atık geri dönüşümünü inceliyor. 14 Şubat 2027'ye kadar açık.",
+    "saat": null,
+    "mekan": "Salt Galata, Beyoğlu",
+    "ucret": "Ücretsiz",
+    "url": "https://saltonline.org/tr/sergi-isi-olmayan-giremez-3107"
+   },
+   {
+    "tur": "Festival",
+    "baslik": "Paribu ile Arter'de Uzun Cumartesi",
+    "aciklama": "Arter gece yarısına kadar açık; rehberli turlar, atölyeler ve 16:00'da Jawshing Arthur Liou ile sanatçı söyleşisi var. 20:30'da Lotte Reiniger'in 'Prens Ahmed'in Maceraları' filmi BaBa ZuLa'nın canlı müziğiyle gösteriliyor, 22:15'te DJ Derşan Güler çalıyor.",
+    "saat": "11:00–24:00",
+    "mekan": "Arter, Dolapdere, Beyoğlu",
+    "ucret": "Paribu kullanıcılarına sergi girişi ücretsiz; 24 yaş altına indirimli bilet",
+    "url": "https://www.arter.org.tr/etkinlik/paribu-ile-arterde-uzun-cumartesi/22520"
+   },
+   {
+    "tur": "Sergi",
+    "baslik": "Frank Bowling: Yaratım ve Yıkım",
+    "aciklama": "Frank Bowling'in eserleri ilk kez İstanbul'da, Francis Bacon ve Victor Willing'in resimleriyle birlikte sergileniyor; ünlü 'Map' serisinden işler de var. Sergi 31 Ocak 2027'ye kadar açık.",
+    "saat": "10:00–19:00",
+    "mekan": "Pera Müzesi, Beyoğlu",
+    "ucret": "Tam 450 TL, indirimli 250 TL (öğrencilere çarşamba günleri ücretsiz)",
+    "url": "https://www.peramuzesi.org.tr/sergi/frank-bowling-yaratim-ve-yikim/1323"
+   },
+   {
+    "tur": "Sergi",
+    "baslik": "Akıp Giden Şehir",
+    "aciklama": "İstanbul'un doğal ve yapılı çevresini, kültür ve mimarlık tarihini su üzerinden, 18. yüzyıldan bugüne ele alan koleksiyon sergisi. 27 Haziran 2027'ye kadar açık.",
+    "saat": null,
+    "mekan": "İstanbul Modern, Beyoğlu",
+    "ucret": null,
+    "url": "https://www.istanbulmodern.org/sergi/akip-giden-sehir"
+   },
+   {
+    "tur": "Tiyatro",
+    "baslik": "Savaş ve Barış",
+    "aciklama": "İBB Şehir Tiyatroları'nın Tolstoy uyarlaması, Napolyon'un 1812 Rusya seferiyle altüst olan aristokrat aileleri anlatıyor. Oyun 2 perde, 3 saat 15 dakika sürüyor ve 16 yaş üstüne öneriliyor.",
+    "saat": "15:00 ve 20:00",
+    "mekan": "Harbiye Muhsin Ertuğrul Sahnesi, Şişli",
+    "ucret": null,
+    "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/savas-ve-baris"
+   },
+   {
+    "tur": "Konser",
+    "baslik": "Modundayız Sunar: Resa Saffa Park",
+    "aciklama": "Norveçli şarkıcı-söz yazarı Resa Saffa Park sinematik, noir esintili şarkılarını seslendiriyor. Açılışı Berlin–İstanbul çıkışlı indie ikili goldenblue yapıyor; konser 18 yaş üstüne açık.",
+    "saat": "20:30",
+    "mekan": "%100 Studio, Zorlu PSM, Beşiktaş",
+    "ucret": "1.165 TL'den (Super Early Bird); Garanti BBVA Genç müşterilerine (18–25 yaş) %25–50 indirim",
+    "url": "https://www.zorlupsm.com/etkinlikler/resa-saffa-park?p=0af5e6b8-cf7d-4cf3-9dc0-285ea7a7e6d7"
+   }
+  ]
+ }
+}
