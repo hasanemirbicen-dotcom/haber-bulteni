@@ -431,6 +431,22 @@
       "neden_onemli": "Altyapı odaklı, ücretsiz bir hackathon ve Mayıs tarihi vize takvimine uyuyor. Düzenleyen küçük bir girişim (Hackmack); ayrıntılar netleşene kadar düşük öncelikli.",
       "url": "https://infra-ai-hackathon.com/",
       "kaynak": "Hackmack"
+    },
+    {
+      "id": "data-hackdays-be-2027",
+      "baslik": "Data Hackdays BE 2027",
+      "tur": "Hackathon",
+      "alan": "Açık veri, akıllı şehir, kamu verisi",
+      "tarih": "2027-05-21",
+      "tarih_metin": "21–22 Mayıs 2027",
+      "yer": "Bern, İsviçre",
+      "ucret": "Ücretsiz (kayıt zorunlu)",
+      "destek": null,
+      "basvuru_son": null,
+      "kabul": "Kayıt Eventbrite üzerinden açık; 100 kişilik katılımcı kontenjanı kayıt sırasına göre doluyor. Davet mektubu belirtilmemiş – info@data-hackdays-be.ch adresine sorulmalı. Sayfa Almanca/Fransızca.",
+      "neden_onemli": "Bern Belediye Binası'nda, Berner Fachhochschule destekli ücretsiz iki günlük açık veri hackathonu; kamu verisiyle şehir sorunlarına (akıllı şehir, CBS verisi) prototip geliştiriliyor. Mayıs tarihi Şubat–Mart vize takvimine uyuyor.",
+      "url": "https://data-hackdays-be.ch/hackdays2027/",
+      "kaynak": "Data Hackdays BE (Berner Fachhochschule)"
     }
   ]
 }

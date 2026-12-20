@@ -1,0 +1,153 @@
+{
+ "news": {
+  "kur": {
+   "usd_try": "≈51,38",
+   "eur_try": "≈54,86",
+   "tarih": "2026-12-20",
+   "kaynak": "Bloomberg HT",
+   "url": "https://www.bloomberght.com/doviz",
+   "not": "Bloomberg HT, 20.12.2026 08:01: USD/TRY 51,3838 (%-0,05), EUR/TRY 54,8561 (%-0,63). Hafta sonu piyasalar kapalı; değerler son kapanışa yakın."
+  },
+  "items": [
+   {
+    "kategori": "Türkiye",
+    "baslik": "Fidan'dan 'Made in Europe' uyarısı: Jeostratejik kırılma yaratabilir",
+    "ozet": "Dışişleri Bakanı Hakan Fidan, AB'nin 'Made in Europe' tasarısı Türkiye'yi dışarıda bırakırsa ciddi bir jeopolitik sarsıntı yaşanabileceğini söyledi. Ankara, AB kamu ihalelerinde ve sanayi teşviklerinde Türkiye'de üretilen araç ve parçaların AB ürünleriyle eşit sayılmasını istiyor.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/19/hakan-fidandan-made-in-europe-yorumu-jeostratejik-kirilma-yaratabilir"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "BİK'ten basına yeni kurallar: Yapay zekâyla otomatik içerik yasaklandı",
+    "ozet": "Basın İlan Kurumu'nun 19 Aralık'ta Resmî Gazete'de yayımlanan yönetmeliği, gazete ve haber sitelerinin yapay zekâ gibi sistemlerle otomatik içerik üretmesini yasakladı ve başka yayınlardan alınan içeriğe oran sınırı getirdi. Bazı hükümler 1 Ocak 2027'de, bazıları 1 Temmuz 2027'de yürürlüğe girecek.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/19/bikten-basina-yonelik-yeni-kurallar-istihdam-okur-trafigi-ve-yapay-zeka"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Trump, Güney Kore'deki ABD askerlerini çekmekle tehdit etti",
+    "ozet": "Trump, Güney Kore ticaret fazlasını azaltmaz ve ABD askerlerinin giderlerine daha fazla katkı vermezse birlikleri geri çekebileceğini ima etti. Seul savunma iş birliğinin süreceğini söyledi.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/19/trump-ticaret-ve-savunma-harcamalari-nedeniyle-guney-koredeki-abd-askerlerini-cekmekle-teh"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Romanya açıklarında üç ticari gemiye İHA saldırısı",
+    "ozet": "Karadeniz'de Sulina Limanı yakınlarında üç ticari gemi iki ayrı İHA saldırısına uğradı; Panama bayraklı Oris Sofi tankerinde çıkan yangında kaptan kayboldu. Romanya saldırıları kınadı ve Rusya'nın Ukrayna'ya karşı savaşıyla ilişkilendirdi.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/19/romanya-aciklarinda-uc-ticari-gemiye-iha-saldirisi-bir-gemi-yandi-kaptan-kayip"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "ABD, İsrail'e yaklaşık 7 milyar dolarlık silah satışını onayladı",
+    "ozet": "ABD Dışişleri Bakanlığı, dört ülkeye toplam 7,75 milyar dolarlık 13 silah satışını Kongre'ye bildirdi; yaklaşık 7 milyar dolarlık kısmı İsrail'e bomba, güdümlü mühimmat ve hava savunma önleme füzeleri için.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/19/trump-yonetimi-israile-yaklasik-7-milyar-dolarlik-silah-satisini-onayladi"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "Fransa'da 14 gensoru önergesi reddedildi, 2027 bütçesi kabul edildi",
+    "ozet": "Başbakan Sébastien Lecornu, 2027 bütçelerini Anayasa'nın 49.3 maddesiyle oylamasız geçirdi ve hükümet gensoruları atlattı. Bütçe, kamu açığını GSYH'nin yüzde 5,4'ünden yüzde 5'e indirmeyi hedefliyor.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/19/fransanin-2027-butcesi-kabul-edildi-lecornu-493le-14-gensoruyu-atlatti"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "AB'den enerji projelerine 2,72 milyar euro",
+    "ozet": "Avrupa Komisyonu, Modernizasyon Fonu'ndan 10 üye ülkedeki 36 enerji projesine 2,72 milyar euro ayırdı. Bankwatch'a göre bunun 314 milyon eurosu fosil gaz ve orman biyokütlesi projelerine gidiyor.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/19/abden-enerji-projelerine-272-milyar-euro-314-milyonu-fosil-gaz-ve-biyokutleye"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "Döviz: Dolar 51,38, euro 54,86 TL",
+    "ozet": "Bloomberg HT'ye göre 20 Aralık 08:01 itibarıyla dolar/TL 51,3838, euro/TL 54,8561 seviyesinde.",
+    "kaynak": "Bloomberg HT",
+    "url": "https://www.bloomberght.com/doviz"
+   },
+   {
+    "kategori": "Bilim/Teknoloji",
+    "baslik": "Eurostat: AB'de şirketlerin üçte biri yapay zekâ kullanıyor",
+    "ozet": "AB'de en az 10 çalışanı olan işletmelerin yüzde 33'ü 2026'da en az bir yapay zekâ teknolojisi kullanıyor; oran 2025'te yüzde 20 idi. Danimarka ve Hollanda yüzde 59 ile ilk sırada.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/19/eurostat-avrupada-isletmelerin-yapay-zeka-kullanimi-hizla-artiyor-danimarka-ve-hollanda-on"
+   }
+  ]
+ },
+ "istanbul": {
+  "items": [
+   {
+    "tur": "Konser",
+    "baslik": "Dear New Year: Melis Karaduman",
+    "aciklama": "Pop sanatçısı Melis Karaduman, Dear New Year Vol. 2 kapsamında ücretsiz konser veriyor. Zorlu PSM uygulamasından kayıt gerekiyor; QR kod giriş önceliği sağlıyor ama kapasite sınırlı.",
+    "saat": "19:00",
+    "mekan": "Vestel Amfi, Zorlu PSM, Beşiktaş",
+    "ucret": "Ücretsiz (uygulamadan kayıt)",
+    "url": "https://www.zorlupsm.com/etkinlikler/dear-new-year-melis-karaduman"
+   },
+   {
+    "tur": "Festival",
+    "baslik": "Dear New Year Vol. 2 – Yılbaşı Festivali ve Christmas Market",
+    "aciklama": "30 Aralık'a kadar konserler, DJ performansları, atölyeler ve herkese açık ücretsiz yılbaşı pazarı. Kapılar 10:30'da açılıyor, pazar günü program 12:00'de başlıyor.",
+    "saat": "12:00",
+    "mekan": "Zorlu PSM, Beşiktaş",
+    "ucret": "Ücretsiz",
+    "url": "https://www.zorlupsm.com/etkinlikler/dear-new-year-vol-2"
+   },
+   {
+    "tur": "Gösteri",
+    "baslik": "Yasemin Şefik ile DNY Bingo Club",
+    "aciklama": "Dear New Year kapsamında Yasemin Şefik'in sunduğu, çinko ve tombala aşamalarında hediyelerin verildiği bingo gecesi. Zorlu PSM uygulamasından kayıt gerekiyor, kapasite sınırlı.",
+    "saat": "18:00",
+    "mekan": "Vestel Amfi, Zorlu PSM, Beşiktaş",
+    "ucret": "Ücretsiz (uygulamadan kayıt)",
+    "url": "https://www.zorlupsm.com/etkinlikler/yasemin-sefik-ile-dny-bingo-club"
+   },
+   {
+    "tur": "Tiyatro",
+    "baslik": "Amadeus (veda sezonu)",
+    "aciklama": "Peter Shaffer'ın Mozart-Salieri çekişmesini anlatan oyunu Işıl Kasapoğlu yönetiyor; başrollerde Selçuk Yöntem ve Tansu Biçer var. Garanti BBVA Genç ile 18-25 yaş öğrencilere %25-50 indirim var (kontenjanlı). Sayfada başlama saati hem 19:30 hem 20:30 olarak geçiyor, gitmeden teyit edin.",
+    "saat": "19:30",
+    "mekan": "Turkcell Sahnesi, Zorlu PSM, Beşiktaş",
+    "ucret": "1.695–3.995 TL",
+    "url": "https://www.zorlupsm.com/etkinlikler/amadeus"
+   },
+   {
+    "tur": "Konser",
+    "baslik": "Ses ve Müzik Araştırmaları: Zamanın Tınıları – Rezonans",
+    "aciklama": "Rezonans oda korosu, konuk şefle Barok'tan çağdaş müziğe uzanan koro repertuvarını eserlerin hikâyeleriyle birlikte seslendiriyor. Herkese açık.",
+    "saat": "16:00",
+    "mekan": "Salt Galata, Beyoğlu",
+    "ucret": "Ücretsiz",
+    "url": "https://saltonline.org/tr/ses-ve-muzik-arastirmalari-zamanin-tinilari-rezonans-3134"
+   },
+   {
+    "tur": "Sergi",
+    "baslik": "Arşivden Çıktı: Türkiye'de Sanayi Mimarlığı",
+    "aciklama": "20. yüzyılda önde gelen Türk mimarların tasarladığı fabrikalar, devlet eliyle sanayileşmeden özelleştirme sonrasındaki dönüşüme kadar Salt Araştırma arşivinden anlatılıyor. İnşaat ve mimarlıkla ilgilenenler için uygun. Sergi 14 Şubat 2027'ye kadar açık.",
+    "saat": "11:00–18:00",
+    "mekan": "Salt Galata (3. kat), Beyoğlu",
+    "ucret": "Ücretsiz",
+    "url": "https://saltonline.org/tr/arsivden-cikti-turkiye-de-sanayi-mimarligi-3109"
+   },
+   {
+    "tur": "Sergi",
+    "baslik": "Denizaşırı: Özer Kabaş ve Zamanları",
+    "aciklama": "Özer Kabaş ve dönemini ele alan sergi Salt Beyoğlu'nda 14 Mart 2027'ye kadar açık.",
+    "saat": "11:00–18:00",
+    "mekan": "Salt Beyoğlu, Beyoğlu",
+    "ucret": "Ücretsiz",
+    "url": "https://saltonline.org/tr/sergi-denizasiri-ozer-kabas-ve-zamanlari-3085"
+   },
+   {
+    "tur": "Sergi",
+    "baslik": "Frank Bowling: Yaratım ve Yıkım",
+    "aciklama": "Frank Bowling'in eserleri ilk kez İstanbul'da; sergide Map serisinden işler ile Francis Bacon ve Victor Willing'in eserleri de yer alıyor. Sergi 31 Ocak 2027'ye kadar sürüyor; öğrenciler çarşamba günleri ücretsiz giriyor.",
+    "saat": "12:00–18:00",
+    "mekan": "Pera Müzesi, Beyoğlu",
+    "ucret": "Tam 450 TL, indirimli 250 TL",
+    "url": "https://www.peramuzesi.org.tr/sergi/frank-bowling-yaratim-ve-yikim/1323"
+   }
+  ]
+ }
+}
