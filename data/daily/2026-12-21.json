@@ -1,0 +1,135 @@
+{
+  "news": {
+    "kur": {
+      "usd_try": "≈51,44",
+      "eur_try": "≈54,98",
+      "tarih": "2026-12-21",
+      "kaynak": "Bloomberg HT",
+      "url": "https://www.bloomberght.com/doviz",
+      "not": "Bloomberg HT, 21.12.2026 08:01: USD/TRY 51,4403, EUR/TRY 54,9793. Hafta sonu piyasalar kapalıydı; pazartesi sabahı ilk değerler."
+    },
+    "items": [
+      {
+        "kategori": "Türkiye",
+        "baslik": "Bağımsız atık toplayıcılar yeni geri dönüşüm sistemine nasıl dahil edilecek?",
+        "ozet": "Sıfır Atık Vakfı, İstanbul Valiliği'nin desteğiyle 5 Ocak 2027'de 'Türkiye Bağımsız Atık Toplayıcıları Çalıştayı'nı düzenleyecek. Çalıştayda kâğıt toplayıcılarının çalışma koşulları, sosyal güvenceleri ve yeni atık yönetim sistemindeki yeri ele alınacak.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/20/turkiyede-atik-toplayicilarinin-yeni-atik-yonetimi-sistemine-entegrasyonu-tartisilacak"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "Kırım Köprüsü'ne yeni saldırı, trafik durduruldu",
+        "ozet": "Rusya'nın atadığı Kırım yöneticisi Aksyonov, Ukrayna'nın pazar günü Kerç Boğazı'ndaki köprüye 200'den fazla İHA ve füzeyle saldırdığını, köprü trafiğinin geçici olarak durdurulduğunu açıkladı. Cuma günkü saldırının ardından tren seferleri de durdurulmuştu.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/20/rusya-ukrayna-kerc-bogazindaki-kirim-koprusune-yeni-saldiri-duzenledi"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "ABD istihbaratı: Sırbistan'daki fabrika patlamasının arkasında Rusya var",
+        "ozet": "New York Times'a göre ABD istihbaratı, 12 Aralık'ta Barič'teki Prva Iskra patlayıcı fabrikasında en az 16 kişinin öldüğü patlamanın arkasında Rus askeri istihbaratının olduğuna inanıyor. Moskova iddiaları reddetti, Sırp yetkililer henüz neden açıklamadı.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/20/abd-istihbarati-sirbistandaki-patlayici-fabrikasi-patlamasinin-arkasinda-rusya-var"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "Fransa'da yasağa rağmen hayat pahalılığı protestoları",
+        "ozet": "Fransa genelinde cumartesi günü yaklaşık 73 bin kişi artan yaşam maliyetlerine karşı gösteri yaptı. Paris'te kent merkezi yürüyüşüne izin verilmedi, 70 bin polis görevlendirildi ve yaklaşık 370 kişi gözaltına alındı.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/20/fransada-gosteri-yasagina-ragmen-binlerce-kisi-hayat-pahaliligi-protestolari-icin-sokaklar"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "Tel Aviv'de hükümet karşıtı gösteride 29 polis yaralandı",
+        "ozet": "Netanyahu destekçisi binlerce gösterici Başbakan Gadi Eisenkot hükümetine karşı Tel Aviv'de eylem yaptı; çatışmalarda en az 29 polis yaralandı, 20'den fazla kişi gözaltına alındı.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/20/tel-avivde-hukumet-karsiti-protestolar-siddetlendi-en-az-29-polis-yaralandi"
+      },
+      {
+        "kategori": "Ekonomi",
+        "baslik": "Mısır'ın Sina ticaret koridoru Avrupa'yı Irak ve Suriye'ye bağlayacak",
+        "ozet": "Mısır, Akabe Körfezi'ndeki Taba'da konteyner limanı inşa ediyor ve Sina'daki demiryolu ağını genişletiyor. Plan, Avrupa'dan gelen yükleri El-Arish ve Taba üzerinden Akabe'ye, oradan karayoluyla Irak ve Suriye'ye taşıyacak Kuzey Arap Ticaret Koridoru'nun parçası.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/20/misirin-sina-ticaret-koridoru-avrupayi-urdun-irak-ve-suriyeye-baglayacak"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "DSÖ: Kongo'da barış olmadan Ebola durdurulamaz",
+        "ozet": "DSÖ Genel Direktörü Tedros, Kongo'nun doğusundaki saldırıların ardından Ebola vakalarının iki, ölümlerin üç katına çıktığını söyleyerek insani ateşkes çağrısı yaptı. Mayısta ilan edilen salgında 13 binden fazla doğrulanmış vaka ve 6 binden fazla ölüm kaydedildi.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/20/dso-genel-direktoru-tedros-kongonun-dogusunda-ebola-icin-insani-ateskes-cagrisi"
+      },
+      {
+        "kategori": "Bilim/Teknoloji",
+        "baslik": "Avustralya İçişleri Bakanlığı siber saldırıya uğradı",
+        "ozet": "Bakanlık, çevrim içi hizmetlerini etkileyen bir siber olay nedeniyle bazı form ve portallarını geçici olarak kapattı. Olayın kontrol altına alındığı, soruşturmanın sürdüğü açıklandı; olası veri ihlaline dair ayrıntı verilmedi.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/20/avustralya-icisleri-bakanligi-siber-saldiriya-ugradi"
+      },
+      {
+        "kategori": "Bilim/Teknoloji",
+        "baslik": "Guterres'in 10 yılı: Yenilenebilir enerji ikiye katlandı, iklim hedefleri riskte",
+        "ozet": "31 Aralık'ta görevi bırakacak BM Genel Sekreteri döneminde küresel yenilenebilir kapasite 2017'deki yaklaşık 2.187 GW'tan 2025'te 5.149 GW'a çıktı. Buna karşın plastik anlaşması sağlanamadı, iklim finansmanı açığı sürüyor ve 1,5 derece hedefi aşılma riskiyle karşı karşıya.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/20/guterresin-10-yillik-gorev-suresinde-cevre-alaninda-neler-basarildi-neler-yarim-kaldi"
+      }
+    ]
+  },
+  "istanbul": {
+    "items": [
+      {
+        "tur": "Festival",
+        "baslik": "Dear New Year Vol. 2 – Yılbaşı Festivali",
+        "aciklama": "30 Aralık'a kadar süren festivalde konserler, atölyeler ve herkese açık yılbaşı pazarı var. Kapılar 10:30'da açılıyor, pazartesi programı 17:00'de başlıyor.",
+        "saat": "17:00",
+        "mekan": "Zorlu PSM, Beşiktaş",
+        "ucret": "Ücretsiz",
+        "url": "https://www.zorlupsm.com/etkinlikler/dear-new-year-vol-2"
+      },
+      {
+        "tur": "Film gösterimi",
+        "baslik": "Dear New Year: Talihsiz Serüvenler Dizisi gösterimi",
+        "aciklama": "Festival kapsamında açık amfide ücretsiz film gösterimi. Zorlu PSM uygulamasından kayıt gerekiyor; QR kod öncelik sağlıyor ama kapasite sınırlı, kimlik getirmek gerekiyor.",
+        "saat": "20:30",
+        "mekan": "Vestel Amfi, Zorlu PSM, Beşiktaş",
+        "ucret": "Ücretsiz (uygulamadan kayıt)",
+        "url": "https://www.zorlupsm.com/etkinlikler/dear-new-year-talihsiz-seruvenler-dizisi"
+      },
+      {
+        "tur": "Müzikal",
+        "baslik": "Paris! The Show",
+        "aciklama": "Savaş sonrası Fransız şansonlarını canlı orkestrayla sahneleyen, 2015'ten beri 60'tan fazla ülkede gösterilen yapım. 18–25 yaş Garanti BBVA Genç biletlerinde %25–50 indirim var.",
+        "saat": "20:30 (kapı 19:30)",
+        "mekan": "Turkcell Sahnesi, Zorlu PSM, Beşiktaş",
+        "ucret": "950 – 2.450 TL",
+        "url": "https://www.zorlupsm.com/etkinlikler/paris-the-show"
+      },
+      {
+        "tur": "Söyleşi",
+        "baslik": "Masterclass Live: Volga Tamöz (moderatör Yasemin Şefik)",
+        "aciklama": "Aranjör ve prodüktör Volga Tamöz, 35 yıllık kariyerini, hit şarkıların nasıl oluştuğunu ve sanatçı geliştirme sürecini canlı prodüksiyon bölümleriyle anlatıyor. 18 yaş sınırı var.",
+        "saat": "20:30 (kapı 19:00)",
+        "mekan": "Touché by N Kolay, Zorlu PSM, Beşiktaş",
+        "ucret": "Biletli (Biletix)",
+        "url": "https://www.zorlupsm.com/etkinlikler/masterclass-live-volga-tamoz-konuk-moderator-yasemin-sefik"
+      },
+      {
+        "tur": "Edebiyat",
+        "baslik": "Yaşamak Denince – Nezihe Meriç hikâye dinletisi",
+        "aciklama": "İş Sanat'ın dinleti dizisinde Nezihe Meriç'in beş öyküsü ('Kapalı Öykü', 'Kurumak', 'Maşinga' vb.) eski bir radyo stüdyosunu andıran sahnede seslendiriliyor.",
+        "saat": "20:30",
+        "mekan": "İş Sanat İş Kuleleri Salonu, Levent",
+        "ucret": "Biletli (Biletix)",
+        "url": "https://www.oggusto.com/etkinlik-rehberi/nezihe-meric-hikaye-dinletisi-yasamak-denince-is-sanat"
+      },
+      {
+        "tur": "Stand-up",
+        "baslik": "İbrahim Selim ile Bu Gece",
+        "aciklama": "İbrahim Selim'in stand-up gösterisi.",
+        "saat": "21:00",
+        "mekan": "%100 Studio, Zorlu PSM, Beşiktaş",
+        "ucret": "Biletli (Passo)",
+        "url": "https://www.zorlupsm.com/etkinlikler/ibrahim-selim-ile-bu-gece-100-studio"
+      }
+    ]
+  }
+}
