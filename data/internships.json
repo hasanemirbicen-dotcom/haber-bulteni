@@ -1,5 +1,5 @@
 {
- "son_tarama": "2026-12-19",
+ "son_tarama": "2026-12-22",
  "internships": [
   {
    "id": "iskur-ulusal-staj-2027",
@@ -10,13 +10,13 @@
    "cv": "Her ikisi",
    "uygunluk": "Yüksek",
    "neden": "Kamu kurumları ve büyük özel şirketler (inşaat, altyapı, belediyeler) staj tekliflerini bu platformdan veriyor. Tek başvuruyla çok sayıda inşaat mühendisliği teklifine açık olursun.",
-   "gereksinimler": "Üniversite öğrencisi; 1 Ocak 1992 veya sonrası doğumlu; e-Devlet ile başvuru.",
-   "son_tarih": "2026-12-14",
-   "durum": "Kapandı",
-   "kaynak": "Milli Gazete / İŞKUR",
+   "gereksinimler": "Üniversite öğrencisi; 1 Ocak 1992 veya sonrası doğumlu; e-Devlet ile başvuru. Başvuru süresi 11 Ocak 2027 23:59'a uzatıldı (Bakan Işıkhan, 13 Aralık 2026).",
+   "son_tarih": "2027-01-11",
+   "durum": "Açık",
+   "kaynak": "İŞKUR / Haberkenti (süre uzatımı)",
    "url": "https://ulusalstajprogrami.iskur.gov.tr",
    "eklendi": "2026-11-24",
-   "dogrulandi": "2026-12-16"
+   "dogrulandi": "2026-12-22"
   },
   {
    "id": "cimsa-global-build-on-plus-2027",
@@ -50,7 +50,7 @@
    "kaynak": "LinkedIn (Clera üzerinden)",
    "url": "https://www.getclera.com/jobs/global-infrastructure/tunneling-engineer-internship",
    "eklendi": "2026-11-24",
-   "dogrulandi": "2026-12-19"
+   "dogrulandi": "2026-12-22"
   },
   {
    "id": "alumil-nextgen-istanbul",
@@ -84,7 +84,7 @@
    "kaynak": "Youthall",
    "url": "https://www.youthall.com/tr/yetenek-programlari/cimko-gencimko-yaz-staj-programi",
    "eklendi": "2026-11-24",
-   "dogrulandi": "2026-12-19"
+   "dogrulandi": "2026-12-22"
   },
   {
    "id": "akcansa-uzun-donem-insaat",
@@ -101,7 +101,7 @@
    "kaynak": "Youthall",
    "url": "https://www.youthall.com/tr/Akcansa",
    "eklendi": "2026-11-24",
-   "dogrulandi": "2026-12-19"
+   "dogrulandi": "2026-12-22"
   },
   {
    "id": "yapi-merkezi-digital-baret",
@@ -118,7 +118,7 @@
    "kaynak": "Youthall",
    "url": "https://www.youthall.com/tr/talent-programs/yapi-merkezi-digital-baret",
    "eklendi": "2026-11-28",
-   "dogrulandi": "2026-12-19"
+   "dogrulandi": "2026-12-22"
   },
   {
    "id": "cimsa-build-on-yaz-2027",
@@ -135,7 +135,7 @@
    "kaynak": "Youthall",
    "url": "https://www.youthall.com/en/talent-programs/cimsa-build-on-yaz-staj-programi",
    "eklendi": "2026-11-28",
-   "dogrulandi": "2026-12-19"
+   "dogrulandi": "2026-12-22"
   },
   {
    "id": "cimsa-colab-proje-mentorluk",
@@ -167,9 +167,9 @@
    "son_tarih": "2026-12-31",
    "durum": "Açık",
    "kaynak": "Youthall",
-   "url": "https://www.youthall.com/en/cimkocimento/gencimko-bahar-donem-staj-programi_3/",
+   "url": "https://www.youthall.com/en/cimkocimento/gencimko-bahar-donemi-staj-programi_3/",
    "eklendi": "2026-12-07",
-   "dogrulandi": "2026-12-19"
+   "dogrulandi": "2026-12-22"
   },
   {
    "id": "ic-holding-ic-kusagi-staj-2027",
@@ -186,7 +186,7 @@
    "kaynak": "Youthall",
    "url": "https://www.youthall.com/en/talent-programs/ic-holding-ic-kusagi-staj-programi",
    "eklendi": "2026-12-10",
-   "dogrulandi": "2026-12-19"
+   "dogrulandi": "2026-12-22"
   },
   {
    "id": "iaeste-turkiye-yaz-2027",
@@ -203,7 +203,7 @@
    "kaynak": "İTÜ IAESTE",
    "url": "https://iaeste.itu.edu.tr/en/students/how-to-apply-for-students",
    "eklendi": "2026-12-13",
-   "dogrulandi": "2026-12-13"
+   "dogrulandi": "2026-12-22"
   },
   {
    "id": "enka-yaz-staj-2027",
