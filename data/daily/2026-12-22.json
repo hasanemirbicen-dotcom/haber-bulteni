@@ -1,0 +1,153 @@
+{
+  "news": {
+    "kur": {
+      "usd_try": "≈51,47",
+      "eur_try": "≈55,03",
+      "tarih": "2026-12-22",
+      "kaynak": "Bloomberg HT",
+      "url": "https://www.bloomberght.com/doviz",
+      "not": "Bloomberg HT, 22.12.2026 08:01: USD/TRY 51,4661 (%+0,03), EUR/TRY 55,0312 (%-0,10)."
+    },
+    "items": [
+      {
+        "kategori": "Türkiye",
+        "baslik": "İBB davasında mütalaa: İmamoğlu için 2.352 yıla kadar hapis istemi",
+        "ozet": "Savcılık İBB yolsuzluk davasında 1.234 sayfalık mütalaasını sundu; ana davada Ekrem İmamoğlu için 828 ila 2.352 yıl hapis istendi. Sanıklar savunmalarını 4 Ocak 2027'de yapacak.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/21/ibb-davasinda-mutalaa-imamoglu-icin-2-bin-352-yila-kadar-hapis-istemi"
+      },
+      {
+        "kategori": "Türkiye",
+        "baslik": "Erdoğan'dan 'Made in Europe' tepkisi",
+        "ozet": "Cumhurbaşkanı Erdoğan kabine toplantısı sonrası AB'nin kamu desteklerinde yerel üretim şartı getiren 'Made in Europe' planını eleştirdi; Türkiye'yi dışlayan yaklaşımda ısrar edilirse farklı bir rota çizeceklerini söyledi.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/21/erdogandan-made-in-europe-tepkisi-yanlista-israr-edilirse-kendimize-yeni-bir-rota-cizeriz"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "ABD Kongresi, Türkiye'ye yer verilmeyen Doğu Akdeniz tasarısını onayladı",
+        "ozet": "H.R. 3307 sayılı tasarı Doğu Akdeniz'i ABD dış politikasında öncelikli bölge yapıyor; tasarıda Mısır, Yunanistan, Güney Kıbrıs ve İsrail sayılırken Türkiye yer almıyor. Yasalaşması için Başkan Trump'ın onayı gerekiyor.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/21/abd-kongresi-turkiyeye-yer-verilmeyen-dogu-akdeniz-tasarisini-onayladi"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "İsrail'den Güney Kıbrıs ve Yunanistan'la ittifak çağrısı",
+        "ozet": "İsrail Dışişleri Bakanı, Türkiye-Libya deniz yetki alanları anlaşmasının Libya meclisince onaylanmasının ardından Güney Kıbrıs ve Yunanistan'la üçlü ortaklığın güçlendirilmesi çağrısında bulundu.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/21/israil-disisleri-bakanindan-guney-kibris-ve-yunanistanla-ittifak-cagrisi"
+      },
+      {
+        "kategori": "Ekonomi",
+        "baslik": "The Economist 2026 sıralaması: Türkiye 38 ülke arasında 26'ncı",
+        "ozet": "The Economist'in beş göstergeye dayalı 2026 sıralamasında Slovenya birinci olurken Türkiye Finlandiya ile 26'ncı sırayı paylaştı. Türkiye borsa performansı ve çekirdek enflasyonda 38 ülke arasında sonuncu oldu.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/21/the-economist-2026nin-ekonomilerini-siraladi-turkiye-26nci-sirada"
+      },
+      {
+        "kategori": "Ekonomi",
+        "baslik": "Döviz: Dolar 51,47, euro 55,03 TL",
+        "ozet": "Bloomberg HT'ye göre 22 Aralık sabahı USD/TRY 51,4661, EUR/TRY 55,0312 seviyesinde.",
+        "kaynak": "Bloomberg HT",
+        "url": "https://www.bloomberght.com/doviz"
+      },
+      {
+        "kategori": "Ekonomi",
+        "baslik": "İspanya'da kış ısınma maliyeti: elektrik tüketimi %46 artabilir",
+        "ozet": "Papernest tahminine göre İspanya'da bu kış bir konutu ısıtmanın ortalama maliyeti 240 euro olacak; en pahalı il 432 euroyla Burgos. Kış aylarında elektrik tüketiminin %46 artması bekleniyor.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/21/ispanyada-kisin-konut-isitma-maliyeti-elektrik-faturasi-yuzde-46-artabilir"
+      },
+      {
+        "kategori": "Bilim/Teknoloji",
+        "baslik": "IKEA'da veri ihlali: ürün yorumu yapan müşterilerin bilgileri sızdı",
+        "ozet": "IKEA, yorum hizmeti sağlayıcısı Yotpo'ya yönelik siber saldırıda 2024 ve öncesinde yorum yapan müşterilerin ad/kullanıcı adı ve e-posta adreslerinin sızdığını açıkladı. Yotpo saldırıyı 10 Aralık'ta fark etti, erişim 14 Aralık'ta kontrol altına alındı.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/21/ikea-ucuncu-taraf-saglayiciya-yonelik-saldirida-urun-yorumu-yapan-musterilerin-verileri-si"
+      },
+      {
+        "kategori": "Bilim/Teknoloji",
+        "baslik": "Kış gündönümü: Avrupa'da gün ışığı ve yaban hayatı nasıl değişiyor?",
+        "ozet": "21 Aralık gündönümüyle Kuzey Yarımküre'de gündüzler uzamaya başladı; bu döngü göç, üreme ve beslenme zamanlamasını belirliyor. Azalan kar örtüsü ise kürk rengi değiştiren kutup tilkisi ve dağ tavşanı gibi türlerin kamuflajını bozuyor.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/21/kis-gundonumu-avrupada-gun-isigi-ve-yaban-hayati-nasil-degisiyor"
+      }
+    ]
+  },
+  "istanbul": {
+    "items": [
+      {
+        "tur": "Festival",
+        "baslik": "Dear New Year Vol. 2 – Yılbaşı Festivali",
+        "aciklama": "30 Aralık'a kadar süren festivalde konserler, atölyeler ve herkese açık yılbaşı pazarı. Salı programı 17:00'de başlıyor.",
+        "saat": "17:00",
+        "mekan": "Zorlu PSM, Beşiktaş",
+        "ucret": "Ücretsiz",
+        "url": "https://www.zorlupsm.com/etkinlikler/dear-new-year-vol-2"
+      },
+      {
+        "tur": "Yarışma/Quiz",
+        "baslik": "Dear New Year: Mert Efe ile Quiz Night (w/ Alper Rende) – 2026 Olayları",
+        "aciklama": "Genel kültür, müzik, pop kültür ve yılın olayları üzerine telefondan QR kodla katılınan interaktif bilgi yarışması. Zorlu PSM uygulamasından kayıt gerekiyor; QR öncelik sağlar, girişi garanti etmez.",
+        "saat": "20:30–21:30",
+        "mekan": "Vestel Amfi, Zorlu PSM",
+        "ucret": "Ücretsiz",
+        "url": "https://www.zorlupsm.com/etkinlikler/dear-new-year-mert-efe-ile-quiz-night"
+      },
+      {
+        "tur": "Tiyatro",
+        "baslik": "Ali Poyrazoğlu – Şıngır Şıngır Beyoğlu",
+        "aciklama": "Ali Poyrazoğlu'nun dram, trajedi ve kişisel anıları harmanladığı doğaçlama gösteri (120 dk, 12+).",
+        "saat": "20:30",
+        "mekan": "Turkcell Platinum Sahnesi, Zorlu PSM",
+        "ucret": "1.750 – 3.500 TL",
+        "url": "https://www.zorlupsm.com/etkinlikler/ali-poyrazoglu-singir-singir-beyoglu"
+      },
+      {
+        "tur": "Gösteri",
+        "baslik": "Melis İşiten ile Zaten Şov",
+        "aciklama": "Melis İşiten'in sahne şovu; biletler Passo'da.",
+        "saat": "21:00",
+        "mekan": "Touché by N Kolay, Zorlu PSM",
+        "ucret": null,
+        "url": "https://www.zorlupsm.com/etkinlikler/melis-isiten-ile-zaten-sov-22-aralik"
+      },
+      {
+        "tur": "Sergi",
+        "baslik": "Arşivden Çıktı: Türkiye'de Sanayi Mimarlığı",
+        "aciklama": "Türkiye'de sanayi yapılarının mimarlık tarihini arşiv belgeleriyle anlatan sergi; inşaat ve yapı tasarımıyla ilgilenenler için. 14 Şubat 2027'ye kadar.",
+        "saat": "Müze saatleri",
+        "mekan": "Salt Galata, Beyoğlu",
+        "ucret": "Ücretsiz",
+        "url": "https://saltonline.org/tr/arsivden-cikti-turkiye-de-sanayi-mimarligi-3109"
+      },
+      {
+        "tur": "Sergi",
+        "baslik": "Denizaşırı: Özer Kabaş ve Zamanları",
+        "aciklama": "Salt Beyoğlu'nda 14 Mart 2027'ye kadar sürecek sergi.",
+        "saat": "Müze saatleri",
+        "mekan": "Salt Beyoğlu",
+        "ucret": "Ücretsiz",
+        "url": "https://saltonline.org/tr/sergi-denizasiri-ozer-kabas-ve-zamanlari-3085"
+      },
+      {
+        "tur": "Sergi",
+        "baslik": "Salt'ta 15 Yıl: Sergi Afişleri",
+        "aciklama": "Salt'ın 15 yıllık sergi afişlerini bir araya getiren seçki; 27 Aralık'ta kapanıyor.",
+        "saat": "Müze saatleri",
+        "mekan": "Salt Beyoğlu",
+        "ucret": "Ücretsiz",
+        "url": "https://saltonline.org/tr/salt-ta-15-yil-sergi-afisleri-3091"
+      },
+      {
+        "tur": "Sergi",
+        "baslik": "Frank Bowling: Yaratım ve Yıkım",
+        "aciklama": "31 Ocak 2027'ye kadar açık sergi. Salı 10:00–19:00. Öğrenciler çarşamba günleri ücretsiz.",
+        "saat": "10:00–19:00",
+        "mekan": "Pera Müzesi, Beyoğlu",
+        "ucret": "Tam 450 TL, indirimli 250 TL",
+        "url": "https://www.peramuzesi.org.tr/sergi/frank-bowling-yaratim-ve-yikim/1323"
+      }
+    ]
+  }
+}

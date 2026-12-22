@@ -431,6 +431,22 @@
       "neden_onemli": "Bern Belediye Binası'nda, Berner Fachhochschule destekli ücretsiz iki günlük açık veri hackathonu; kamu verisiyle şehir sorunlarına (akıllı şehir, CBS verisi) prototip geliştiriliyor. Mayıs tarihi Şubat–Mart vize takvimine uyuyor.",
       "url": "https://data-hackdays-be.ch/hackdays2027/",
       "kaynak": "Data Hackdays BE (Berner Fachhochschule)"
+    },
+    {
+      "id": "eye2027-strasbourg",
+      "baslik": "European Youth Event 2027 (EYE2027) – Avrupa Parlamentosu Gençlik Etkinliği",
+      "tur": "Zirve/Kongre",
+      "alan": "Gençlik forumu: yaşam kalitesi, rekabetçilik, güvenlik ve AB değerleri (iklim/sürdürülebilirlik oturumları dahil)",
+      "tarih": "2027-06-18",
+      "tarih_metin": "18–19 Haziran 2027",
+      "yer": "Strazburg, Fransa (Avrupa Parlamentosu ve EYE Köyü)",
+      "ucret": "Ücretsiz (\"Taking part in the EYE is free\"); yol ve konaklama katılımcıya ait",
+      "destek": "Avrupa Parlamentosu'nun yol+konaklama mali destek çağrısı yalnızca gençlik grupları/kuruluşları içindi (Türkiye dahil aday ülkeler uygun) ve son tarihi 13 Kasım 2026'da geçti; bireysel katılımcıya destek yok",
+      "basvuru_son": null,
+      "kabul": "Katılımcı kaydı Şubat 2027'de açılıyor (16–30 yaş, bireysel kayıt). Resmî sayfada davet/vize mektubu bilgisi yok; kayıt açılınca kontrol edilmeli.",
+      "neden_onemli": "Avrupa Parlamentosu'nun 16–30 yaş için düzenlediği ücretsiz, binlerce gencin katıldığı forum; Haziran tarihi Şubat–Mart vize takvimine uyuyor. Konusu doğrudan mühendislik değil, ancak iklim ve sürdürülebilirlik tartışmaları ve Avrupa çapında ağ kurma fırsatı sunuyor.",
+      "url": "https://european-youth-event.europarl.europa.eu/",
+      "kaynak": "Avrupa Parlamentosu"
     }
   ]
 }
