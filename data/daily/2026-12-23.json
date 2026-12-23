@@ -1,0 +1,160 @@
+{
+  "news": {
+    "kur": {
+      "usd_try": "≈51,49",
+      "eur_try": "≈55,15",
+      "tarih": "2026-12-23",
+      "kaynak": "Bloomberg HT",
+      "url": "https://www.bloomberght.com/doviz",
+      "not": "Bloomberg HT, 23.12.2026 07:56: USD/TRY 51,4918, EUR/TRY 55,1528."
+    },
+    "items": [
+      {
+        "kategori": "Ekonomi",
+        "baslik": "2027 asgari ücreti net 36.521 TL oldu",
+        "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, Asgari Ücret Tespit Komisyonu'nun üçüncü toplantısının ardından 2027 asgari ücretini net 36.521 TL olarak açıkladı; artış yaklaşık %30.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/22/2027-yilinda-asgari-ucret-36521-tl-olarak-belirlendi"
+      },
+      {
+        "kategori": "Ekonomi",
+        "baslik": "Kurlar: Dolar 51,49, avro 55,15 TL",
+        "ozet": "23 Aralık sabahı USD/TRY 51,49, EUR/TRY 55,15 seviyesinde işlem görüyor; dolar önceki güne göre yatay seyrediyor.",
+        "kaynak": "Bloomberg HT",
+        "url": "https://www.bloomberght.com/doviz"
+      },
+      {
+        "kategori": "Bilim/Teknoloji",
+        "baslik": "SpaceX Starship'te ilk tam geri kazanım: üst kademe ve güçlendirici yakalandı",
+        "ozet": "SpaceX, 22 Aralık'ta Teksas'taki Starbase'de hem Starship üst kademesini hem de Super Heavy güçlendiricisini yakaladı; bir yörünge roketinin ilk kez tamamen geri kazanıldığı uçuşta 24 Starlink V3 uydusu yörüngeye bırakıldı.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/22/spacexin-starship-cifte-yakalamasi-ust-kademe-ve-guclendirici-geri-alindi"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "Libya'da Hafter komutayı oğlu Saddam'a devretti",
+        "ozet": "Doğu Libya parlamentosu 21 Aralık'ta Halife Hafter'in önerisiyle oğlu Saddam Hafter'i Libya Ulusal Ordusu başkomutanı yaptı; değişikliğin Türkiye'nin Libya politikasına etkisi tartışılıyor.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/22/libyada-babasinin-koltuguna-oturan-saddam-hafter-kimdir-ve-bu-degisim-turkiye-icin-ne-anla"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "ABD ordusu Küba yakınlarında tatbikat yapıyor",
+        "ozet": "ABD Güney Komutanlığı, Guantanamo dahil Karayipler'de deniz ve amfibi tatbikatlar düzenliyor; Trump yönetimi Havana üzerindeki yaptırım baskısını artırırken Küba Devlet Başkanı Díaz-Canel sert uyarıda bulundu.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/22/abd-ordusu-kuba-yakinlarinda-tatbikat-yapiyor-trump-havana-uzerindeki-baskiyi-artiriyor"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "AB'den ABD'nin çip ihracatı kısıtlamalarına tepki",
+        "ozet": "AB Komisyonu Başkanı von der Leyen, ABD Kongresi'nden geçen ve müttefiklere de uzanan çip ihracat kontrolleri getiren MATCH Yasası'nı eleştirerek Washington'ı yürürlükten önce geri adım atmaya çağırdı.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/22/abden-abdnin-cip-ihracati-kisitlamalarina-tepki-von-der-leyenden-geri-adim-cagrisi"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "Sırbistan'daki mühimmat fabrikası patlamasında ölü sayısı 20'ye çıktı",
+        "ozet": "Belgrad'ın güneybatısındaki Prva Iskra fabrikasında 12 Aralık'ta yaşanan ve 1.700'den fazla kişiyi yaralayan patlamada can kaybı 20'ye yükseldi; neden henüz açıklanmadı, soruşturmaya Eurojust da destek veriyor.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/22/sirbistanda-muhimmat-fabrikasinda-patlama-olu-sayisi-20ye-yukseldi"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "Zelenskiy: Ukrayna yerli FP-7 füzesiyle Rusya'yı vurdu",
+        "ozet": "Zelenskiy, Ukrayna'nın ilk yerli balistik füzesi FP-7'nin bir Rus askeri hedefini vurduğunu açıkladı; iddia bağımsız kaynaklarca doğrulanmadı. Ukrayna dronları ayrıca Herson–Kırım bağlantı köprüsünü hedef aldı.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/22/zelenskiy-ukraynanin-kendi-urettigi-fuzeyle-rusyayi-vurdugunu-acikladi"
+      },
+      {
+        "kategori": "Bilim/Teknoloji",
+        "baslik": "Havadaki karbondioksitten geri dönüştürülebilir plastik üretildi",
+        "ozet": "Japonya'daki RIKEN ve Tokyo Üniversitesi araştırmacıları, havadaki CO₂'den geri dönüştürülebilir bir plastik geliştirdi; çalışma Science dergisinde yayımlandı.",
+        "kaynak": "Diken",
+        "url": "https://www.diken.com.tr/havadaki-karbondioksitten-plastik-uretildi/"
+      },
+      {
+        "kategori": "Bilim/Teknoloji",
+        "baslik": "Norveç açıklarında rüzgârla çalışan yüzen veri merkezi 2027'de test edilecek",
+        "ozet": "ABD'li Aikido Technologies, Stavanger açıklarında rüzgâr türbiniyle beslenen ve deniz suyuyla soğutulan yüzen veri merkezi prototipini 2027 başından itibaren iki yıl test edecek; Norveç'in Enova kurumu yaklaşık 850 bin avro destek verdi.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/22/norvec-aciklarinda-yuzen-veri-merkezi-prototipi-2027de-faaliyete-gececek"
+      }
+    ]
+  },
+  "istanbul": {
+    "items": [
+      {
+        "tur": "Festival",
+        "baslik": "Dear New Year Vol. 2 – Yılbaşı Festivali",
+        "aciklama": "30 Aralık'a kadar süren festivalde konserler, atölyeler ve herkese açık yılbaşı pazarı. Çarşamba programı 17:00'de başlıyor.",
+        "saat": "17:00",
+        "mekan": "Zorlu PSM, Beşiktaş",
+        "ucret": "Ücretsiz",
+        "url": "https://www.zorlupsm.com/etkinlikler/dear-new-year-vol-2"
+      },
+      {
+        "tur": "Parti/DJ",
+        "baslik": "Dear New Year: Konuralp",
+        "aciklama": "2000'lerin başından beri elektronik müzik sahnesinde olan İstanbullu DJ ve prodüktör Konuralp, Vestel Amfi'de çalıyor. Zorlu PSM uygulamasından kayıt ve QR kod gerekiyor; kapasite sınırlı, QR girişi garanti etmez.",
+        "saat": "19:30",
+        "mekan": "Vestel Amfi, Zorlu PSM",
+        "ucret": "Ücretsiz",
+        "url": "https://www.zorlupsm.com/etkinlikler/dear-new-year-konuralp"
+      },
+      {
+        "tur": "Gösteri",
+        "baslik": "İbrahim Selim ile Foton Gitti",
+        "aciklama": "İbrahim Selim'in sahne şovu; biletler Passo'da.",
+        "saat": "21:00",
+        "mekan": "Touché by N Kolay, Zorlu PSM",
+        "ucret": null,
+        "url": "https://www.zorlupsm.com/etkinlikler/ibrahim-selim-ile-foton-gitti"
+      },
+      {
+        "tur": "Sergi",
+        "baslik": "Frank Bowling: Yaratım ve Yıkım – öğrencilere bugün ücretsiz",
+        "aciklama": "Pera Müzesi'nde öğrenciler çarşamba günleri müzeyi ücretsiz geziyor; 31 Ocak 2027'ye kadar açık Frank Bowling sergisi ve Cumhuriyetin Kamera Arkası sergisi görülebilir.",
+        "saat": "10:00–19:00",
+        "mekan": "Pera Müzesi, Beyoğlu",
+        "ucret": "Öğrencilere ücretsiz (çarşamba); tam 450 TL, indirimli 250 TL",
+        "url": "https://www.peramuzesi.org.tr/sergi/frank-bowling-yaratim-ve-yikim/1323"
+      },
+      {
+        "tur": "Sergi",
+        "baslik": "Arşivden Çıktı: Türkiye'de Sanayi Mimarlığı",
+        "aciklama": "Türkiye'de sanayi yapılarının mimarlık tarihini arşiv belgeleriyle anlatan sergi; inşaat ve yapı tasarımıyla ilgilenenler için. 14 Şubat 2027'ye kadar.",
+        "saat": "Müze saatleri",
+        "mekan": "Salt Galata, Beyoğlu",
+        "ucret": "Ücretsiz",
+        "url": "https://saltonline.org/tr/arsivden-cikti-turkiye-de-sanayi-mimarligi-3109"
+      },
+      {
+        "tur": "Sergi",
+        "baslik": "İşi Olmayan Giremez",
+        "aciklama": "Salt Galata'da 14 Şubat 2027'ye kadar sürecek sergi.",
+        "saat": "Müze saatleri",
+        "mekan": "Salt Galata, Beyoğlu",
+        "ucret": "Ücretsiz",
+        "url": "https://saltonline.org/tr/sergi-isi-olmayan-giremez-3107"
+      },
+      {
+        "tur": "Sergi",
+        "baslik": "Salt'ta 15 Yıl: Sergi Afişleri – son günler",
+        "aciklama": "Salt'ın 15 yıllık sergi afişlerini bir araya getiren seçki; 27 Aralık'ta kapanıyor. Aynı binada 'Denizaşırı: Özer Kabaş ve Zamanları' sergisi de açık.",
+        "saat": "Müze saatleri",
+        "mekan": "Salt Beyoğlu",
+        "ucret": "Ücretsiz",
+        "url": "https://saltonline.org/tr/salt-ta-15-yil-sergi-afisleri-3091"
+      },
+      {
+        "tur": "Sergi",
+        "baslik": "Akıp Giden Şehir",
+        "aciklama": "İstanbul Modern'in 27 Haziran 2027'ye kadar sürecek sergisi. Müzede ayrıca 'Manuel Çıtak: Kendine Ait Bir Ada' sergisi var.",
+        "saat": "Müze saatleri",
+        "mekan": "İstanbul Modern, Karaköy",
+        "ucret": null,
+        "url": "https://www.istanbulmodern.org/sergi/akip-giden-sehir"
+      }
+    ]
+  }
+}
