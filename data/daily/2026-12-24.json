@@ -1,0 +1,162 @@
+{
+ "news": {
+  "kur": {
+   "usd_try": "≈51,63",
+   "eur_try": "≈55,20",
+   "tarih": "2026-12-24",
+   "kaynak": "Bloomberg HT",
+   "url": "https://www.bloomberght.com/doviz",
+   "not": "Bloomberg HT, 24.12.2026 07:57: USD/TRY 51,6271 (+%0,16), EUR/TRY 55,2034 (+%0,01)."
+  },
+  "items": [
+   {
+    "kategori": "Ekonomi",
+    "baslik": "Kurlar: Dolar 51,63, avro 55,20 TL",
+    "ozet": "24 Aralık sabahı USD/TRY 51,63 (+%0,16), EUR/TRY 55,20 (+%0,01) seviyesinde; dolar yükselişini yavaş yavaş sürdürüyor.",
+    "kaynak": "Bloomberg HT",
+    "url": "https://www.bloomberght.com/doviz"
+   },
+   {
+    "kategori": "Türkiye",
+    "baslik": "Casusluk davasında Merdan Yanardağ'a ev hapsi",
+    "ozet": "İmamoğlu, Necati Özkan ve Hüseyin Gün'ün de yargılandığı 'siyasi casusluk' davasının dördüncü duruşmasında mahkeme, gazeteci Merdan Yanardağ'ın ev hapsiyle tahliyesine karar verdi. Sanıklar suçlamaları reddediyor; MİT'in mahkemeye gönderdiği yazılarda casusluk faaliyeti tespit edilmediği belirtildi.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/23/casusluk-davasinda-imamoglu-icin-tutuklulugun-devami-yanardag-icin-tahliye-talebi"
+   },
+   {
+    "kategori": "Ekonomi",
+    "baslik": "Kripto borsası Paribu'dan 13,6 milyon dolarlık varlık çalındı",
+    "ozet": "22 Aralık akşamı Paribu'nun sıcak cüzdanlarından 12 dakika içinde 39 yetkisiz işlemle yaklaşık 13,6 milyon dolarlık varlık çıkarıldı; çekimler durdurulup 23 Aralık'ta kademeli olarak yeniden açıldı. CEO Yasin Oral, zararın tamamının şirket tarafından karşılanacağını söyledi.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/23/paribuya-yonelik-saldirida-136-milyon-dolar-degerinde-varlik-cikarildi-sirket-tarafindan-k"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Devrim Muhafızları: Hürmüz'de mayına çarpan 3 tanker patladı",
+    "ozet": "İran Devrim Muhafızları, Hürmüz Boğazı'nda üç petrol tankerinin mayına çarparak patladığını iddia etti; CENTCOM ise Umman Körfezi'nde ablukayı delmeye çalışan bir kargo gemisini etkisiz hale getirdiğini açıkladı. Trump'ın İran'a yakın vadede askeri harekât planı olmadığını söylemesiyle Brent petrol %2 düşüşle 92,06 dolara geriledi.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/23/devrim-muhafizlari-hurmuz-bogazinda-mayina-carpan-3-tanker-patladi"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Noel ateşkesi öncesi Kiev'e saldırı: Kızılhaç ofisi vuruldu",
+    "ozet": "ABD arabuluculuğundaki Noel ateşkesinin başlamasından saatler önce Rusya'nın Ukrayna genelindeki saldırılarında en az 17 kişi, Kiev'de en az 6 kişi öldü. Bir Rus İHA'sı Uluslararası Kızılhaç Komitesi'nin Kiev ofisini vurdu; enerji altyapısına saldırılar nedeniyle başkentte 330 binden fazla kişi elektriksiz kaldı.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/video/2026/12/23/kievde-rus-saldirisi-kizilhac-ofisi-vuruldu-en-az-alti-olu"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Fransa'da cumhurbaşkanlığı seçimi öne alındı: 11 ve 25 Nisan 2027",
+    "ozet": "Fransa, 2027 cumhurbaşkanlığı seçiminin ilk turunu 11 Nisan'a, ikinci turunu 25 Nisan'a çekti; ikinci turun 1 Mayıs eylemlerinin ertesi gününe denk gelmesi eleştiri almıştı. Deniz aşırı bölgeler saat farkı nedeniyle cumartesi günü oy kullanacak.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/23/fransada-cumhurbaskanligi-secim-tarihleri-erkene-alindi"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "İsviçre otoyollarda 80 km/s hız sınırını tartışıyor",
+    "ozet": "İran savaşı ve Hürmüz ablukasıyla yükselen dizel fiyatları nedeniyle İsviçre hükümeti, yakıt tasarrufu için otoyol hız sınırını 120'den 80 km/s'ye indirmeyi değerlendiriyor. Empa'ya göre 80 km/s'de tüketim 100 km'de 3,6 litre, 120 km/s'de 6,2 litre; TCS ise tasarrufun 100 km'de yalnızca 1–1,2 litre olacağını öngörüyor.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/23/isvicrede-yakit-tasarrufu-icin-otoyollarda-80-kilometre-hiz-siniri-gundemde"
+   },
+   {
+    "kategori": "Bilim/Teknoloji",
+    "baslik": "Yapay zekâ 4 bin yıllık kayıp Anadolu kentlerinin yerini tahmin etti",
+    "ozet": "Bilkent Üniversitesi'nden Alkım Bümen ve Alper Şen, Eski Asur tüccar kayıtlarını grafik evrişimli sinir ağıyla inceleyerek yeri bilinmeyen 10 Anadolu yerleşiminin konumunu tahmin etti (npj Heritage Science). En güçlü tahmin Washaniya'yı Yassıhöyük'e 4,7 km uzağa yerleştiriyor; ancak yöntemin önceki yönteme üstünlüğü istatistiksel olarak anlamlı değil, yani keşif henüz kesin değil.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/23/anadolunun-4-bin-yillik-kayip-kentlerini-yapay-zeka-bulmus-olabilir"
+   },
+   {
+    "kategori": "Dünya",
+    "baslik": "Clint Eastwood 96 yaşında hayatını kaybetti",
+    "ozet": "Hollywood'un efsane oyuncu ve yönetmeni Clint Eastwood, ailesinin sözcüsüne dayanan New York Times haberine göre 22 Aralık 2026'da 96 yaşında öldü.",
+    "kaynak": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/23/clint-eastwood-hollywoodun-efsane-oyuncu-yonetmeni-96-yasinda-hayatini-kaybetti"
+   }
+  ]
+ },
+ "istanbul": {
+  "items": [
+   {
+    "tur": "Festival",
+    "baslik": "Dear New Year Vol. 2 – Yılbaşı Festivali",
+    "aciklama": "30 Aralık'a kadar süren festivalde konserler, DJ performansları, atölyeler ve söyleşiler. Kapılar 10:30'da açılıyor, program 17:00'de başlıyor.",
+    "saat": "17:00",
+    "mekan": "Zorlu PSM, Beşiktaş",
+    "ucret": "Ücretsiz",
+    "url": "https://www.zorlupsm.com/etkinlikler/dear-new-year-vol-2"
+   },
+   {
+    "tur": "Bale",
+    "baslik": "Fındıkkıran – Gürcistan Devlet Balesi",
+    "aciklama": "Gürcistan Devlet Balesi, Piu Senfoni Orkestrası eşliğinde Çaykovski'nin Fındıkkıran'ını sahneliyor; 25 ve 26 Aralık'ta da var. Biletler Zorlu PSM sayfasında.",
+    "saat": "20:00",
+    "mekan": "Turkcell Sahnesi, Zorlu PSM",
+    "ucret": null,
+    "url": "https://www.zorlupsm.com/etkinlikler/the-nutcracker-findikkiran-balesi-state-ballet-of-georgia"
+   },
+   {
+    "tur": "Tiyatro",
+    "baslik": "Değişim / Dönüşüm",
+    "aciklama": "Maja Zade'nin oyunu, Thomas Ostermeier rejisiyle; Timuçin Esen ve Funda Eryiğit 22 karakteri canlandırıyor (13 yaş üstü).",
+    "saat": "20:30",
+    "mekan": "Zorlu PSM",
+    "ucret": null,
+    "url": "https://www.zorlupsm.com/etkinlikler/degisim-donusum"
+   },
+   {
+    "tur": "Gösteri",
+    "baslik": "Özge Özel – Yeni Doküman",
+    "aciklama": "Özge Özel'in stand-up gösterisi; biletler Zorlu PSM sayfasından.",
+    "saat": "21:00",
+    "mekan": "Touché by N Kolay, Zorlu PSM",
+    "ucret": null,
+    "url": "https://www.zorlupsm.com/etkinlikler/ozge-ozel-yeni-dokuman"
+   },
+   {
+    "tur": "Opera",
+    "baslik": "Faust – İstanbul Devlet Opera ve Balesi",
+    "aciklama": "Gounod'nun Faust operası İDOB tarafından AKM'de sahneleniyor (23 ve 26 Aralık'ta da var). Saat ve bilet bilgisi AKM sitesinde.",
+    "saat": null,
+    "mekan": "Türk Telekom Opera Salonu, AKM, Taksim",
+    "ucret": null,
+    "url": "https://www.cumhuriyet.com.tr/kultur-sanat/sehrin-sahneleri-yeni-yila-hazirlaniyor-akm-zorlu-psm-ve-crr-de-haftanin-one-cikanlari-2567280"
+   },
+   {
+    "tur": "Konser",
+    "baslik": "CRR Türk Müziği Topluluğu – Yeni Yıl Konseri",
+    "aciklama": "Şef ve tanbur sanatçısı Hakan Talu yönetiminde CRR Türk Müziği Topluluğu'nun yeni yıl konseri. Saat ve bilet için CRR'yi kontrol edin.",
+    "saat": null,
+    "mekan": "Cemal Reşit Rey Konser Salonu, Harbiye",
+    "ucret": null,
+    "url": "https://www.cumhuriyet.com.tr/kultur-sanat/sehrin-sahneleri-yeni-yila-hazirlaniyor-akm-zorlu-psm-ve-crr-de-haftanin-one-cikanlari-2567280"
+   },
+   {
+    "tur": "Sergi",
+    "baslik": "Arşivden Çıktı: Türkiye'de Sanayi Mimarlığı",
+    "aciklama": "Türkiye'de sanayi yapılarının mimarlık tarihini arşiv belgeleriyle anlatan Salt Araştırma sergisi; inşaat ve yapı tasarımıyla ilgilenenler için. Aynı binada 'İşi Olmayan Giremez' sergisi de var (14 Şubat 2027'ye kadar).",
+    "saat": "11:00–19:00",
+    "mekan": "Salt Galata, Beyoğlu",
+    "ucret": "Ücretsiz",
+    "url": "https://www.saltonline.org/tr/"
+   },
+   {
+    "tur": "Sergi",
+    "baslik": "Salt'ta 15 Yıl: Sergi Afişleri – son günler",
+    "aciklama": "Salt'ın 15 yıllık sergi afişlerini bir araya getiren seçki 27 Aralık'ta kapanıyor; aynı binada 'Denizaşırı: Özer Kabaş ve Zamanları' sergisi de görülebilir.",
+    "saat": "11:00–19:00",
+    "mekan": "Salt Beyoğlu, İstiklal Caddesi",
+    "ucret": "Ücretsiz",
+    "url": "https://www.saltonline.org/tr/"
+   },
+   {
+    "tur": "Sergi",
+    "baslik": "Akıp Giden Şehir",
+    "aciklama": "İstanbul Modern'in 27 Haziran 2027'ye kadar sürecek sergisi; müzede 'Kendine Ait Bir Ada' ve 'Aynı Mavinin Altında' sergileri de var.",
+    "saat": "Müze saatleri",
+    "mekan": "İstanbul Modern, Karaköy",
+    "ucret": null,
+    "url": "https://www.istanbulmodern.org/sergi/akip-giden-sehir"
+   }
+  ]
+ }
+}
