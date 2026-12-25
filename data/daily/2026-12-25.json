@@ -1,0 +1,171 @@
+{
+  "news": {
+    "kur": {
+      "usd_try": "≈51,62",
+      "eur_try": "≈55,30",
+      "tarih": "2026-12-25",
+      "kaynak": "Bloomberg HT",
+      "url": "https://www.bloomberght.com/doviz",
+      "not": "Bloomberg HT, 25.12.2026 07:57: USD/TRY 51,6248, EUR/TRY 55,3030 (son işlem fiyatları)."
+    },
+    "items": [
+      {
+        "kategori": "Ekonomi",
+        "baslik": "Kurlar: Dolar 51,62, avro 55,30 TL",
+        "ozet": "25 Aralık sabahı USD/TRY 51,62, EUR/TRY 55,30 seviyesinde; avro bir gün öncesine göre yaklaşık 10 kuruş yükseldi.",
+        "kaynak": "Bloomberg HT",
+        "url": "https://www.bloomberght.com/doviz"
+      },
+      {
+        "kategori": "Türkiye",
+        "baslik": "MSB: S-400'lerin sahipliğinden çıkış süreci başladı",
+        "ozet": "Milli Savunma Bakanlığı, 2017'de yaklaşık 2,5 milyar dolara alınan Rus yapımı S-400 sistemlerinin sahipliğinden çıkma sürecinin başladığını açıkladı. Bu adım ABD yaptırımlarını ya da F-35 engelini otomatik olarak kaldırmıyor; Türkiye için üretilen 6 F-35A hâlâ ABD'de depoda bekliyor.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/24/turkiye-s-400lerin-sahipliginden-cikiyor-f-35in-onundeki-engeller-kalkacak-mi"
+      },
+      {
+        "kategori": "Türkiye",
+        "baslik": "KAAN'ın seri üretime esas P1 prototipi ilk kez uçtu",
+        "ozet": "TUSAŞ'ın ürettiği milli muharip uçak KAAN'ın seri üretime temel oluşturacak P1 prototipi havalandı ve yaklaşık 20 dakika havada kaldı. İlk prototip P0 2024'te uçmuştu.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/24/seri-uretim-icin-hazirlanan-kaan-prototipi-ilk-ucusunu-gerceklestirdi"
+      },
+      {
+        "kategori": "Türkiye",
+        "baslik": "Çevre cezaları 2027'de %27,83 artıyor",
+        "ozet": "Resmî Gazete'de yayımlanan düzenlemeyle çevre idari para cezaları 1 Ocak 2027'den itibaren yeniden değerleme oranı kadar artıyor: kamusal alana çöp atmak 11.104 TL, kaçak döküm 1.072.649 TL, egzoz emisyon ölçümü yaptırmamak 22.954 TL olacak.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/24/egzozdan-gurultuye-cop-atmaktan-aniz-yakmaya-yeni-cevre-cezalari-aciklandi"
+      },
+      {
+        "kategori": "Ekonomi",
+        "baslik": "ABD ile Çin ticaret ateşkesini 10 Temmuz 2027'ye uzattı",
+        "ozet": "Trump ile Şi'nin Florida'daki G20 zirvesinde görüşmesinin ardından iki ülke ticari ateşkesi altı ay uzattı; mevcut gümrük tarifeleri yerinde kalıyor. ABD Kongresi'nin yapay zekâ çiplerine ihracat denetimini sıkılaştıran tasarısı ise AB, Japonya ve Hollanda'nın itirazına neden oldu.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/24/abd-ile-cin-ticaret-ateskesini-10-temmuz-2027ye-kadar-uzatti"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "BM'ye ilk kez bir kadın genel sekreter (geçici): Catherine Pollard",
+        "ozet": "BM Genel Kurulu, Guyanalı diplomat Catherine Pollard'ı 1 Ocak'tan itibaren iki ay süreyle geçici Genel Sekreter olarak onayladı; Güvenlik Konseyi Temmuz'dan bu yana 11 oylamada Guterres'in halefi konusunda anlaşamamıştı.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/24/bm-catherine-pollardi-gecici-genel-sekreter-olarak-atadi"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "Ukrayna ve müttefikleri Noel ateşkesinin Ocak'a uzatılmasını istedi",
+        "ozet": "Ukrayna ile İngiltere, Fransa, Almanya, İtalya, Polonya ve AB kurumları, ABD arabuluculuğundaki 48 saatlik Noel ateşkesinin Ocak sonuna kadar uzatılması çağrısı yaptı. Kremlin uzatmanın gündemde olmadığını söyledi.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/24/ukrayna-ve-muttefiklerinden-rusyaya-noel-ateskesini-ocak-ayina-kadar-uzatma-cagrisi"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "Pakistan'da cenaze törenine intihar saldırısı: en az 27 ölü",
+        "ozet": "Afganistan sınırına yakın Hayber Pahtunhva'da bir cenaze töreninde düzenlenen intihar saldırısında en az 27 kişi öldü, 37 kişi yaralandı. Polis Pakistan Talibanı'nı (TTP) sorumlu tuttu, örgüt ise suçlamayı reddetti.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/24/pakistanda-cenaze-torenine-bombali-intihar-saldirisi-en-az-27-olu"
+      },
+      {
+        "kategori": "Bilim/Teknoloji",
+        "baslik": "Neandertaller ölülerinin etini kemiklerinden ayırıyordu",
+        "ozet": "CNRS liderliğindeki ekip, Fransa'daki Les Pradelles'te yaklaşık 57 bin yıllık en az dokuz Neandertal bireyinde kesik izleri ve kasıtlı kırıklar buldu. Science Advances'te yayımlanan çalışmaya göre bu işlem büyük olasılıkla beslenme değil, cenaze ya da kültürel bir uygulamaydı (henüz kanıtlanmadı).",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/24/neandertaller-olulerinin-etlerini-kemiklerinden-ayiriyordu-amac-yamyamlik-degildi"
+      }
+    ]
+  },
+  "istanbul": {
+    "items": [
+      {
+        "tur": "Festival",
+        "baslik": "Dear New Year Vol. 2 – Yılbaşı Festivali",
+        "aciklama": "30 Aralık'a kadar süren festivalde konserler, DJ performansları, atölyeler ve söyleşiler; bugün Vestel Amfi'de Hey! Douglas da sahne alıyor. Kapılar 10:30'da açılıyor, program 12:00'de başlıyor.",
+        "saat": "12:00",
+        "mekan": "Zorlu PSM, Beşiktaş",
+        "ucret": "Ücretsiz",
+        "url": "https://www.zorlupsm.com/etkinlikler/dear-new-year-vol-2"
+      },
+      {
+        "tur": "Konser",
+        "baslik": "İstanbul Devlet Senfoni Orkestrası – Yeni Yıl Konseri (Los Pitutos)",
+        "aciklama": "DenizBank Konserleri kapsamında Murat Cem Orhan yönetimindeki İDSO, Şilili-Kolombiyalı Los Pitutos grubuyla yeni yıl konseri veriyor (cuma akşamı).",
+        "saat": null,
+        "mekan": "Atatürk Kültür Merkezi (AKM), Taksim",
+        "ucret": null,
+        "url": "https://www.milliyet.com.tr/yazarlar/asu-maro/muzikli-yeni-yil-takvimi-7727442"
+      },
+      {
+        "tur": "Konser",
+        "baslik": "İstanbul Devlet Türk Müziği Topluluğu – \"Nağmekar\"",
+        "aciklama": "Mehmet Akça ve Filiz Tekin'in solist olarak yer aldığı Türk müziği konseri.",
+        "saat": null,
+        "mekan": "Atatürk Kültür Merkezi (AKM), Taksim",
+        "ucret": null,
+        "url": "https://www.cumhuriyet.com.tr/kultur-sanat/sehrin-sahneleri-yeni-yila-hazirlaniyor-akm-zorlu-psm-ve-crr-de-haftanin-one-cikanlari-2567280"
+      },
+      {
+        "tur": "Bale",
+        "baslik": "Fındıkkıran – Gürcistan Devlet Balesi",
+        "aciklama": "Gürcistan Devlet Balesi Çaykovski'nin Fındıkkıran'ını sahneliyor (26 Aralık'ta da var). Biletler Zorlu PSM sayfasında.",
+        "saat": null,
+        "mekan": "Turkcell Sahnesi, Zorlu PSM",
+        "ucret": null,
+        "url": "https://www.zorlupsm.com/etkinlikler/the-nutcracker-findikkiran-balesi-state-ballet-of-georgia"
+      },
+      {
+        "tur": "Konser",
+        "baslik": "Ferhat Göçer – \"Aldırma Gönül\"",
+        "aciklama": "Sabahattin Ali'nin şiirlerinden bestelenen şarkılardan oluşan proje.",
+        "saat": null,
+        "mekan": "Turkcell Platinum Sahnesi, Zorlu PSM",
+        "ucret": null,
+        "url": "https://www.cumhuriyet.com.tr/kultur-sanat/sehrin-sahneleri-yeni-yila-hazirlaniyor-akm-zorlu-psm-ve-crr-de-haftanin-one-cikanlari-2567280"
+      },
+      {
+        "tur": "Konser",
+        "baslik": "IRIAO – Gürcü etnik caz",
+        "aciklama": "Gürcü polifonisini cazla buluşturan IRIAO topluluğu CRR'de.",
+        "saat": null,
+        "mekan": "Cemal Reşit Rey Konser Salonu, Harbiye",
+        "ucret": null,
+        "url": "https://www.cumhuriyet.com.tr/kultur-sanat/sehrin-sahneleri-yeni-yila-hazirlaniyor-akm-zorlu-psm-ve-crr-de-haftanin-one-cikanlari-2567280"
+      },
+      {
+        "tur": "Söyleşi",
+        "baslik": "\"O An Orada Olmak\" – Ayşe Tütüncü söyleşisi",
+        "aciklama": "Piyanist Ayşe Tütüncü ile Evrim Hikmet Öğüt'ün moderatörlüğünde söyleşi.",
+        "saat": null,
+        "mekan": "CRR Fuayesi, Harbiye",
+        "ucret": null,
+        "url": "https://www.cumhuriyet.com.tr/kultur-sanat/sehrin-sahneleri-yeni-yila-hazirlaniyor-akm-zorlu-psm-ve-crr-de-haftanin-one-cikanlari-2567280"
+      },
+      {
+        "tur": "Tiyatro",
+        "baslik": "Fosforlu Cevriye – İBB Şehir Tiyatroları",
+        "aciklama": "Klasikleşmiş oyun 23–26 Aralık arasında sahnede; Şehir Tiyatroları'nın Müze Gazhane, Üsküdar ve Kağıthane sahnelerinde de oyunlar var.",
+        "saat": null,
+        "mekan": "Harbiye Muhsin Ertuğrul Sahnesi",
+        "ucret": null,
+        "url": "https://www.cumhuriyet.com.tr/kultur-sanat/sehrin-sahneleri-yeni-yila-hazirlaniyor-akm-zorlu-psm-ve-crr-de-haftanin-one-cikanlari-2567280"
+      },
+      {
+        "tur": "Sergi",
+        "baslik": "Arşivden Çıktı: Türkiye'de Sanayi Mimarlığı",
+        "aciklama": "Türkiye'de sanayi yapılarının mimarlık tarihini arşiv belgeleriyle anlatan Salt Araştırma sergisi; inşaat ve yapı tasarımıyla ilgilenenler için.",
+        "saat": "11:00–19:00",
+        "mekan": "Salt Galata, Beyoğlu",
+        "ucret": "Ücretsiz",
+        "url": "https://www.saltonline.org/tr/"
+      },
+      {
+        "tur": "Sergi",
+        "baslik": "Akıp Giden Şehir",
+        "aciklama": "İstanbul Modern'in 27 Haziran 2027'ye kadar sürecek kent temalı sergisi.",
+        "saat": "Müze saatleri",
+        "mekan": "İstanbul Modern, Karaköy",
+        "ucret": null,
+        "url": "https://www.istanbulmodern.org/sergi/akip-giden-sehir"
+      }
+    ]
+  }
+}
