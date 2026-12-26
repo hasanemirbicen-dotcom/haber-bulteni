@@ -1,0 +1,173 @@
+{
+  "news": {
+    "kur": {
+      "usd_try": "≈51,62",
+      "eur_try": "≈55,28",
+      "tarih": "2026-12-26",
+      "kaynak": "Bloomberg HT",
+      "url": "https://www.bloomberght.com/doviz",
+      "not": "Bloomberg HT, 26.12.2026 08:00: USD/TRY 51,6249, EUR/TRY 55,2779 (son işlem fiyatları)."
+    },
+    "items": [
+      {
+        "kategori": "Ekonomi",
+        "baslik": "Kurlar: Dolar 51,62, avro 55,28 TL",
+        "ozet": "26 Aralık sabahı USD/TRY 51,62, EUR/TRY 55,28 seviyesinde; dolar önceki kapanışa göre %0,03 yükselirken avro yatay seyretti.",
+        "kaynak": "Bloomberg HT",
+        "url": "https://www.bloomberght.com/doviz"
+      },
+      {
+        "kategori": "Türkiye",
+        "baslik": "Reuters: Türkiye S-400'leri Endonezya'ya göndermeye hazırlanıyor",
+        "ozet": "Reuters'ın iki kaynağına göre Rusya'dan alınan S-400 sistemleri Endonezya'ya gönderilmek üzere hazırlanıyor; bu adımın F-35'lerin önünü açabileceği belirtiliyor. Endonezya Savunma Bakanlığı ise 14 Aralık'ta böyle bir karar ya da plan olmadığını söylemişti.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/25/reuters-turkiye-s-400leri-endonezyaya-gondermeye-hazirlaniyor"
+      },
+      {
+        "kategori": "Türkiye",
+        "baslik": "Ekşi Sözlük'e siber saldırı: Üye bilgileri çalındı",
+        "ozet": "Ekşi Sözlük, 21 Aralık'taki saldırıda bazı üyelerin e-posta adresleri, kullanıcı adları, doğum tarihleri, son 12 aylık IP kayıtları ve moderatörlere şikâyet edilen bazı özel mesajların ele geçirildiğini duyurdu.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/25/eksi-sozluke-siber-saldiri-kullanici-bilgileri-calindi"
+      },
+      {
+        "kategori": "Bilim/Teknoloji",
+        "baslik": "Akdeniz raporu: Türkiye ciddi su stresi yaşayacak",
+        "ozet": "Akdeniz İçin Birlik ve MedECC'nin 20 ülkeden uzmanla hazırladığı 238 sayfalık rapora göre yüzyıl ortasına kadar su stresi ciddi biçimde artacak, tarımsal üretim %17 azalacak; yüzyıl sonuna kadar 20 milyon kişi yerinden edilebilir.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/25/uzmanlardan-akdeniz-raporu-turkiye-ciddi-su-stresi-yasayacak"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "Rusya ve Ukrayna birbirini Noel ateşkesini ihlal etmekle suçladı",
+        "ozet": "İki günlük Noel ateşkesi, önümüzdeki iki haftada planlanan üç ateşkesin ilkiydi. Zelenskiy Rusya'yı İHA ve topçu saldırılarıyla suçlarken Putin iki tarafın da ateşkese uyduğunu, küçük ihlallerin önemsiz olduğunu savundu.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/25/rusya-ve-ukrayna-birbirini-noel-ateskesini-ihlal-etmekle-sucladi"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "Finlandiya: Hava sahasına giren cisim büyük olasılıkla Rus füzesiydi",
+        "ozet": "Finlandiya Hava Kuvvetleri, Rusya sınırından giren cismi bir savaş uçağıyla düşürdü. Cumhurbaşkanı Stubb, bunun büyük olasılıkla bir Rus KH-101 seyir füzesi olduğunu, ancak kasıtlı saldırı kanıtı bulunmadığını söyledi.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/25/finlandiya-hava-sahamiza-giren-cisim-buyuk-olasilikla-rus-fuzesiydi"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "Japonya rekor savunma bütçesini onayladı",
+        "ozet": "Japon kabinesi gelecek mali yıl için 77,3 milyar euroyu aşan, 2026'ya göre yaklaşık %50 artışlı savunma bütçesini onayladı; insansız hava araçlarına 2,3 milyar euro ayrıldı.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/25/japonya-rekor-duzeydeki-savunma-butcesini-onayladi"
+      },
+      {
+        "kategori": "Bilim/Teknoloji",
+        "baslik": "NYT'nin 2026 bilim listesinde Levent Alpöge de var",
+        "ozet": "New York Times, Türk matematikçi Levent Alpöge'nin Kasım'da duyurduğu, yapay zekâ modeli Claude yardımıyla Riemann hipotezini ispatladığı çalışmayı yılın 26 bilimsel başarısı arasında üçüncü sıraya koydu. İspatın matematik camiasınca resmen kabulü ayrı bir süreç.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/25/new-york-times-2026nin-en-havali-26-bilimsel-basarisini-secti-levent-alpoge-de-listede"
+      }
+    ]
+  },
+  "istanbul": {
+    "items": [
+      {
+        "tur": "Konser",
+        "baslik": "Fazıl Say – Geleneksel Yıl Sonu Konseri: \"İstanbul'un Sesleri\"",
+        "aciklama": "Fazıl Say'ın her yıl verdiği yıl sonu konseri.",
+        "saat": "21:00",
+        "mekan": "Volkswagen Arena, Sarıyer",
+        "ucret": "1.650–4.675 TL",
+        "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-cumartesi/sarkili-dansli-veda-43425833"
+      },
+      {
+        "tur": "Konser",
+        "baslik": "Göksel – \"Bir Başkadır: Yeni Yıl Köyü\"",
+        "aciklama": "Maltepe'deki yeni yıl köyünde ücretsiz açık hava konseri.",
+        "saat": "20:00",
+        "mekan": "HABİTAT Açıkhava, Maltepe",
+        "ucret": "Ücretsiz",
+        "url": "https://onedio.com/haber/istanbul-da-bu-hafta-sonu-kacirmamaniz-gereken-konserler-26-27-aralik-gunleri-muzige-doyamayacaksiniz-1404681"
+      },
+      {
+        "tur": "Festival",
+        "baslik": "Dear New Year Vol. 2 – Eda Baba",
+        "aciklama": "Zorlu PSM'nin yılbaşı festivalinde Eda Baba sahnede; festival 30 Aralık'a kadar sürüyor (QR kodla öncelikli giriş).",
+        "saat": "20:30",
+        "mekan": "Vestel Amfi, Zorlu PSM, Beşiktaş",
+        "ucret": "Ücretsiz",
+        "url": "https://onedio.com/haber/istanbul-da-bu-hafta-sonu-kacirmamaniz-gereken-konserler-26-27-aralik-gunleri-muzige-doyamayacaksiniz-1404681"
+      },
+      {
+        "tur": "Konser",
+        "baslik": "Birsen Tezer",
+        "aciklama": "Birsen Tezer KadıköySahne'de (kapılar 20:00).",
+        "saat": "21:30",
+        "mekan": "KadıköySahne, Kadıköy",
+        "ucret": "1.200 TL",
+        "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-cumartesi/sarkili-dansli-veda-43425833"
+      },
+      {
+        "tur": "Performans",
+        "baslik": "Berke Can Özcan – \"ses(sizlik).ses(siz)lik\"",
+        "aciklama": "Davulcu-besteci Berke Can Özcan'ın ses ve sessizlik üzerine performansı.",
+        "saat": "20:30",
+        "mekan": "Arter, Karbon Sahnesi, Dolapdere",
+        "ucret": "825 TL",
+        "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-cumartesi/sarkili-dansli-veda-43425833"
+      },
+      {
+        "tur": "Bale",
+        "baslik": "Fındıkkıran – Gürcistan Devlet Balesi",
+        "aciklama": "Çaykovski'nin Fındıkkıran balesi Gürcistan Devlet Balesi yorumuyla.",
+        "saat": null,
+        "mekan": "Turkcell Sahnesi, Zorlu PSM",
+        "ucret": null,
+        "url": "https://www.cumhuriyet.com.tr/kultur-sanat/sehrin-sahneleri-yeni-yila-hazirlaniyor-akm-zorlu-psm-ve-crr-de-haftanin-one-cikanlari-2567280"
+      },
+      {
+        "tur": "Konser",
+        "baslik": "\"Anadolu'ya Yolculuk\" – İstanbul Devlet Türk Halk Müziği Korosu",
+        "aciklama": "Devlet korosundan Anadolu türküleri konseri.",
+        "saat": "20:00",
+        "mekan": "AKM Çok Amaçlı Salon, Beyoğlu",
+        "ucret": null,
+        "url": "https://onedio.com/haber/istanbul-da-bu-hafta-sonu-kacirmamaniz-gereken-konserler-26-27-aralik-gunleri-muzige-doyamayacaksiniz-1404681"
+      },
+      {
+        "tur": "Konser",
+        "baslik": "TT Prime Kahve Konserleri – Broadway & West End müzikalleri",
+        "aciklama": "Cumartesi sabahı müzikal şarkılarından oluşan kahve konseri.",
+        "saat": "11:00",
+        "mekan": "AKM Opera Salonu Alt Fuaye, Beyoğlu",
+        "ucret": null,
+        "url": "https://onedio.com/haber/istanbul-da-bu-hafta-sonu-kacirmamaniz-gereken-konserler-26-27-aralik-gunleri-muzige-doyamayacaksiniz-1404681"
+      },
+      {
+        "tur": "Konser",
+        "baslik": "\"Güneşin Olsun\" – Yaşar Aydın, Seza Kırgız, Türkü Akbayram",
+        "aciklama": "İBB kültür merkezinde türkü ve halk müziği gecesi (20:00 ve 21:00).",
+        "saat": "20:00",
+        "mekan": "İBB Bülent Ecevit Kültür Merkezi, Kartal",
+        "ucret": null,
+        "url": "https://onedio.com/haber/istanbul-da-bu-hafta-sonu-kacirmamaniz-gereken-konserler-26-27-aralik-gunleri-muzige-doyamayacaksiniz-1404681"
+      },
+      {
+        "tur": "Tiyatro",
+        "baslik": "Fosforlu Cevriye – İBB Şehir Tiyatroları",
+        "aciklama": "23–26 Aralık temsillerinin son günü.",
+        "saat": null,
+        "mekan": "Harbiye Muhsin Ertuğrul Sahnesi",
+        "ucret": null,
+        "url": "https://www.cumhuriyet.com.tr/kultur-sanat/sehrin-sahneleri-yeni-yila-hazirlaniyor-akm-zorlu-psm-ve-crr-de-haftanin-one-cikanlari-2567280"
+      },
+      {
+        "tur": "Atölye",
+        "baslik": "Yılbaşı Süsü Boyama Atölyesi – İstanbul Workshops",
+        "aciklama": "Kendi yılbaşı süsünü boyama atölyesi (27 Aralık'ta da var).",
+        "saat": "11:00",
+        "mekan": "Fabrikafa Make&Coffee",
+        "ucret": "1.387 TL",
+        "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-cumartesi/sarkili-dansli-veda-43425833"
+      }
+    ]
+  }
+}
