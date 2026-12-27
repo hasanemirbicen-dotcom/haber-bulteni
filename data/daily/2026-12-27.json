@@ -1,0 +1,171 @@
+{
+  "news": {
+    "kur": {
+      "usd_try": "≈51,62",
+      "eur_try": "≈55,28",
+      "tarih": "2026-12-27",
+      "kaynak": "Bloomberg HT",
+      "url": "https://www.bloomberght.com/doviz",
+      "not": "Bloomberg HT, 27.12.2026 08:00: USD/TRY 51,6249, EUR/TRY 55,2779 (hafta sonu; piyasalar kapalı, son işlem fiyatları)."
+    },
+    "items": [
+      {
+        "kategori": "Ekonomi",
+        "baslik": "Kurlar: Dolar 51,62, avro 55,28 TL",
+        "ozet": "Hafta sonu piyasalar kapalıyken son işlem fiyatlarına göre USD/TRY 51,62, EUR/TRY 55,28 seviyesinde; kurlar cuma kapanışıyla aynı.",
+        "kaynak": "Bloomberg HT",
+        "url": "https://www.bloomberght.com/doviz"
+      },
+      {
+        "kategori": "Ekonomi",
+        "baslik": "Rekabet Kurulu'ndan Burger King ve Starbucks dahil 27 şirkete soruşturma",
+        "ozet": "Rekabet Kurulu, Burger King, Domino's, Starbucks, Simit Sarayı ve Baydöner'in de aralarında olduğu 27 teşebbüs hakkında franchise sisteminde merkezi fiyat belirleme, indirimlere müdahale ve fiyat bilgisi paylaşımı iddialarıyla soruşturma açtı. Soruşturma açılması ihlal tespiti anlamına gelmiyor.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/26/burger-king-ve-starbucks-dahil-27-tesebbuse-tek-tip-fiyat-sorusturmasi"
+      },
+      {
+        "kategori": "Türkiye",
+        "baslik": "Uludağ'da telesiyej arızası: Mahsur kalan 64 kişi kurtarıldı",
+        "ozet": "Bursa Uludağ'da bir otele ait telesiyejde cumartesi günü teknik arıza oluştu; havada mahsur kalan 64 kişi AFAD, jandarma ve itfaiye ekiplerince sağ salim kurtarıldı.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/26/uludagda-telesiyej-arizasi-mahsur-kalan-64-kisi-kurtarildi"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "Rusya, Noel ateşkesi biter bitmez Kiev'i vurdu",
+        "ozet": "48 saatlik Noel ateşkesinin bitmesinden yaklaşık bir saat sonra Kiev'e balistik füzelerle saldırı düzenlendi, en az 11 kişi yaralandı; Zaporijya'daki saldırılarda bir kadın hayatını kaybetti.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/26/rusya-noel-ateskesi-biter-birmez-kievi-vurdu-en-az-11-kisi-yaralandi"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "Sırbistan bugün yeni cumhurbaşkanını seçiyor",
+        "ozet": "Ekimdeki seçimde Öğrenci Listesi'nin çoğunluğu kazanması ve Vučić'in istifasının ardından Sırbistan 27 Aralık'ta sandık başına gidiyor; iktidardaki SNS seçime katılmıyor. Belgrad yakınındaki Barič'te 20 kişinin öldüğü fabrika patlaması da gündemde.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/26/sirbistan-fabrika-patlamasi-ve-siyasi-belirsizlik-golgesinde-yeni-cumhurbaskanini-sececek"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "Çad'da Boko Haram saldırısı: 56 asker öldü",
+        "ozet": "Çad ordusu, Çad Gölü bölgesindeki bir birliğe yapılan Boko Haram saldırısında 56 askerin öldüğünü, 145 askerin yaralandığını; çatışmada 200'den fazla militanın öldürüldüğünü açıkladı.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/26/boko-haramin-caddaki-saldirisinda-56-asker-oldu-145-asker-yaralandi"
+      },
+      {
+        "kategori": "Bilim/Teknoloji",
+        "baslik": "Napoli yakınında 17 saatte 127 deprem: Campi Flegrei'de alarm sarı",
+        "ozet": "Campi Flegrei'de 17 saatten kısa sürede 127'den fazla deprem kaydedildi, en büyüğü 4 büyüklüğündeydi. Yer kabuğunun yükselme hızı artsa da uzmanlar bunun yakın bir patlamanın kanıtı olmadığını söylüyor.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/26/napoli-yakinlarinda-17-saat-icinde-127-deprem-meydana-geldi-campi-flegreide-patlama-riski-"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "Kazakistan'dan Çin–Avrupa ticareti için üç büyük otoyol projesi",
+        "ozet": "Kazakistan, 800 km'lik Aral–Hazar Otoyolu'nu da içeren üç karayolu projesini başlattı; 2029'a kadar tamamlanması ve Çin sınırı ile Hazar limanları arasındaki mesafeyi 1.000 km'ye kadar kısaltması bekleniyor.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/26/kazakistan-cin-avrupa-ticaretini-guclendirmek-icin-uc-buyuk-otoyol-projesi-baslatti"
+      },
+      {
+        "kategori": "Bilim/Teknoloji",
+        "baslik": "Torino'da 18 yaşındaki gence kişiye özel titanyum çene",
+        "ozet": "Molinette Hastanesi'nde nadir doğumsal malformasyonu olan bir gence bilgisayarda tasarlanan kişiye özel titanyum çene kemiği takıldı; operasyon yaklaşık sekiz saat sürdü.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/26/torinodaki-molinette-hastanesi-18-yasindaki-gence-kisiye-ozel-titanyum-cene-takildi"
+      }
+    ]
+  },
+  "istanbul": {
+    "items": [
+      {
+        "tur": "Konser",
+        "baslik": "Pera Müzesi Yeni Yıl Konseri – Adnan Mungan & Oya İşboğa",
+        "aciklama": "Prof. Dr. Alâeddin Yavaşca anısına Türk bestecilerinin eserlerinden oluşan Türk sanat müziği konseri; sunum ve ud Osman Nuri Özpekel.",
+        "saat": "15:30",
+        "mekan": "Pera Müzesi Oditoryumu, Beyoğlu",
+        "ucret": "Bilet müzede ve çevrim içi (Pera Dostları'na %20 indirim)",
+        "url": "https://www.birgun.net/haber/pera-muzesinde-yeni-yil-konseri-753754"
+      },
+      {
+        "tur": "Konser",
+        "baslik": "Dear New Year: Sena Gül",
+        "aciklama": "Zorlu PSM'nin yılbaşı serisinde ücretsiz konser; girişte uygulamadan alınan QR koda öncelik veriliyor.",
+        "saat": "19:00",
+        "mekan": "Zorlu PSM Vestel Amfi, Beşiktaş",
+        "ucret": "Ücretsiz",
+        "url": "https://onedio.com/haber/istanbul-da-bu-hafta-sonu-kacirmamaniz-gereken-konserler-26-27-aralik-gunleri-muzige-doyamayacaksiniz-1404681"
+      },
+      {
+        "tur": "Konser",
+        "baslik": "Duman – İstanbul Wonder Village 2026",
+        "aciklama": "Yılbaşı festivali kapsamında Duman konseri (akşam seansı 00:00'a kadar).",
+        "saat": "18:30",
+        "mekan": "Ataköy Marina Arena, Bakırköy",
+        "ucret": null,
+        "url": "https://onedio.com/haber/istanbul-da-bu-hafta-sonu-kacirmamaniz-gereken-konserler-26-27-aralik-gunleri-muzige-doyamayacaksiniz-1404681"
+      },
+      {
+        "tur": "Konser",
+        "baslik": "Büyük Ev Ablukada: Aksak (Yeni Yıl Kasabası)",
+        "aciklama": "Yeni Yıl Kasabası etkinliğinde iki seanslık konser; kapılar 14:00'te açılıyor.",
+        "saat": "18:30 ve 21:00",
+        "mekan": "KüçükÇiftlik Park, Şişli",
+        "ucret": "1.700 TL (Hürriyet)",
+        "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-cumartesi/sarkili-dansli-veda-43425833"
+      },
+      {
+        "tur": "Klasik müzik",
+        "baslik": "Cumhurbaşkanlığı Senfoni Orkestrası – Yeni Yıl Konseri",
+        "aciklama": "CSO'nun yeni yıl konseri.",
+        "saat": "20:00",
+        "mekan": "AKM Türk Telekom Opera Salonu, Beyoğlu",
+        "ucret": null,
+        "url": "https://onedio.com/haber/istanbul-da-bu-hafta-sonu-kacirmamaniz-gereken-konserler-26-27-aralik-gunleri-muzige-doyamayacaksiniz-1404681"
+      },
+      {
+        "tur": "Klasik müzik",
+        "baslik": "AKM Pazar Resitalleri: Romantizm, Opera ve Tango",
+        "aciklama": "AKM'nin pazar resital serisinden romantik dönem, opera ve tango programı.",
+        "saat": "20:00",
+        "mekan": "AKM Tiyatro Salonu, Beyoğlu",
+        "ucret": null,
+        "url": "https://onedio.com/haber/istanbul-da-bu-hafta-sonu-kacirmamaniz-gereken-konserler-26-27-aralik-gunleri-muzige-doyamayacaksiniz-1404681"
+      },
+      {
+        "tur": "Opera (çocuk)",
+        "baslik": "Küçük Prens – Çocuk Operası",
+        "aciklama": "Aileler için çocuk operası.",
+        "saat": "13:00",
+        "mekan": "Kadıköy Belediyesi Süreyya Operası, Kadıköy",
+        "ucret": null,
+        "url": "https://onedio.com/haber/istanbul-da-bu-hafta-sonu-kacirmamaniz-gereken-konserler-26-27-aralik-gunleri-muzige-doyamayacaksiniz-1404681"
+      },
+      {
+        "tur": "Tiyatro",
+        "baslik": "\"9/8'lik Kıyamet\"",
+        "aciklama": "Moda Sahnesi'nde tiyatro oyunu.",
+        "saat": "20:30",
+        "mekan": "Moda Sahnesi, Kadıköy",
+        "ucret": "831 ve 1.053 TL",
+        "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-cumartesi/sarkili-dansli-veda-43425833"
+      },
+      {
+        "tur": "Konser",
+        "baslik": "Mehmet Erdem",
+        "aciklama": "18 yaş üstü (14–18 yaş veliyle); kapılar 19:00.",
+        "saat": "20:30",
+        "mekan": "JJ Arena Ataşehir",
+        "ucret": null,
+        "url": "https://onedio.com/haber/istanbul-da-bu-hafta-sonu-kacirmamaniz-gereken-konserler-26-27-aralik-gunleri-muzige-doyamayacaksiniz-1404681"
+      },
+      {
+        "tur": "Konser (çocuk)",
+        "baslik": "Berrin Çopur & Pırlangıç Caz – Çocuk Konseri",
+        "aciklama": "Çocuklar için caz konseri.",
+        "saat": "14:30",
+        "mekan": "Zorlu PSM %100 Studio, Beşiktaş",
+        "ucret": null,
+        "url": "https://onedio.com/haber/istanbul-da-bu-hafta-sonu-kacirmamaniz-gereken-konserler-26-27-aralik-gunleri-muzige-doyamayacaksiniz-1404681"
+      }
+    ]
+  }
+}
