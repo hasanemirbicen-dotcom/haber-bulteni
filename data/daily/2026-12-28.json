@@ -1,0 +1,151 @@
+{
+  "news": {
+    "kur": {
+      "usd_try": "≈51,65",
+      "eur_try": "≈55,24",
+      "tarih": "2026-12-28",
+      "kaynak": "Bloomberg HT",
+      "url": "https://www.bloomberght.com/doviz",
+      "not": "Bloomberg HT, 28.12.2026 08:00: USD/TRY 51,6498 (+%0,05), EUR/TRY 55,2436 (−%0,06)."
+    },
+    "items": [
+      {
+        "kategori": "Ekonomi",
+        "baslik": "Kurlar: Dolar 51,65, avro 55,24 TL",
+        "ozet": "Pazartesi sabahı USD/TRY 51,65'e hafif yükselirken EUR/TRY 55,24'e geriledi.",
+        "kaynak": "Bloomberg HT",
+        "url": "https://www.bloomberght.com/doviz"
+      },
+      {
+        "kategori": "Türkiye",
+        "baslik": "Fon soruşturmasında Ertan Aydın ev hapsiyle tahliye edildi",
+        "ozet": "Erdoğan'ın eski danışmanı Ertan Aydın ile eski Takasbank Genel Müdürü Yunus Arıncı ev hapsi şartıyla, Tera Portföy Genel Müdürü Alper Öztürk yurt dışı çıkış yasağıyla serbest bırakıldı. Soruşturma, Eylül'de bazı fonlardaki satışların Borsa İstanbul'da %10'a varan düşüşe yol açmasının ardından başlamıştı; SPK 131 fonun tasfiyesini duyurmuştu.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/27/fon-sorusturmasi-erdoganin-eski-danismani-ertan-aydin-tahliye-edildi"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "Sırbistan cumhurbaşkanını seçmek için sandık başına gitti",
+        "ozet": "6,4 milyonu aşkın seçmen Radomir Saičić, Ivica Dačić ve Bogoljub Karić arasında tercih yaptı. Seçim, Belgrad yakınındaki patlayıcı fabrikasında en az 20 kişinin öldüğü patlamadan iki hafta sonra yapıldı.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/27/sirbistanda-halk-cumhurbaskanligi-secimleri-icin-sandik-basinda"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "Zelenskiy: Rusya yılbaşı öncesi büyük saldırı hazırlığında",
+        "ozet": "Zelenskiy, istihbaratın Rusya'nın yılbaşından önce büyük çaplı bir saldırı hazırladığını gösterdiğini söyledi. Noel ateşkesinden sonraki saldırılarda 11 balistik füze ve onlarca İHA kullanıldı; Kiev'de 1 kişi öldü, 14 kişi yaralandı.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/27/zelenskiyden-yilbasi-oncesinde-rusyanin-buyuk-capli-saldiri-duzenleyebilecegi-uyarisi"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "İsrail, Hizbullah'ın genelkurmay başkanı Bilal Ebu İsa'yı öldürdü",
+        "ozet": "İsrail ordusu Beyrut'un güneyindeki saldırıda Hizbullah'ın üst düzey komutanı Bilal Ebu İsa'yı öldürdüğünü açıkladı; Hizbullah ölümü doğruladı.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/27/israilin-lubnana-duzenledigi-saldirida-hizbullahin-ust-duzey-komutani-olduruldu"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "Kamerun'da Tiakola konseri öncesi izdiham: En az 9 ölü",
+        "ozet": "Yaoundé'deki askeri stadyumun girişinde çıkan izdihamda ölenlerin tamamı genç kadınlardı; organizatörler 15 bin kişi beklerken katılım bu sayıyı aştı.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/27/kamerunda-tiakola-konseri-oncesi-stadyum-girisinde-izdiham-en-az-dokuz-olu"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "El Nino Latin Amerika'yı vurdu: Can kaybı 200'ü aştı",
+        "ozet": "Bolivya'da sıcak hava dalgası üç günde 13 can aldı; Paraguay'da nehir taşkını nedeniyle 7.500 kişilik bir kasaba tahliye edildi. Bölgede El Nino bağlantılı olaylarda ölenlerin sayısı 200'ü geçti.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/27/el-nino-baglantili-sicak-hava-dalgasi-bolivyada-13-can-aldi-paraguayda-kasaba-tahliye-edil"
+      },
+      {
+        "kategori": "Ekonomi",
+        "baslik": "Küresel reel konut fiyatları 16 çeyrektir düşüyor",
+        "ozet": "Reel konut fiyatları 2026'nın ikinci çeyreğinde yıllık %1,5 geriledi; bu 2008'den beri en uzun düşüş serisi. İtalya'da 2010–2025'te nominal fiyatlar %2 düşerken AB genelinde %61 arttı.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/27/kuresel-konut-fiyatlari-dususte-italya-son-15-yilda-abden-ayristi"
+      },
+      {
+        "kategori": "Bilim/Teknoloji",
+        "baslik": "ISS'teki soğutma arızası için ikinci uzay yürüyüşü",
+        "ozet": "Astronotlar Anil Menon ve Joshua Kutryk, 21 Aralık'ta devre dışı kalan soğutma devresini onarmak için ikinci uzay yürüyüşünü yaptı; NASA 29 Aralık'ta üçüncü bir yürüyüş gerekebileceğini açıkladı.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/27/issde-sogutma-sistemi-onarimi-iki-astronot-ikinci-uzay-yuruyusunu-yapti"
+      },
+      {
+        "kategori": "Bilim/Teknoloji",
+        "baslik": "VodafoneThree siber saldırıya uğradı",
+        "ozet": "İngiliz operatör 22 Aralık'ta sistemlerinde yetkisiz erişim tespit etti; bazı müşterilerin sınırlı bilgileri ele geçirildi, iletişim hizmetleri etkilenmedi. İngiltere siber ihlallerde rekor bir yıla gidiyor.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/27/vodafonethree-siber-saldiriya-ugradi-ingiltere-siber-ihlallerde-rekor-yila-gidiyor"
+      }
+    ]
+  },
+  "istanbul": {
+    "items": [
+      {
+        "tur": "Klasik müzik",
+        "baslik": "İş Sanat Parlayan Yıldızlar: Derin Çopur & Aras Sulanç",
+        "aciklama": "Genç müzisyenler serisinde piyano (Derin Çopur) ve keman (Aras Sulanç) resitali.",
+        "saat": "20:30",
+        "mekan": "İş Kuleleri Salonu, Levent",
+        "ucret": "Ücretsiz",
+        "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-cumartesi/sarkili-dansli-veda-43425833"
+      },
+      {
+        "tur": "Film",
+        "baslik": "Dear New Year: \"Evde Tek Başına\" açık hava gösterimi",
+        "aciklama": "Zorlu PSM'nin yılbaşı programı kapsamında klasik yılbaşı filminin ücretsiz gösterimi.",
+        "saat": "20:30",
+        "mekan": "Zorlu PSM Vestel Amfi, Beşiktaş",
+        "ucret": "Ücretsiz",
+        "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-cumartesi/sarkili-dansli-veda-43425833"
+      },
+      {
+        "tur": "Sergi",
+        "baslik": "\"İstanbul'un En Keyifli Seyrinde 175 Yıl\" – Şehir Hatları sergisi",
+        "aciklama": "Şehir Hatları'nın 175 yıllık tarihini ve eski İstanbul manzaralarını anlatan sergi.",
+        "saat": null,
+        "mekan": "Kabataş Transfer Merkezi, Beyoğlu",
+        "ucret": "Ücretsiz",
+        "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-cumartesi/sarkili-dansli-veda-43425833"
+      },
+      {
+        "tur": "Yılbaşı pazarı",
+        "baslik": "Zorlu Center Yeni Yıl Parkı",
+        "aciklama": "Ahşap stantlı yılbaşı pazarı, atlıkarınca ve ücretsiz konserler; 31 Aralık'a kadar açık.",
+        "saat": null,
+        "mekan": "Zorlu Center, Beşiktaş",
+        "ucret": "Ücretsiz",
+        "url": "https://www.milliyet.com.tr/galeri/istanbul-yilbasi-etkinlikleri-2027-ucretsiz-konserler-yilbasi-pazarlari-ve-havai-fisek-gosterileri-ibb-yilbasi-konseri-olacak-mi-7729371"
+      },
+      {
+        "tur": "Yılbaşı pazarı",
+        "baslik": "Galataport Yeni Yıl Pazarı",
+        "aciklama": "Buz pateni, müzik, gösteriler, atölyeler ve yeme-içme; 3 Ocak 2027'ye kadar.",
+        "saat": null,
+        "mekan": "Galataport İstanbul, Beyoğlu",
+        "ucret": "Pazar girişi ücretsiz; bazı etkinlikler ücretli",
+        "url": "https://www.milliyet.com.tr/galeri/istanbul-yilbasi-etkinlikleri-2027-ucretsiz-konserler-yilbasi-pazarlari-ve-havai-fisek-gosterileri-ibb-yilbasi-konseri-olacak-mi-7729371"
+      },
+      {
+        "tur": "Festival",
+        "baslik": "Tersane İstanbul Winter Town",
+        "aciklama": "Buz pateni, alışveriş stantları, canlı müzik ve çocuk etkinlikleriyle kış festivali; 10 Ocak 2027'ye kadar.",
+        "saat": null,
+        "mekan": "Tersane İstanbul, Haliç",
+        "ucret": "Genel alan ücretsiz; bazı eğlence alanları biletli",
+        "url": "https://www.milliyet.com.tr/galeri/istanbul-yilbasi-etkinlikleri-2027-ucretsiz-konserler-yilbasi-pazarlari-ve-havai-fisek-gosterileri-ibb-yilbasi-konseri-olacak-mi-7729371"
+      },
+      {
+        "tur": "Yılbaşı pazarı",
+        "baslik": "QNB Terminal Kadıköy – Winter Together",
+        "aciklama": "Açık hava kış pazarı, pop-up stantlar ve konserler; 31 Aralık'a kadar.",
+        "saat": null,
+        "mekan": "QNB Terminal Kadıköy",
+        "ucret": "Pazar girişi ücretsiz",
+        "url": "https://www.milliyet.com.tr/galeri/istanbul-yilbasi-etkinlikleri-2027-ucretsiz-konserler-yilbasi-pazarlari-ve-havai-fisek-gosterileri-ibb-yilbasi-konseri-olacak-mi-7729371"
+      }
+    ]
+  }
+}
