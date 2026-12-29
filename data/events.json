@@ -225,22 +225,6 @@
       "kaynak": "BLOXHUB (Billetto bilet sayfası)"
     },
     {
-      "id": "initiate-hackathon-lisbon-2027",
-      "baslik": "INITIATE Hackathon Portugal",
-      "tur": "Hackathon",
-      "alan": "Enerji toplulukları, enerji dönüşümü, iklim",
-      "tarih": "2027-03-18",
-      "tarih_metin": "18–19 Mart 2027",
-      "yer": "Lizbon, Portekiz",
-      "ucret": "Kayıt ücretinden söz edilmiyor; iki gün öğle yemeği veriliyor",
-      "destek": "Yalnızca kazanan takımın yurt dışındaki final sunumu için yol ve konaklama Iscte tarafından karşılanıyor; büyük ödül Hollanda'da Climate-KIC kampı",
-      "basvuru_son": "2026-12-28",
-      "kabul": "Sayfada belirtilmemiş; Iscte dışındaki uluslararası öğrencilerin katılıp katılamayacağı da yazmıyor, başvurmadan önce teyit edilmeli.",
-      "neden_onemli": "Üniversitede yapılan, ücretsiz görünen, tüm bölümlerden öğrencilere açık iklim/enerji hackathonu. Başvuru 28 Aralık'ta kapanıyor.",
-      "url": "https://bru.iscte-iul.pt/initiate-hackathon-portugal-applications-close-on-28-december/",
-      "kaynak": "Iscte – Lizbon Üniversite Enstitüsü (BRU)"
-    },
-    {
       "id": "hack-winterthur-2027",
       "baslik": "Hack Winterthur 2027",
       "tur": "Hackathon",

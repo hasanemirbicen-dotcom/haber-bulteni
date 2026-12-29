@@ -1,0 +1,169 @@
+{
+  "news": {
+    "kur": {
+      "usd_try": "≈51,68",
+      "eur_try": "≈55,16",
+      "tarih": "2026-12-29",
+      "kaynak": "Bloomberg HT",
+      "url": "https://www.bloomberght.com/doviz",
+      "not": "Bloomberg HT, 29.12.2026 08:01: USD/TRY 51,6750 (+%0,04), EUR/TRY 55,1576 (%0,00)."
+    },
+    "items": [
+      {
+        "kategori": "Ekonomi",
+        "baslik": "Kurlar: Dolar 51,68, avro 55,16 TL",
+        "ozet": "Salı sabahı (08:01) USD/TRY %0,04 artışla 51,68'e çıkarken EUR/TRY 55,16 seviyesinde yatay seyretti.",
+        "kaynak": "Bloomberg HT",
+        "url": "https://www.bloomberght.com/doviz"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "ABD, Havana'daki askeri tesis ve tersaneyi vurdu",
+        "ozet": "Trump, ABD savaş uçaklarının Havana Limanı'ndaki askeri tesis ve tersaneye 32 bomba attığını, Küba'nın ABD'yi tehdit edebilecek İHA'lar ürettiğini öne sürdü. Küba yönetimi saldırıyı uluslararası hukuku ihlal eden bir saldırganlık olarak nitelendirdi.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/28/trumptan-kuba-aciklamasi-abd-ordusu-havana-limanini-hedef-aldi"
+      },
+      {
+        "kategori": "Türkiye",
+        "baslik": "AK Parti ve Ankara'dan Küba saldırısına tepki",
+        "ozet": "AK Parti Sözcüsü Ömer Çelik \"Hiçbir halk, hiçbir ülke rejim değiştirme ya da potansiyel tehdit adı altında hedef alınmamalıdır\" dedi. TBMM Başkanı Kurtulmuş ve Dışişleri Bakanlığı da uyuşmazlıkların uluslararası hukuk çerçevesinde müzakereyle çözülmesi çağrısı yaptı.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/28/ak-partiden-kuba-tepkisi-ilkesel-olarak-bu-saldirilarin-karsisindayiz"
+      },
+      {
+        "kategori": "Ekonomi",
+        "baslik": "Küba saldırısı sonrası borsalar geriledi, dolar güçlendi",
+        "ozet": "ABD'de açılışta S&P 500 %0,5, Nasdaq %0,8 düştü; Brent petrol 90,53 dolara geriledi, altının onsu %1'in üzerinde değer kaybederek yaklaşık 3.607 dolara indi.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/28/abdnin-kubaya-saldirilari-borsa-endeksleri-geriledi-dolar-guclendi"
+      },
+      {
+        "kategori": "Türkiye",
+        "baslik": "Esenyurt'ta kontrollü yıkımda 11 katlı bina E-5'e devrildi",
+        "ozet": "Özel bir firmanın yürüttüğü yıkım sırasında bina karayoluna, servis yoluna ve üst geçide devrildi, bazı araçlar hasar gördü; can kaybı yok. İstanbul Valiliği ve Büyükçekmece Cumhuriyet Başsavcılığı soruşturma başlattı.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/video/2026/12/28/istanbulda-kontrollu-yikim-esenyurtta-bina-e-5e-devrildi-can-kaybi-yok"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "Almanya'nın Leverkusen kentinde dört katlı bina çöktü",
+        "ozet": "Alkenrath semtindeki konut binası pazartesi sabahı nedeni henüz bilinmeyen bir şekilde çöktü; enkazda 1 kişinin cansız bedenine ulaşıldı, 11 kişiden haber alınamıyor, 4 kişi yaralandı.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/28/almanyada-dort-katli-bina-coktu-en-az-1-kisi-oldu-11-kisi-kayip"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "Sırbistan'da öğrenci hareketinin adayı Saičić zafer ilan etti",
+        "ozet": "Öğrenci Listesi, adayları Radomir Saičić'in oyların %86,6'sını aldığını açıkladı; sonuçlar henüz resmî olarak doğrulanmadı. Katılım yaklaşık %30 tahmin edilirken Vučić'in partisi seçimi boykot etmişti.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/28/sirbistanda-ogrenci-hareketinin-destekledigi-radomir-saicic-secim-zaferini-ilan-etti"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "Ege'de Kasos–Girit hattında 5,2 büyüklüğünde deprem",
+        "ozet": "Gece 00:04'te Kasos'un yaklaşık 32 km batı-kuzeybatısında 5,5 km derinlikte 5,2 büyüklüğünde deprem kaydedildi, ardından 4,3'e varan sarsıntılar yaşandı. Ekipler teyakkuza geçti; hasar bildirilmedi.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/28/egede-kasos-girit-hattinda-art-arda-sarsintilar-ekipler-teyakkuzda"
+      },
+      {
+        "kategori": "Bilim/Teknoloji",
+        "baslik": "İtalya'nın Iride takımyıldızına altı radar (SAR) uydusu daha",
+        "ozet": "Altı uydu Kourou'dan Vega C ile fırlatıldı; 12 uyduluk Nimbus SAR takımyıldızının parçası olan uydularla yörüngedeki Iride uydusu sayısı 45'e çıktı. Sistem çevre izleme, doğal risk değerlendirmesi ve arazi yönetimi için veri sağlayacak.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/28/italyan-iride-uydu-takimyildizi-kouroudan-alti-uydu-daha-firlatildi"
+      },
+      {
+        "kategori": "Bilim/Teknoloji",
+        "baslik": "ABD'nin Çin'e çip ihracatını sınırlayan yasası 1 Ocak'ta yürürlükte",
+        "ozet": "Trump, 2026 İhracat Kontrollerini Modernleştirme Yasası'nı imzalamadı ama veto da etmedi; Nvidia Blackwell çiplerinin Çin'e satışını yasaklayan yasa 1 Ocak'ta imzasız yürürlüğe girecek. Pekin misilleme uyarısında bulundu.",
+        "kaynak": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2026/12/28/trump-cine-cip-ihracatini-sinirlayan-yasayi-imzalamadi-ancak-veto-da-etmedi"
+      }
+    ]
+  },
+  "istanbul": {
+    "items": [
+      {
+        "tur": "Konser",
+        "baslik": "İstanbul Tarihî Türk Müziği Topluluğu: Muhayyer Sünbüle Mevlevî Âyini",
+        "aciklama": "Bekir Sıdkı Sezgin'in \"Muhayyer Sünbüle Mevlevî Âyin-i Şerîfi\" seslendirilecek.",
+        "saat": "20:00",
+        "mekan": "AKM Türk Telekom Opera Salonu, Beyoğlu",
+        "ucret": null,
+        "url": "https://www.birgun.net/haber/akm-yeni-yili-konser-ve-dans-gosterileriyle-karsiliyor-754092"
+      },
+      {
+        "tur": "Sergi",
+        "baslik": "\"Zamanın İçinden\" – son gün",
+        "aciklama": "Erkan Doğanay küratörlüğünde, Ahmet Şerif Bener Koleksiyonu'ndan 17 Türk ressamın eserleri; bugün son gün.",
+        "saat": "10:00–19:00",
+        "mekan": "AKM Galeri, Beyoğlu",
+        "ucret": null,
+        "url": "https://www.birgun.net/haber/akm-yeni-yili-konser-ve-dans-gosterileriyle-karsiliyor-754092"
+      },
+      {
+        "tur": "Sergi",
+        "baslik": "\"İstanbul'un En Keyifli Seyrinde 175 Yıl\" – Şehir Hatları sergisi",
+        "aciklama": "Şehir Hatları'nın 175 yıllık tarihini ve eski İstanbul manzaralarını anlatan sergi.",
+        "saat": null,
+        "mekan": "Kabataş Transfer Merkezi, Beyoğlu",
+        "ucret": "Ücretsiz",
+        "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-cumartesi/sarkili-dansli-veda-43425833"
+      },
+      {
+        "tur": "Sergi",
+        "baslik": "\"EVİN'Salon III\" karma sergisi",
+        "aciklama": "Bebek'teki galeride karma sergi; 16 Ocak 2027'ye kadar.",
+        "saat": null,
+        "mekan": "EVİN Sanat Galerisi, Bebek",
+        "ucret": null,
+        "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-cumartesi/sarkili-dansli-veda-43425833"
+      },
+      {
+        "tur": "Yılbaşı pazarı",
+        "baslik": "Zorlu Center Yeni Yıl Parkı",
+        "aciklama": "Ahşap stantlı yılbaşı pazarı, atlıkarınca ve ücretsiz konserler; 31 Aralık'a kadar açık.",
+        "saat": null,
+        "mekan": "Zorlu Center, Beşiktaş",
+        "ucret": "Ücretsiz",
+        "url": "https://www.milliyet.com.tr/galeri/istanbul-yilbasi-etkinlikleri-2027-ucretsiz-konserler-yilbasi-pazarlari-ve-havai-fisek-gosterileri-ibb-yilbasi-konseri-olacak-mi-7729371"
+      },
+      {
+        "tur": "Yılbaşı pazarı",
+        "baslik": "Galataport Yeni Yıl Pazarı",
+        "aciklama": "Buz pateni, müzik, gösteriler, atölyeler ve yeme-içme; 3 Ocak 2027'ye kadar.",
+        "saat": null,
+        "mekan": "Galataport İstanbul, Beyoğlu",
+        "ucret": "Pazar girişi ücretsiz; bazı etkinlikler ücretli",
+        "url": "https://www.milliyet.com.tr/galeri/istanbul-yilbasi-etkinlikleri-2027-ucretsiz-konserler-yilbasi-pazarlari-ve-havai-fisek-gosterileri-ibb-yilbasi-konseri-olacak-mi-7729371"
+      },
+      {
+        "tur": "Festival",
+        "baslik": "Tersane İstanbul Winter Town",
+        "aciklama": "Buz pateni, alışveriş stantları, canlı müzik ve çocuk etkinlikleri; 10 Ocak 2027'ye kadar.",
+        "saat": null,
+        "mekan": "Tersane İstanbul, Haliç",
+        "ucret": "Genel alan ücretsiz; bazı eğlence alanları biletli",
+        "url": "https://www.milliyet.com.tr/galeri/istanbul-yilbasi-etkinlikleri-2027-ucretsiz-konserler-yilbasi-pazarlari-ve-havai-fisek-gosterileri-ibb-yilbasi-konseri-olacak-mi-7729371"
+      },
+      {
+        "tur": "Yılbaşı pazarı",
+        "baslik": "QNB Terminal Kadıköy – Winter Together",
+        "aciklama": "Açık hava kış pazarı, pop-up stantlar ve konserler; 31 Aralık'a kadar.",
+        "saat": null,
+        "mekan": "QNB Terminal Kadıköy",
+        "ucret": "Pazar girişi ücretsiz",
+        "url": "https://www.milliyet.com.tr/galeri/istanbul-yilbasi-etkinlikleri-2027-ucretsiz-konserler-yilbasi-pazarlari-ve-havai-fisek-gosterileri-ibb-yilbasi-konseri-olacak-mi-7729371"
+      },
+      {
+        "tur": "Festival",
+        "baslik": "İstanbul Cevahir yılbaşı etkinlikleri",
+        "aciklama": "Yılbaşı geçit törenleri, maskot turları, illüzyon gösterileri, konserler ve Quiz Night; 30 Aralık'a kadar. Katılım için CEVO uygulamasından kayıt gerekiyor.",
+        "saat": null,
+        "mekan": "İstanbul Cevahir, Şişli",
+        "ucret": "Ücretsiz (CEVO uygulamasıyla kayıt)",
+        "url": "https://www.milliyet.com.tr/galeri/istanbul-yilbasi-etkinlikleri-2027-ucretsiz-konserler-yilbasi-pazarlari-ve-havai-fisek-gosterileri-ibb-yilbasi-konseri-olacak-mi-7729371"
+      }
+    ]
+  }
+}
