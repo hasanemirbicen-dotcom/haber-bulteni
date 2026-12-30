@@ -431,6 +431,38 @@
       "neden_onemli": "Öğrencilere açık, ücretsiz iki günlük hackathon; karbonsuzlaşma, akıllı şebekeler ve döngüsel ekonomi (dijital ürün pasaportu, ESG verisi) temaları sürdürülebilirlik ilgisine uyuyor. Mayıs tarihi vize planı için uygun.",
       "url": "https://www.sustainista.net/hackathon",
       "kaynak": "Sustainista GmbH (AIT, ViennaUP, Vienna Business Agency desteğiyle)"
+    },
+    {
+      "id": "esa-forest-intelligence-hackathon-2027",
+      "baslik": "Forest Intelligence Hackathon 2027 (ESA)",
+      "tur": "Hackathon",
+      "alan": "Uzaktan algılama, yer gözlemi, LiDAR/ormancılık, jeo-uzamsal veri bilimi, iklim",
+      "tarih": "2027-05-11",
+      "tarih_metin": "11–13 Mayıs 2027",
+      "yer": "Frascati, İtalya",
+      "ucret": null,
+      "destek": "Resmi sayfada ücret, yol ya da konaklama desteği bilgisi yok. Sorular için events.organisation@esa.int adresine yazılabilir.",
+      "basvuru_son": null,
+      "kabul": "Başvurular ConfTool üzerinden alınıyor. ESA, Aralık 2026–Şubat 2027 arasında katılımcıları seçip bildiriyor (yaklaşık 25–30 kişi). Seçilenler ESA'dan bildirim alıyor.",
+      "neden_onemli": "ESA'nın ESRIN merkezinde yapılan yüz yüze bir hackathon. Sentinel/LiDAR verisi ve bulut araçlarıyla orman izleme prototipi geliştiriliyor. Doktora ve erken kariyer odaklı ama geliştiricilere de açık. ESA'dan alınacak bir kabul vize dosyasını güçlendirir, kapanış tarihi yayımlanmadığı için erken başvurmak gerekir.",
+      "url": "https://forestintelligence2027.apex.esa.int/en",
+      "kaynak": "ESA (EO4Society / APEx)"
+    },
+    {
+      "id": "esa-eo-natural-hazards-training-2027",
+      "baslik": "Earth Observation for Natural Hazards Training Course (ESA)",
+      "tur": "Atölye/Kurs",
+      "alan": "Yer gözlemi, optik ve SAR, yapay zekâ, sel/heyelan/deprem riski",
+      "tarih": "2027-04-26",
+      "tarih_metin": "26–30 Nisan 2027",
+      "yer": "Pescara, İtalya",
+      "ucret": null,
+      "destek": null,
+      "basvuru_son": null,
+      "kabul": "Kayıt bilgileri ve kurs sitesi resmi sayfaya göre Ocak 2027 ortasında yayımlanacak. Açılınca başvuru koşullarını kontrol et.",
+      "neden_onemli": "ESA'nın Gabriele d'Annunzio Üniversitesi ile birlikte düzenlediği 5 günlük kurs. Ders, uygulama ve arazi çalışması içeriyor. Konusu (SAR/optik ile sel, heyelan, deprem) İnşaat ve Geomatik altyapısına doğrudan uyuyor.",
+      "url": "https://eo4society.esa.int/event/earth-observation-for-natural-hazards-training-course/",
+      "kaynak": "ESA, Gabriele d'Annunzio Üniversitesi ve International Research School of Planetary Sciences"
     }
   ]
 }

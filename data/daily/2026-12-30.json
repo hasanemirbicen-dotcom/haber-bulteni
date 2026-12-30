@@ -1,0 +1,178 @@
+{
+  "news": {
+    "kur": {
+      "usd_try": "≈51,70",
+      "eur_try": "≈55,09",
+      "tarih": "2026-12-30",
+      "kaynak": "Bloomberg HT",
+      "url": "https://www.bloomberght.com/doviz",
+      "not": "Bloomberg HT, 30.12.2026 08:01: USD/TRY 51,7027 (+%0,05; önceki kapanış 51,6752), EUR/TRY 55,0852 (+%0,26; önceki kapanış 54,9414)."
+    },
+    "items": [
+      {
+        "kategori": "Ekonomi",
+        "baslik": "Dolar 51,70, euro 55,09 liradan güne başladı",
+        "ozet": "Bloomberg HT verilerine göre 30 Aralık sabahı 08:01 itibarıyla USD/TRY %0,05 artışla 51,7027, EUR/TRY ise %0,26 artışla 55,0852 seviyesinde.",
+        "kaynak": "Bloomberg HT",
+        "url": "https://www.bloomberght.com/doviz"
+      },
+      {
+        "kategori": "Ekonomi",
+        "baslik": "Borsa İstanbul'da güçlü yükseliş: BIST 100 %3,92 değer kazandı",
+        "ozet": "BIST 100 endeksi 29 Aralık'ı 432,58 puan artışla 11.475,92 puandan tamamladı; işlem hacmi 138,3 milyar lira oldu. Analistler, ABD-Küba geriliminin yönetilebilir kalacağı beklentisinin jeopolitik risk endişelerini bir ölçüde hafiflettiğini belirtti.",
+        "kaynak": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4174891"
+      },
+      {
+        "kategori": "Ekonomi",
+        "baslik": "YEKA GES-2026 ve RES-2026 sözleşmeleri imzalandı: 2.285 MW kapasite",
+        "ozet": "Enerji Bakanlığı'nın güneş (11 proje, 785 MW) ve rüzgâr (7 proje, 1.500 MW) yarışmalarının sözleşmeleri imzalandı. 18 sahada toplam 2.285 MW kapasite tahsis edildi; katkı payı KDV dahil 113,4 milyon euro.",
+        "kaynak": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/ekonomi/yeka-ges-2026-ve-res-2026-yarismalarinin-sozlesmeleri-imzalandi/4174775"
+      },
+      {
+        "kategori": "Türkiye",
+        "baslik": "Van Muradiye'de kalıcı konutların yapımına ilkbaharda başlanacak",
+        "ozet": "İçişleri Bakanı Mustafa Çiftçi, 20-21 Aralık depremlerinin ardından hasar tespitinin tamamlandığını, 669 konut ve 667 ahır olmak üzere 1.336 bağımsız birimin orta ve üzeri hasar aldığını açıkladı. Kalıcı konutların Eylül 2027'de teslimi hedefleniyor; bölgeye toplam 190 milyon lira kaynak aktarıldı.",
+        "kaynak": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/gundem/bakan-ciftci-vanin-muradiye-ilcesinde-kalici-konutlarin-yapimina-ilkbaharda-baslanacak/4174954"
+      },
+      {
+        "kategori": "Türkiye",
+        "baslik": "Konya'da kısmen çöken binayla ilgili şantiye şefi ve fenni mesul gözaltında",
+        "ozet": "21 Aralık gecesi Karatay'da 6 katlı Talha Apartmanı'nın kısmen çökmesi sonucu 3 kişi ölmüş, 10 kişi yaralanmıştı. Soruşturmada şantiye şefi ve fenni mesulün de aralarında bulunduğu 3 şüpheli daha gözaltına alındı.",
+        "kaynak": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/gundem/konyada-6-katli-binanin-kismen-cokmesine-iliskin-3-supheli-daha-gozaltina-alindi/4174847"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "Küba, Havana saldırısının ardından ABD ile diplomatik ilişkileri askıya aldı",
+        "ozet": "Küba, ABD diplomatlarını sınır dışı edeceğini ve sınır dışı etme uçuşlarını durduracağını açıkladı; BM Güvenlik Konseyi Çin, Rusya ve Küba'nın talebiyle acil toplandı. ABD'de Temsilciler Meclisi Başkanı adayı Hakeem Jeffries, yeni Kongre'nin savaş yetkileri kararını 'derhal' oylayacağını söyledi.",
+        "kaynak": "Democracy Now!",
+        "url": "https://www.democracynow.org/2026/12/29/headlines"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "Hürmüz Boğazı'nda gerilim: Brent petrol 91 doların üzerine çıktı",
+        "ozet": "Pentagon, Hürmüz Boğazı'nda bir İran mayın döşeme dronunu daha imha ettiğini açıkladı; İran ise bölgede beş tankerin alev aldığını bildirdi. Brent petrol varil başına 91 doları aştı.",
+        "kaynak": "Democracy Now!",
+        "url": "https://www.democracynow.org/2026/12/29/headlines"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "Putin, Finlandiya hava sahasına giren füze için 'teknik arıza' dedi",
+        "ozet": "Rusya'nın Ukrayna'ya yönelik dron ve füze saldırılarında 24 saatte en az 8 kişi hayatını kaybetti. Putin, Finlandiya'ya giren ve Fin jetlerince düşürülen füzenin 'teknik arıza' nedeniyle rotadan çıktığını kabul etti.",
+        "kaynak": "Democracy Now!",
+        "url": "https://www.democracynow.org/2026/12/29/headlines"
+      },
+      {
+        "kategori": "Bilim/Teknoloji",
+        "baslik": "Kıyı kentleri iklim aşırılıklarının üçlü tehdidiyle karşı karşıya",
+        "ozet": "NYU liderliğinde Frontiers in Science'ta yayımlanan ilk küresel analiz, 2100'e kadar kentlerin aşırı sıcak, aşırı yağış ve deniz seviyesi yükselmesine aynı anda maruz kalacağını gösteriyor. 2100'de kentlerde 6,4–7,4 milyar kişinin yaşaması bekleniyor; risklerin büyüklüğü büyük ölçüde emisyon senaryosuna bağlı.",
+        "kaynak": "BrightSurf / Frontiers in Science",
+        "url": "https://www.brightsurf.com/news/LVDON5YL/coastal-cities-face-future-environmental-triple-threat-new-study-shows.html"
+      },
+      {
+        "kategori": "Bilim/Teknoloji",
+        "baslik": "ABD'de Tesla kapı kolu soruşturması 3,7 milyon araca genişletildi",
+        "ozet": "NHTSA, düşük akü voltajında elektronik kapı kollarının çalışmayıp yolcuları içeride mahsur bıraktığı şikâyetleri üzerine soruşturmayı Model S, X, 3, Y ve Cybertruck'ı kapsayan yaklaşık 3,7 milyon araca genişletti ve mühendislik analizi başlattı.",
+        "kaynak": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/ekonomi/nhtsa-teslanin-kapi-kollarina-yonelik-sorusturmasini-genisletti/4174919"
+      }
+    ]
+  },
+  "istanbul": {
+    "items": [
+      {
+        "tur": "Konser",
+        "baslik": "CRR Caz Orkestrası Yeni Yıl Konseri",
+        "aciklama": "CRR'nin 2026 sezon kapanışı; trompetçiler Summer Camargo ve Tolga Bilgin solist olarak sahnede.",
+        "saat": "20:00",
+        "mekan": "CRR, Şişli (salon bilgisi için kaynağa bakın)",
+        "ucret": "98 / 198 TL",
+        "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-cumartesi/sarkili-dansli-veda-43425833"
+      },
+      {
+        "tur": "Konser",
+        "baslik": "TRT İstanbul Radyosu Hafif Müzik ve Caz Orkestrası",
+        "aciklama": "Şef Cem Tuncer yönetiminde cazın farklı dönemlerinden eserler; konser TRT Radyo 3'ten canlı yayımlanacak.",
+        "saat": "20:00",
+        "mekan": "AKM Tiyatro Salonu, Beyoğlu",
+        "ucret": null,
+        "url": "https://www.birgun.net/haber/akm-yeni-yili-konser-ve-dans-gosterileriyle-karsiliyor-754092"
+      },
+      {
+        "tur": "Konser",
+        "baslik": "İstanbul Devlet Opera ve Balesi – Yeni Yıl Konseri",
+        "aciklama": "Opera ve operetlerden aryalar, düetler, bale bölümleri, valsler, marşlar ve Türk müziği bestelerinden oluşan yeni yıl programı.",
+        "saat": "20:00",
+        "mekan": "AKM Türk Telekom Opera Salonu, Beyoğlu",
+        "ucret": null,
+        "url": "https://www.birgun.net/haber/akm-yeni-yili-konser-ve-dans-gosterileriyle-karsiliyor-754092"
+      },
+      {
+        "tur": "Konser",
+        "baslik": "Kenan Doğulu – Symphonity",
+        "aciklama": "Kenan Doğulu şarkılarını senfonik düzenlemelerle seslendiriyor.",
+        "saat": "21:00",
+        "mekan": "Zorlu PSM Turkcell Sahnesi, Beşiktaş",
+        "ucret": "3.500–13.500 TL",
+        "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-cumartesi/sarkili-dansli-veda-43425833"
+      },
+      {
+        "tur": "Konser",
+        "baslik": "Yalın – Bir Büyülü Yeni Yıl Gecesi",
+        "aciklama": "Yalın'ın yeni yıl öncesi özel konseri.",
+        "saat": "21:00",
+        "mekan": "Volkswagen Arena, Sarıyer",
+        "ucret": "3.250–4.250 TL",
+        "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-cumartesi/sarkili-dansli-veda-43425833"
+      },
+      {
+        "tur": "Konser",
+        "baslik": "Nancy Ajram İstanbul Konseri",
+        "aciklama": "Lübnanlı yıldız Nancy Ajram, Stars on Board organizasyonuyla iki yıl aradan sonra İstanbul'da sahne alıyor.",
+        "saat": "20:30",
+        "mekan": "ORA Arena, İstanbul",
+        "ucret": null,
+        "url": "https://www.birgun.net/haber/nancy-ajram-iki-yil-sonra-tekrar-istanbul-da-753707"
+      },
+      {
+        "tur": "Tiyatro",
+        "baslik": "İstila – İBB Şehir Tiyatroları",
+        "aciklama": "Jonas Hassen Khemiri'nin, Selin Türkmen'in yönettiği dört oyunculu kara mizahi; kimlik, aidiyet ve önyargıyı hicvediyor (30 Aralık yılın son temsili).",
+        "saat": null,
+        "mekan": "Müze Gazhane Meydan Sahne, Kadıköy",
+        "ucret": null,
+        "url": "https://www.milliyet.com.tr/yerel-haberler/istanbul/ibb-sehir-tiyatrolarinin-yeni-oyunu-istila-iz-7728369"
+      },
+      {
+        "tur": "Sergi",
+        "baslik": "Akıp Giden Şehir – İstanbul Modern",
+        "aciklama": "33 sanatçının 56 yapıtıyla İstanbul'un 18. yüzyıldan bugüne su, mimari ve kent kültürü üzerinden dönüşümünü anlatan sergi (27 Haziran 2027'ye kadar).",
+        "saat": null,
+        "mekan": "İstanbul Modern, Karaköy, Beyoğlu",
+        "ucret": null,
+        "url": "https://tr.euronews.com/2026/11/20/istanbulun-suyla-sekillenen-bellegi-istanbul-modernde-akip-giden-sehir"
+      },
+      {
+        "tur": "Sergi",
+        "baslik": "Pera Müzesi – Frank Bowling: Yaratım ve Yıkım ve Cumhuriyetin Kamera Arkası",
+        "aciklama": "Frank Bowling'in İstanbul'daki ilk sergisi ve koleksiyon sergileri; çarşamba günleri öğrencilere giriş ücretsiz.",
+        "saat": "10:00–19:00",
+        "mekan": "Pera Müzesi, Beyoğlu",
+        "ucret": "Tam 450 TL, indirimli 250 TL; çarşamba öğrencilere ücretsiz",
+        "url": "https://www.peramuzesi.org.tr/"
+      },
+      {
+        "tur": "Yılbaşı etkinliği",
+        "baslik": "İstanbul Cevahir Yeni Yıl Etkinlikleri (son gün)",
+        "aciklama": "18–30 Aralık arasındaki konser, yılbaşı korteji ve illüzyon gösterilerinin son günü; ücretsiz etkinlikler için CEVO uygulamasından QR kayıt gerekiyor.",
+        "saat": null,
+        "mekan": "İstanbul Cevahir AVM, Şişli",
+        "ucret": "Ücretsiz (CEVO kaydıyla)",
+        "url": "https://www.haberturk.com/bilgi/foto/istanbul-yilbasi-etkinlikleri-2027-ucretsiz-konserler-ve-yilbasi-pazarlari-nerede-ibb-yilbasi-konseri-olacak-mi-3937484"
+      }
+    ]
+  }
+}
