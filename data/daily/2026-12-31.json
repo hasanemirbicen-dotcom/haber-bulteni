@@ -1,0 +1,178 @@
+{
+  "news": {
+    "kur": {
+      "usd_try": "≈51,83",
+      "eur_try": "≈54,95",
+      "tarih": "2026-12-31",
+      "kaynak": "Bloomberg HT",
+      "url": "https://www.bloomberght.com/doviz",
+      "not": "Bloomberg HT, 31.12.2026 08:00: USD/TRY 51,8335 (+%0,11; önceki kapanış 51,7751), EUR/TRY 54,9525 (−%0,09; önceki kapanış 55,0043)."
+    },
+    "items": [
+      {
+        "kategori": "Ekonomi",
+        "baslik": "Dolar 51,83, euro 54,95 liradan güne başladı",
+        "ozet": "Bloomberg HT verilerine göre 31 Aralık sabahı 08:00 itibarıyla USD/TRY %0,11 artışla 51,8335, EUR/TRY ise %0,09 düşüşle 54,9525 seviyesinde.",
+        "kaynak": "Bloomberg HT",
+        "url": "https://www.bloomberght.com/doviz"
+      },
+      {
+        "kategori": "Ekonomi",
+        "baslik": "Borsa İstanbul günü yükselişle kapattı: BIST 100 11.516,85",
+        "ozet": "BIST 100 endeksi 30 Aralık'ı %0,36 artışla 11.516,85 puandan tamamladı.",
+        "kaynak": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4176029"
+      },
+      {
+        "kategori": "Ekonomi",
+        "baslik": "BDDK, bankaların değerleme ve kredi işlemlerindeki parasal sınırları yükseltti",
+        "ozet": "Bankacılık Düzenleme ve Denetleme Kurumu, bankaların gayrimenkul değerlemesi ve kredi işlemlerinde uygulanan parasal sınır ve oranları güncel ekonomik koşullara göre artırdı.",
+        "kaynak": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/ekonomi/bddk-bankalarin-degerleme-ve-kredi-islemlerindeki-parasal-sinirlari-yukseltti/4176191"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "ABD, Türkiye'nin S-400 adımını memnuniyetle karşıladı",
+        "ozet": "AA'nın haberine göre Türkiye S-400 hava savunma sisteminden vazgeçti ve sistemler ülkeden çıkarıldı. ABD Dışişleri Bakanlığı bunu \"önemli bir ilerleme\" olarak nitelendirdi; ABD mevzuatına (NDAA dahil) bağlı olarak F-35 işbirliğinin yeniden gündeme gelebileceğini belirtti.",
+        "kaynak": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/dunya/abd-yonetimi-turkiye-nin-s-400lere-iliskin-adimini-memnuniyetle-karsiladiklarini-acikladi/4176252"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "Küba lideri Diaz-Canel: \"Boyun eğmeyeceğiz\"",
+        "ozet": "ABD'nin Küba'ya yönelik saldırılarının ardından Devlet Başkanı Miguel Diaz-Canel teslim olmayacaklarını söyledi; BM Güvenlik Konseyi'nde ABD'yi destekleyen Arjantin ve Kolombiya'yı eleştirdi, saldırıların bir silah programını hedef aldığı iddiasını reddetti.",
+        "kaynak": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/dunya/kuba-lideri-diaz-canelden-abdye-boyun-egmeyecegiz-mesaji/4176284"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "NYT: İsrail'in İran'daki saldırılarında en az 400 sivil öldü",
+        "ozet": "New York Times'a dayandırılan habere göre İsrail'in İran'da çoğunlukla evleri hedef alan saldırılarında en az 400 sivil hayatını kaybetti; İsrail basını İran veya Hizbullah'tan olası saldırılara karşı yüksek alarmın sürdüğünü yazdı.",
+        "kaynak": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/dunya/nyt-israilin-iranda-cogunlukla-evleri-hedef-alan-saldirilarinda-en-az-400-sivil-hayatini-kaybetti/4176280"
+      },
+      {
+        "kategori": "Türkiye",
+        "baslik": "Doğu illerinde kar nedeniyle eğitime bir gün ara",
+        "ozet": "Kar ve olumsuz hava nedeniyle Kars ile Hakkari'nin merkez, Yüksekova ve Şemdinli ilçelerinde, Van'ın Çaldıran ve Başkale, Muş'un Malazgirt ve Bulanık ilçelerinde ve Iğdır Tuzluca'da 22 köyde 31 Aralık'ta okullar tatil edildi.",
+        "kaynak": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/gundem/bazi-illerde-kar-nedeniyle-egitime-bir-gun-ara-verildi/4176135"
+      },
+      {
+        "kategori": "Türkiye",
+        "baslik": "CİMER'e 2026'da 7 milyon 525 bin başvuru yapıldı",
+        "ozet": "Cumhurbaşkanlığı İletişim Merkezi'ne (CİMER) 2026 yılı boyunca toplam 7 milyon 525 bin başvuru ulaştı.",
+        "kaynak": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/gundem/cimere-2026da-7-milyon-525-bin-basvuru-yapildi/4176041"
+      },
+      {
+        "kategori": "Bilim/Teknoloji",
+        "baslik": "Musk: Tesla, Anthropic ile uzun vadeli kullanım anlaşması imzaladı",
+        "ozet": "Elon Musk, Tesla'nın Anthropic ile uzun vadeli bir kullanım anlaşması yaptığını açıkladı; SpaceX mühendislerinin Grok'u eğitmek için Anthropic modellerini gizlice kullandığı yönündeki New York Times haberine itiraz etti.",
+        "kaynak": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/bilim-teknoloji/elon-musk-teslanin-anthropic-ile-uzun-vadeli-bir-kullanim-anlasmasi-imzaladigini-acikladi/4176254"
+      },
+      {
+        "kategori": "Bilim/Teknoloji",
+        "baslik": "ASELSAN ile SSB arasında 274,4 milyon dolarlık sözleşme",
+        "ozet": "ASELSAN ile Savunma Sanayii Başkanlığı arasında 274,4 milyon dolar tutarında yeni bir sözleşme imzalandı.",
+        "kaynak": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/bilim-teknoloji/aselsan-ile-ssb-arasinda-274-4-milyon-dolarlik-sozlesme-imzalandi/4175286"
+      }
+    ]
+  },
+  "istanbul": {
+    "items": [
+      {
+        "tur": "Sergi",
+        "baslik": "İş Bankası Resim Heykel Müzesi – ücretsiz girişin son günü",
+        "aciklama": "19–31 Aralık arasında ücretsiz; \"Türk Resmini İzlemek\" kalıcı sergisi ve \"1914 Kuşağı: Tanıdığımız Ressamlar\" geçici sergisi. Yılbaşı arifesi saatlerini müzeden teyit edin.",
+        "saat": null,
+        "mekan": "Türkiye İş Bankası Resim Heykel Müzesi, İstiklal Caddesi, Beyoğlu",
+        "ucret": "Ücretsiz",
+        "url": "https://www.cumhuriyet.com.tr/kultur-sanat/is-bankasi-resim-heykel-muzesi-yil-sonuna-kadar-ucretsiz-2567107"
+      },
+      {
+        "tur": "Festival",
+        "baslik": "QNB Terminal Kadıköy – Winter Together (son gün)",
+        "aciklama": "Açık hava kış pazarının son günü; yılbaşı gecesi Komünite alanında Murat Beşer ve Berke Yavuz plak DJ setleri.",
+        "saat": null,
+        "mekan": "QNB Terminal Kadıköy",
+        "ucret": null,
+        "url": "https://www.haberturk.com/bilgi/foto/istanbul-yilbasi-etkinlikleri-2027-ucretsiz-konserler-ve-yilbasi-pazarlari-nerede-ibb-yilbasi-konseri-olacak-mi-3937484"
+      },
+      {
+        "tur": "Festival",
+        "baslik": "Zorlu Yılbaşı Festivali (son gün)",
+        "aciklama": "Alışveriş stantları, yeme-içme noktaları, atlıkarınca, Mini Zone ve Game Zone; festival 31 Aralık'ta sona eriyor.",
+        "saat": null,
+        "mekan": "Zorlu Center, Beşiktaş",
+        "ucret": null,
+        "url": "https://www.haberturk.com/bilgi/foto/istanbul-yilbasi-etkinlikleri-2027-ucretsiz-konserler-ve-yilbasi-pazarlari-nerede-ibb-yilbasi-konseri-olacak-mi-3937484"
+      },
+      {
+        "tur": "Festival",
+        "baslik": "Galataport Yeni Yıl Pazarı",
+        "aciklama": "Müzik, gösteriler, atölyeler ve yeme-içme alanları; 3 Ocak 2027'ye kadar. Buz Pavyonu'nda buz pateni seansı 950 TL.",
+        "saat": null,
+        "mekan": "Galataport İstanbul, Beyoğlu",
+        "ucret": "Buz pateni 950 TL/seans",
+        "url": "https://www.haberturk.com/bilgi/foto/istanbul-yilbasi-etkinlikleri-2027-ucretsiz-konserler-ve-yilbasi-pazarlari-nerede-ibb-yilbasi-konseri-olacak-mi-3937484"
+      },
+      {
+        "tur": "Festival",
+        "baslik": "Tersane İstanbul Winter Town",
+        "aciklama": "İki katlı atlıkarınca, kar gösterileri, canlı müzik, yürüyen bando ve akrobasi; bazı gösteriler ücretsiz, buz pateni biletli. 10 Ocak 2027'ye kadar.",
+        "saat": null,
+        "mekan": "Tersane İstanbul, Haliç",
+        "ucret": "Bazı gösteriler ücretsiz; buz pateni biletli",
+        "url": "https://www.haberturk.com/bilgi/foto/istanbul-yilbasi-etkinlikleri-2027-ucretsiz-konserler-ve-yilbasi-pazarlari-nerede-ibb-yilbasi-konseri-olacak-mi-3937484"
+      },
+      {
+        "tur": "Konser",
+        "baslik": "Candle Experience – Yeni Yıl mum ışığında konser",
+        "aciklama": "Galata'daki tarihi kilisede mum ışığında yeni yıl konseri; biletler çevrim içi bilet sitelerinde.",
+        "saat": "18:30 ve 20:00",
+        "mekan": "Kırım Anglikan Kilisesi, Galata",
+        "ucret": null,
+        "url": "https://www.milliyet.com.tr/yazarlar/asu-maro/muzikli-yeni-yil-takvimi-7727442"
+      },
+      {
+        "tur": "Konser",
+        "baslik": "Murat Uncuoğlu – Chalet Winter Fest Yılbaşı Gecesi",
+        "aciklama": "DJ Murat Uncuoğlu ile yılbaşı partisi.",
+        "saat": "22:30",
+        "mekan": "Swissôtel The Bosphorus, Beşiktaş",
+        "ucret": "2.500 TL",
+        "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-cumartesi/sarkili-dansli-veda-43425833"
+      },
+      {
+        "tur": "Konser",
+        "baslik": "Rafael Cerato – Yılbaşı gecesi",
+        "aciklama": "Brezilyalı DJ Rafael Cerato yılbaşı gecesi sahnede.",
+        "saat": "21:00",
+        "mekan": "Klein Phönix",
+        "ucret": "1.400–3.500 TL (backstage)",
+        "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-cumartesi/sarkili-dansli-veda-43425833"
+      },
+      {
+        "tur": "Sergi",
+        "baslik": "Denizaşırı: Özer Kabaş ve Zamanları",
+        "aciklama": "Salt Beyoğlu'nda yılın son haftası için önerilen sergi; 14 Mart 2027'ye kadar.",
+        "saat": null,
+        "mekan": "Salt Beyoğlu, İstiklal Caddesi",
+        "ucret": null,
+        "url": "https://www.gazetevatan.com/magazin/yil-bitmeden-istanbulda-sergi-gezelim-yilin-son-haftasi-icin-oneriler-2481561"
+      },
+      {
+        "tur": "Sergi",
+        "baslik": "Akıp Giden Şehir: İstanbul! – İstanbul Modern",
+        "aciklama": "İstanbul'un su, mimari ve kent kültürü üzerinden dönüşümünü anlatan sergi; 27 Haziran 2027'ye kadar. Yılbaşı arifesi saatlerini müzeden teyit edin.",
+        "saat": null,
+        "mekan": "İstanbul Modern, Karaköy",
+        "ucret": null,
+        "url": "https://www.gazetevatan.com/magazin/yil-bitmeden-istanbulda-sergi-gezelim-yilin-son-haftasi-icin-oneriler-2481561"
+      }
+    ]
+  }
+}

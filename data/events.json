@@ -463,6 +463,22 @@
       "neden_onemli": "ESA'nın Gabriele d'Annunzio Üniversitesi ile birlikte düzenlediği 5 günlük kurs. Ders, uygulama ve arazi çalışması içeriyor. Konusu (SAR/optik ile sel, heyelan, deprem) İnşaat ve Geomatik altyapısına doğrudan uyuyor.",
       "url": "https://eo4society.esa.int/event/earth-observation-for-natural-hazards-training-course/",
       "kaynak": "ESA, Gabriele d'Annunzio Üniversitesi ve International Research School of Planetary Sciences"
+    },
+    {
+      "id": "fib-2027-science-communication-video-competition",
+      "baslik": "fib Symposium 2027 – Science Communication Video Competition",
+      "tur": "Yarışma",
+      "alan": "Beton/betonarme yapılar, bilim iletişimi",
+      "tarih": "2027-06-07",
+      "tarih_metin": "Video gönderimi 2 Ocak – 30 Nisan 2027; ödüller fib Symposium 2027 sırasında (7–9 Haziran 2027), Dresden",
+      "yer": "Dresden, Almanya",
+      "ucret": null,
+      "destek": "Kaynakta belirtilmemiş; ilk üç takıma para ödülü (tutar yazmıyor), tüm katılımcılara sertifika",
+      "basvuru_son": "2027-04-30",
+      "kabul": "Videolar çevrim içi gönderiliyor; ödüller sempozyumda veriliyor. Davet mektubu, sempozyuma kayıt ve ücret ödemesinden sonra veriliyor (fib-2027.org); kazananlara özel destek olup olmadığı yazmıyor, office@fib-2027.org adresine sorulmalı.",
+      "neden_onemli": "Katılım kısıtı yok ve düşük maliyetli: beton/yapı konusunda genel kitleye yönelik bir video hazırlayıp gönderiyor. LC3 tezini anlatan bir video, Almanya'daki uluslararası beton sempozyumunda ödül alma ve görünürlük şansı verebilir.",
+      "url": "https://www.fib-2027.org/competitions",
+      "kaynak": "fib Symposium 2027 / TU Dresden"
     }
   ]
 }
