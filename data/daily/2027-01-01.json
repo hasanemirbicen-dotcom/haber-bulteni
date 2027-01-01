@@ -1,0 +1,126 @@
+{
+  "news": {
+    "kur": {
+      "usd_try": "≈51,83",
+      "eur_try": "≈54,68",
+      "tarih": "2027-01-01",
+      "kaynak": "Bloomberg HT",
+      "url": "https://www.bloomberght.com/doviz",
+      "not": "Bloomberg HT, 01.01.2027 07:58: USD/TRY 51,8349, EUR/TRY 54,6769 (yılbaşı tatili nedeniyle önceki kapanışla aynı; 31 Aralık sabahı EUR/TRY 54,95 idi)."
+    },
+    "items": [
+      {
+        "kategori": "Ekonomi",
+        "baslik": "Dolar 51,83, euro 54,68 liradan yeni yıla girdi",
+        "ozet": "Bloomberg HT verilerine göre 1 Ocak sabahı USD/TRY 51,8349, EUR/TRY 54,6769 seviyesinde; tatil nedeniyle piyasada hareket yok. Euro, bir gün önceki 54,95 seviyesinin altında.",
+        "kaynak": "Bloomberg HT",
+        "url": "https://www.bloomberght.com/doviz"
+      },
+      {
+        "kategori": "Türkiye",
+        "baslik": "Erzurum'da tur otobüsü şarampole devrildi: 23 ölü, 26 yaralı",
+        "ozet": "Diyarbakır'dan Tiflis'e giden tur otobüsü Erzurum-Tortum yolunda şarampole devrildi; firma sahibi dahil 23 kişi hayatını kaybetti, 26 kişi yaralandı. Tanıklar buzlu yol, aşırı hız ve emniyet kemeri takılmaması iddialarından söz etti; soruşturma sürüyor.",
+        "kaynak": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/gundem/erzurumda-tur-otobusunun-sarampole-devrildigi-kazada-23-kisi-hayatini-kaybetti-26-kisi-yaralandi/4176367"
+      },
+      {
+        "kategori": "Ekonomi",
+        "baslik": "2027 gelir vergisi dilimleri ve harç tutarları %27,83 artırıldı",
+        "ozet": "Gelir İdaresi 2027'de uygulanacak vergi, harç ve istisna tutarlarını %27,83 yeniden değerleme oranıyla güncelledi. Gelir vergisinin ilk dilimi 190 binden 240 bin liraya, günlük yemek istisnası 300'den 380 liraya çıktı.",
+        "kaynak": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/ekonomi/yeni-yilda-uygulanacak-gelir-vergisi-tarifesi-ile-vergi-ve-harc-tutarlari-aciklandi-/4177386"
+      },
+      {
+        "kategori": "Ekonomi",
+        "baslik": "Togg 2026'da 61.222 araç üretti",
+        "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Togg'un 2026'da 61.222 araç ürettiğini ve yollardaki Togg sayısının 150.052'ye ulaştığını açıkladı.",
+        "kaynak": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-toggun-2026-uretim-verilerini-paylasti/4177481"
+      },
+      {
+        "kategori": "Ekonomi",
+        "baslik": "Gabar'da günlük petrol üretimi 86.600 varille yılın rekorunu kırdı",
+        "ozet": "Enerji Bakanı Alparslan Bayraktar, Gabar'da günlük üretimin 86.600 varile ulaştığını (hedef 90 bin varil) ve yerli kömürden elektrik üretiminin bu yıl 33 milyar kWh'e çıktığını açıkladı.",
+        "kaynak": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/ekonomi/gabarda-gunluk-petrol-uretimi-86-bin-600-varile-ulasti/4177315"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "Türkiye, İsrail'in Suriye'deki saldırılarını kınadı",
+        "ozet": "Dışişleri Bakanlığı, İsrail'in Suriye'nin Dera ve Kuneytra vilayetlerindeki saldırılarını ve sivillere yönelik ihlallerini en güçlü şekilde kınadı; İsrail'in işgal ettiği topraklardan çekilmesini ve 1974 Ayrılma Anlaşması'na uymasını istedi.",
+        "kaynak": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/gundem/turkiye-israilin-suriyedeki-son-saldirilari-ile-sivillere-yonelik-ihlallerini-en-guclu-sekilde-kinadi/4177237"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "İtalya'da bazı bankalar siber saldırı endişesiyle çevrim içi hizmetleri durdurdu",
+        "ozet": "İtalyan bankalara dijital altyapı sağlayan CSE, tatil dönemindeki siber saldırı riskine karşı önlem olarak çevrim içi hizmetleri 31 Aralık 18.00'den 4 Ocak 07.00'ye kadar askıya aldı; süre, yapay zekâyla bulunması kolaylaşan açıkların kapatılmasında da kullanılacak.",
+        "kaynak": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/dunya/italyada-siber-saldiri-endisesiyle-bazi-bankalarin-cevrim-ici-hizmetleri-yilbasi-tatilinde-durduruldu/4177390"
+      },
+      {
+        "kategori": "Bilim/Teknoloji",
+        "baslik": "ABD: Yapay zekâ laboratuvarlarının matematiksel keşifleri bazı şifrelemeleri riske atıyor",
+        "ozet": "NSA, ODNI, CISA ve NIST ortak açıklamasında, ileri yapay zekâ laboratuvarlarının matematiksel keşiflerinin P-256 tabanlı eliptik eğri yöntemleri dahil bazı geleneksel şifrelemeleri riske attığını belirtti ve kuantum sonrası kriptografiye geçişin hızlandırılmasını istedi.",
+        "kaynak": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/bilim-teknoloji/abdde-yapay-zeka-laboratuvarlarinin-matematiksel-kesiflerinin-bazi-sifrelemeleri-riske-attigi-belirlendi/4176469"
+      },
+      {
+        "kategori": "Bilim/Teknoloji",
+        "baslik": "FCC, Starcloud'a yörüngede 88 bin veri merkezi uydusu izni verdi",
+        "ozet": "ABD Federal İletişim Komisyonu, Starcloud'un alçak Dünya yörüngesinde 88.000'e kadar veri merkezi uydusundan oluşan bir ağ kurmasını onayladı; kurulum 2033'te başlamalı, 2040'ta tamamlanmalı.",
+        "kaynak": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/bilim-teknoloji/abdden-starcloud-sirketine-yorungede-88-bin-veri-merkezi-isletme-izni/4177611"
+      }
+    ]
+  },
+  "istanbul": {
+    "items": [
+      {
+        "tur": "Ulaşım",
+        "baslik": "Yılbaşında Marmaray ve iki raylı hat ücretsiz",
+        "aciklama": "Cumhurbaşkanı Kararı ile 1 Ocak 2027'de İstanbul'da Marmaray, Sirkeci-Kazlıçeşme raylı sistem hattı ve Gayrettepe-İstanbul Havalimanı-Halkalı metro hattı ücretsiz (Başkentray ve İZBAN da ücretsiz). İETT ve İBB metroları için İBB duyurusunu kontrol edin.",
+        "saat": "Gün boyu",
+        "mekan": "Marmaray; Sirkeci-Kazlıçeşme; Gayrettepe-İstanbul Havalimanı-Halkalı metrosu",
+        "ucret": "Ücretsiz",
+        "url": "https://www.ntv.com.tr/turkiye/1-ocakta-marmaray-izban-ve-baskentray-ucretsiz-olacak-1757864"
+      },
+      {
+        "tur": "Festival",
+        "baslik": "Galataport'ta Yeni Yıl – Saat Kulesi Meydanı",
+        "aciklama": "30 Kasım – 3 Ocak arası yılbaşı pazarı: stantlar, müzik performansları, gösteriler, atölyeler ve yeme-içme alanları. Buz Pavyonu'nda paten seansı ayrıca ücretli.",
+        "saat": null,
+        "mekan": "Galataport İstanbul, Saat Kulesi Meydanı, Karaköy",
+        "ucret": "Pazar girişi için ücret belirtilmemiş; buz pateni seansı 950 TL",
+        "url": "https://www.haberturk.com/bilgi/foto/istanbul-yilbasi-etkinlikleri-2027-ucretsiz-konserler-ve-yilbasi-pazarlari-nerede-ibb-yilbasi-konseri-olacak-mi-3937484"
+      },
+      {
+        "tur": "Festival",
+        "baslik": "Tersane İstanbul Winter Town",
+        "aciklama": "10 Ocak'a kadar süren kış festivali: iki katlı atlıkarınca, kar gösterileri, canlı müzik, akrobasi gösterileri ve çocuk etkinlikleri; bazı gösteriler ücretsiz, buz pateni alanı biletli.",
+        "saat": null,
+        "mekan": "Tersane İstanbul, Haliç (Beyoğlu)",
+        "ucret": "Bazı gösteriler ücretsiz; bazı etkinlikler ücretli",
+        "url": "https://www.haberturk.com/bilgi/foto/istanbul-yilbasi-etkinlikleri-2027-ucretsiz-konserler-ve-yilbasi-pazarlari-nerede-ibb-yilbasi-konseri-olacak-mi-3937484"
+      },
+      {
+        "tur": "Bilgi",
+        "baslik": "Galata Köprüsü'nde Gazze yürüyüşü: yollar ve tramvay hatları kapalı",
+        "aciklama": "Yürüyüş nedeniyle Fatih ve Beyoğlu'nda Kennedy Caddesi (Çatladıkapı–Sirkeci) ve Dolmabahçe Gazhane Caddesi dahil birçok yol kapatılıyor; program bitene kadar T1 Kabataş–Beyazıt ve T5 Küçükpazar–Eminönü arasında tramvay çalışmayacak. Alternatif güzergâh: Atatürk Bulvarı ve Atatürk Köprüsü.",
+        "saat": "Program bitene kadar",
+        "mekan": "Galata Köprüsü, Eminönü–Karaköy",
+        "ucret": "Ücretsiz",
+        "url": "https://www.aa.com.tr/tr/gundem/istanbulda-gazze-yuruyusu-nedeniyle-bazi-yollar-trafige-kapatilacak/4177623"
+      },
+      {
+        "tur": "Bilgi",
+        "baslik": "Yılbaşı: müzeleri gitmeden kontrol edin; AKM programı yarın sürüyor",
+        "aciklama": "İstanbul Modern'in sitesi bugün \"Kapalı\" gösteriyor; 1 Ocak resmi tatil olduğu için birçok müze kapalı ya da kısa saatli. AKM'de yeni yıl programı 2 Ocak'ta sürüyor (11.00 genç kemancılar konseri, 20.00 İstanbul Devlet Opera ve Balesi Yeni Yıl Konseri).",
+        "saat": null,
+        "mekan": "AKM, Taksim",
+        "ucret": "Fiyatlar için akmistanbul.gov.tr",
+        "url": "https://www.birgun.net/haber/akm-yeni-yili-konser-ve-dans-gosterileriyle-karsiliyor-754092"
+      }
+    ]
+  }
+}
