@@ -1,5 +1,5 @@
 {
-  "son_tarama": "2026-12-31",
+  "son_tarama": "2027-01-01",
   "internships": [
     {
       "id": "iskur-ulusal-staj-2027",
@@ -16,7 +16,7 @@
       "kaynak": "İŞKUR / Haberkenti (süre uzatımı)",
       "url": "https://ulusalstajprogrami.iskur.gov.tr",
       "eklendi": "2026-11-24",
-      "dogrulandi": "2026-12-31"
+      "dogrulandi": "2027-01-01"
     },
     {
       "id": "cimsa-global-build-on-plus-2027",
@@ -50,7 +50,7 @@
       "kaynak": "LinkedIn (Clera üzerinden)",
       "url": "https://www.getclera.com/jobs/global-infrastructure/tunneling-engineer-internship",
       "eklendi": "2026-11-24",
-      "dogrulandi": "2026-12-31"
+      "dogrulandi": "2027-01-01"
     },
     {
       "id": "alumil-nextgen-istanbul",
@@ -84,7 +84,7 @@
       "kaynak": "Youthall",
       "url": "https://www.youthall.com/tr/yetenek-programlari/cimko-gencimko-yaz-staj-programi",
       "eklendi": "2026-11-24",
-      "dogrulandi": "2026-12-31"
+      "dogrulandi": "2027-01-01"
     },
     {
       "id": "akcansa-uzun-donem-insaat",
@@ -118,7 +118,7 @@
       "kaynak": "Youthall",
       "url": "https://www.youthall.com/tr/talent-programs/yapi-merkezi-digital-baret",
       "eklendi": "2026-11-28",
-      "dogrulandi": "2026-12-31"
+      "dogrulandi": "2027-01-01"
     },
     {
       "id": "cimsa-build-on-yaz-2027",
@@ -135,7 +135,7 @@
       "kaynak": "Youthall",
       "url": "https://www.youthall.com/en/talent-programs/cimsa-build-on-yaz-staj-programi",
       "eklendi": "2026-11-28",
-      "dogrulandi": "2026-12-31"
+      "dogrulandi": "2027-01-01"
     },
     {
       "id": "cimsa-colab-proje-mentorluk",
@@ -165,11 +165,11 @@
       "neden": "Çimento fabrikaları ve hazır beton tesislerinde sahada üretim/kalite deneyimi; LC3 çimento tezinle doğrudan ilişkili. Haftada 5 gün tesiste çalışma ve İstanbul dışında kalma gerektirdiği için ders yüküne göre değerlendirmelisin.",
       "gereksinimler": "4. sınıf öğrencisi, GNO 2,80 üzeri, iyi İngilizce, sigortanın okul tarafından karşılanması, staj lokasyonunda ikamet edebilmek.",
       "son_tarih": "2026-12-31",
-      "durum": "Açık",
+      "durum": "Kapandı",
       "kaynak": "Youthall",
       "url": "https://www.youthall.com/en/cimkocimento/gencimko-bahar-donemi-staj-programi_3/",
       "eklendi": "2026-12-07",
-      "dogrulandi": "2026-12-31"
+      "dogrulandi": "2027-01-01"
     },
     {
       "id": "ic-holding-ic-kusagi-staj-2027",
@@ -186,7 +186,7 @@
       "kaynak": "Youthall",
       "url": "https://www.youthall.com/en/talent-programs/ic-holding-ic-kusagi-staj-programi",
       "eklendi": "2026-12-10",
-      "dogrulandi": "2026-12-31"
+      "dogrulandi": "2027-01-01"
     },
     {
       "id": "iaeste-turkiye-yaz-2027",
@@ -203,7 +203,7 @@
       "kaynak": "İTÜ IAESTE",
       "url": "https://iaeste.itu.edu.tr/en/students/how-to-apply-for-students",
       "eklendi": "2026-12-13",
-      "dogrulandi": "2026-12-31"
+      "dogrulandi": "2027-01-01"
     },
     {
       "id": "enka-yaz-staj-2027",
@@ -254,7 +254,7 @@
       "kaynak": "Doğuş İnşaat kariyer sayfası",
       "url": "https://dogusinsaat.com.tr/en/internship-program",
       "eklendi": "2026-12-25",
-      "dogrulandi": "2026-12-31"
+      "dogrulandi": "2027-01-01"
     },
     {
       "id": "arup-europe-internship",
@@ -271,7 +271,24 @@
       "kaynak": "Arup",
       "url": "https://www.arup.com/careers/early-careers/internships/europe/",
       "eklendi": "2026-12-25",
-      "dogrulandi": "2026-12-31"
+      "dogrulandi": "2027-01-01"
+    },
+    {
+      "id": "witteveenbos-acik-staj-basvurusu",
+      "baslik": "Açık Staj Başvurusu (Open Internship Request)",
+      "sirket": "Witteveen+Bos",
+      "sehir": "Deventer (genel merkez) ve diğer ofisler, Hollanda; sınırlı sayıda yurt dışı ofis stajı",
+      "tur": "Dönemlik staj (genelde 6 ay, bazen 10 hafta)",
+      "cv": "Construction Management",
+      "uygunluk": "Orta",
+      "neden": "Hollanda'nın büyük su, altyapı ve çevre mühendisliği danışmanlarından birine motivasyon mektubuyla açık staj başvurusu yapılabiliyor; hidroloji/akışkanlar dersleri ve GIS deneyimin su-altyapı ekipleri için artı. Hollanda dışındaki üniversite öğrencilerinin kabul edilip edilmediği sayfada yazmıyor, başvurmadan önce sormalısın.",
+      "gereksinimler": "Motivasyon mektubu (hangi alanda çalışmak istediğin); eşleşme olursa mülakat. Ödenek ve yol masrafı veriliyor. Yabancı öğrenci/üniversite şartı belirtilmemiş.",
+      "son_tarih": null,
+      "durum": "Açık",
+      "kaynak": "Witteveen+Bos",
+      "url": "https://witteveenbos.com/career/students/internship/",
+      "eklendi": "2027-01-01",
+      "dogrulandi": "2027-01-01"
     }
   ]
 }
