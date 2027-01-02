@@ -1,0 +1,98 @@
+{
+  "news": {
+    "kur": {
+      "usd_try": "≈51,80",
+      "eur_try": "≈54,68",
+      "tarih": "2027-01-02",
+      "kaynak": "Bloomberg HT",
+      "url": "https://www.bloomberght.com/doviz",
+      "not": "Bloomberg HT, 02.01.2027 08:01: USD/TRY 51,8036, EUR/TRY 54,6769 (hafta sonu/tatil nedeniyle piyasa sakin)."
+    },
+    "items": [
+      {
+        "kategori": "Dünya",
+        "baslik": "ABD ve İsrail İran'a yeni saldırılar başlattı; Fordo nükleer tesisi hedef alındı",
+        "ozet": "İran Atom Enerjisi Kurumu, Kum'daki Fordo nükleer tesisinin ABD ve İsrail tarafından saldırıya uğradığını açıkladı. İran ordusu da bölgedeki ABD üslerine yönelik \"Fecr İHA Operasyonu\" başlattığını duyurdu.",
+        "kaynak": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/dunya/iran-atom-enerjisi-kurumu-fordo-nukleer-tesisi-abd-ve-israil-tarafindan-saldiriya-ugradi/4178949"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "ABD, İran'daki bir adaya yaklaşık 10 tonluk GBU-43/B bombası attı",
+        "ozet": "ABD ordusu, \"Epic Fury\" adlı yeni saldırıların ilk saatinde, Devrim Muhafızlarının Hürmüz Boğazı'ndaki ticari gemileri tehdit etmek için kullandığını öne sürdüğü bir adaya \"tüm bombaların anası\" olarak bilinen yaklaşık 9.800 kg'lık bombayı attığını açıkladı.",
+        "kaynak": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/dunya/abd-ordusu-irana-yonelik-saldirida-bir-adaya-yaklasik-10-tonluk-tum-bombalarin-anasi-atildi/4178917"
+      },
+      {
+        "kategori": "Türkiye",
+        "baslik": "Galata Köprüsü'nde yılbaşı Filistin'e destek yürüyüşü",
+        "ozet": "TÜGVA öncülüğünde yılın ilk günü düzenlenen yürüyüşte katılımcılar Ayasofya, Sultanahmet, Fatih ve Süleymaniye camilerinden Galata Köprüsü'ne yürüdü; organizatörler yaklaşık 670 bin kişinin katıldığını açıkladı.",
+        "kaynak": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/gundem/filistine-destek-eylemi-icin-yaklasik-670-bin-kisi-galata-koprusunde-bulustu/4177657"
+      },
+      {
+        "kategori": "Türkiye",
+        "baslik": "Van Muradiye'de depremler nedeniyle okullar bir hafta tatil",
+        "ozet": "20 ve 21 Aralık'taki 5,7 ve 5,4 büyüklüğündeki depremlerin ardından Muradiye'deki tüm resmi ve özel okullarda 4–8 Ocak arasında eğitime ara verildi.",
+        "kaynak": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesinde-depremler-nedeniyle-okullar-bir-hafta-tatil-edildi/4178138"
+      },
+      {
+        "kategori": "Türkiye",
+        "baslik": "2026'da 21 tünel ve 161 köprü tamamlandı",
+        "ozet": "Ulaştırma Bakanı Uraloğlu'na göre 2026'da toplam 62,8 km uzunluğunda 21 tünel ve 28,7 km uzunluğunda 161 köprü bitirildi; Türkiye'de tünel uzunluğu 909 km'ye, köprü-viyadük uzunluğu 847 km'ye ulaştı.",
+        "kaynak": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/ekonomi/gecen-yil-21-tunel-ve-161-kopru-tamamlandi/4177972"
+      },
+      {
+        "kategori": "Türkiye",
+        "baslik": "Demir yollarında 2026'da yaklaşık 294 milyon yolcu taşındı",
+        "ozet": "Yüksek hızlı trenler 12 milyonu aşkın yolcu taşırken Marmaray tek başına 223 milyon yolcuya hizmet verdi; yük taşımacılığı 26,2 milyon tona çıktı.",
+        "kaynak": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/ekonomi/demir-yollarinda-2026da-yaklasik-294-milyon-yolcu-seyahat-etti/4177782"
+      },
+      {
+        "kategori": "Ekonomi",
+        "baslik": "Şimşek: 2027'de öncelik yatırım, istihdam, üretim ve ihracat",
+        "ozet": "Hazine ve Maliye Bakanı Şimşek, 2026'da hedeflerden en büyük sapmanın enerji arz şoku kaynaklı enflasyonda yaşandığını belirtti; 2027'de büyümenin kademeli artmasını ve enflasyonun düşmesini beklediklerini söyledi.",
+        "kaynak": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/ekonomi/bakan-simsek-2027de-onceliklerimiz-yatirimi-istihdami-uretimi-ve-ihracati-desteklemek/4178046"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "Rusya ile Ukrayna arasındaki yılbaşı ateşkesi sona erdi",
+        "ozet": "ABD arabuluculuğundaki 48 saatlik ateşkes 2 Ocak'ta Moskova saatiyle 00.01'de bitti; taraflar birbirini binlerce ihlalle suçladı. Üçüncü geçici ateşkesin 6–8 Ocak arasında uygulanması bekleniyor.",
+        "kaynak": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-ilan-edilen-gecici-ateskes-sona-erdi/4178352"
+      },
+      {
+        "kategori": "Dünya",
+        "baslik": "Fransa'da Eric fırtınası: 550 bin hane elektriksiz",
+        "ozet": "Saatte 140 km'ye ulaşan rüzgârla 2 bölgede kırmızı alarm verildi; SNCF raylara 500–700 ağaç düştüğünü bildirdi ve ülkenin büyük bölümünde tren seferlerini kısıtladı.",
+        "kaynak": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/dunya/fransada-eric-firtinasi-nedeniyle-550-bin-hane-elektriksiz-kaldi/4178084"
+      },
+      {
+        "kategori": "Bilim/Teknoloji",
+        "baslik": "Çocukların sosyal medya erişimine sınırlamalar 2026'da yaygınlaştı",
+        "ozet": "AA derlemesine göre en yaygın yaş sınırı 16. Türkiye'de Kasım 2026'da yürürlüğe giren düzenleme 15 yaş altına hizmeti yasaklıyor; mevcut hesaplar 31 Mart 2027'ye kadar yaş doğrulaması yapmalı.",
+        "kaynak": "Anadolu Ajansı",
+        "url": "https://www.aa.com.tr/tr/bilim-teknoloji/cocuklarin-sosyal-medyaya-erisimini-sinirlama-hamleleri-2026da-hiz-kazandi/4177733"
+      }
+    ]
+  },
+  "istanbul": {
+    "items": [
+      {"tur": "Konser", "baslik": "İstanbul Devlet Opera ve Balesi Yeni Yıl Konseri", "aciklama": "Opera ve Bale'nin yeni yıl konseri 2 Ocak'ta yeniden sahnede.", "saat": null, "mekan": "AKM Türk Telekom Opera Salonu, Taksim", "ucret": null, "url": "https://www.cumhuriyet.com.tr/kultur-sanat/istanbul-da-yeni-yil-haftasi-kultur-sanat-rehberi-akm-den-muze-gazhane-ye-haftanin-en-dikkat-ceken-duraklari-2568856"},
+      {"tur": "Konser", "baslik": "Can Özhan ve Cumhuriyetin Gelecek Solistleri – Prime Kahve Konserleri", "aciklama": "Butik Konservatuvar Projesi kapsamında genç solistlerle kahve konseri.", "saat": null, "mekan": "AKM Türk Telekom Opera Salonu Alt Fuaye, Taksim", "ucret": null, "url": "https://www.cumhuriyet.com.tr/kultur-sanat/istanbul-da-yeni-yil-haftasi-kultur-sanat-rehberi-akm-den-muze-gazhane-ye-haftanin-en-dikkat-ceken-duraklari-2568856"},
+      {"tur": "Tiyatro", "baslik": "Fosforlu Cevriye (müzikal) – İBB Şehir Tiyatroları", "aciklama": "Şehir Tiyatroları'nın Fosforlu Cevriye müzikali 2 Ocak'ta sahnede.", "saat": null, "mekan": "Harbiye Muhsin Ertuğrul Sahnesi", "ucret": null, "url": "https://www.cumhuriyet.com.tr/kultur-sanat/istanbul-da-yeni-yil-haftasi-kultur-sanat-rehberi-akm-den-muze-gazhane-ye-haftanin-en-dikkat-ceken-duraklari-2568856"},
+      {"tur": "Tiyatro", "baslik": "Muallak – İstanbul Devlet Tiyatrosu", "aciklama": "Devlet Tiyatrosu'nun Muallak oyunu 2 Ocak'ta seyirciyle buluşuyor.", "saat": null, "mekan": "Mecidiyeköy Stüdyo Sahne", "ucret": null, "url": "https://www.cumhuriyet.com.tr/kultur-sanat/istanbul-da-yeni-yil-haftasi-kultur-sanat-rehberi-akm-den-muze-gazhane-ye-haftanin-en-dikkat-ceken-duraklari-2568856"},
+      {"tur": "Konser", "baslik": "Nağmedar: Segah, Müstear Bahri", "aciklama": "Klasik Türk müziği makamları üzerine konser programı.", "saat": null, "mekan": "Merkezefendi Darülkurrası, Zeytinburnu", "ucret": null, "url": "https://www.cumhuriyet.com.tr/kultur-sanat/istanbul-da-yeni-yil-haftasi-kultur-sanat-rehberi-akm-den-muze-gazhane-ye-haftanin-en-dikkat-ceken-duraklari-2568856"},
+      {"tur": "Gezi", "baslik": "Yedikule Hisarı Rehberli Gündüz Turları", "aciklama": "2–3 Ocak'ta Yedikule Hisarı'nda rehberli gündüz turları (5 yaş ve üzeri).", "saat": "Gündüz", "mekan": "Yedikule Hisarı, Fatih", "ucret": null, "url": "https://www.cumhuriyet.com.tr/kultur-sanat/istanbul-da-yeni-yil-haftasi-kultur-sanat-rehberi-akm-den-muze-gazhane-ye-haftanin-en-dikkat-ceken-duraklari-2568856"},
+      {"tur": "Konser", "baslik": "Emre Altuğ", "aciklama": "Emre Altuğ konseri.", "saat": "21.00", "mekan": "Jolly Joker Atakent Tema", "ucret": null, "url": "https://www.gazetebirlik.com/kultur-sanat/ocak-2027-konserleri-sehir-sehir-etkinlik-takvimi-ve-biletler/1130435"},
+      {"tur": "Konser", "baslik": "Dedublüman", "aciklama": "Dedublüman konseri.", "saat": "22.30", "mekan": "JJ Arena Ataşehir", "ucret": null, "url": "https://www.gazetebirlik.com/kultur-sanat/ocak-2027-konserleri-sehir-sehir-etkinlik-takvimi-ve-biletler/1130435"},
+      {"tur": "Festival", "baslik": "Galataport'ta Yeni Yıl – son iki gün", "aciklama": "30 Kasım – 3 Ocak arası yılbaşı pazarı: stantlar, müzik, atölyeler ve yeme-içme. Buz Pavyonu'nda paten ayrıca ücretli.", "saat": null, "mekan": "Galataport İstanbul, Saat Kulesi Meydanı, Karaköy", "ucret": "Pazar girişi için ücret belirtilmemiş; buz pateni seansı 950 TL", "url": "https://www.haberturk.com/bilgi/foto/istanbul-yilbasi-etkinlikleri-2027-ucretsiz-konserler-ve-yilbasi-pazarlari-nerede-ibb-yilbasi-konseri-olacak-mi-3937484"},
+      {"tur": "Sergi", "baslik": "Ara Güler – Master of Leica", "aciklama": "Ara Güler'in Leica fotoğraflarından oluşan sergi 18 Nisan 2027'ye kadar açık.", "saat": null, "mekan": "Ara Güler Müzesi, Bomontiada, Şişli", "ucret": null, "url": "https://www.cumhuriyet.com.tr/kultur-sanat/istanbul-da-yeni-yil-haftasi-kultur-sanat-rehberi-akm-den-muze-gazhane-ye-haftanin-en-dikkat-ceken-duraklari-2568856"}
+    ]
+  }
+}

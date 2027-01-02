@@ -479,6 +479,38 @@
       "neden_onemli": "Katılım kısıtı yok ve düşük maliyetli: beton/yapı konusunda genel kitleye yönelik bir video hazırlayıp gönderiyor. LC3 tezini anlatan bir video, Almanya'daki uluslararası beton sempozyumunda ödül alma ve görünürlük şansı verebilir.",
       "url": "https://www.fib-2027.org/competitions",
       "kaynak": "fib Symposium 2027 / TU Dresden"
+    },
+    {
+      "id": "open-data-hackdays-karlsruhe-2027",
+      "baslik": "Open Data HackDays 2027 (ODD27) – Karlsruhe",
+      "tur": "Hackathon",
+      "alan": "Açık veri, coğrafi veri, akıllı şehir, iklim uyumu",
+      "tarih": "2027-03-06",
+      "tarih_metin": "6–7 Mart 2027",
+      "yer": "Karlsruhe, Almanya",
+      "ucret": "Ücretsiz (\"Kostenfreie Anmeldung\"); \"Ticket to Hack\" ve \"Ticket to Learn\" seçenekleri var",
+      "destek": null,
+      "basvuru_son": null,
+      "kabul": "Kayıt pretix.eu üzerinden açık; seçim süreci veya davet mektubu belirtilmemiş. Etkinlik dili büyük olasılıkla Almanca (sayfada yazmıyor).",
+      "neden_onemli": "\"Open Data for Urban Future\" sloganıyla FZI House of Living Labs'ta açık veri ve coğrafi veriyle kentsel sorunlara çözüm üretilen ücretsiz bir Mart hackathonu; coğrafi veri, sensör teknolojisi ve iklim uyumu başlıkları geçiyor.",
+      "url": "https://ok-lab-karlsruhe.de/veranstaltungen/odd27/",
+      "kaynak": "OK Lab Karlsruhe (Code for Karlsruhe)"
+    },
+    {
+      "id": "q2-dataride-mannheim-2027",
+      "baslik": "Q2 DataRide 2027 – Bisiklet Ulaşımı Veri Hackathonu (Universität Mannheim)",
+      "tur": "Hackathon",
+      "alan": "Ulaşım, bisiklet altyapısı, hareketlilik verisi, yapay zekâ",
+      "tarih": "2027-04-16",
+      "tarih_metin": "16–17 Nisan 2027",
+      "yer": "Mannheim, Almanya",
+      "ucret": "Ücretsiz (\"Teilnahme kostenlos\")",
+      "destek": null,
+      "basvuru_son": null,
+      "kabul": "Kayıt henüz açılmadı (\"Anmeldeinformationen folgen noch\"); programlama bilgisi gerekmiyor. Duyuru Almanca, davet mektubu belirtilmemiş.",
+      "neden_onemli": "Mannheim Üniversitesi'nde yapılan, doğrudan ulaşım mühendisliğine dönük ücretsiz bir veri hackathonu: şehirdeki bisiklet ve işe gidiş akımları ile bisiklet yollarının güvenliğinin yapay zekâyla değerlendirilmesi.",
+      "url": "https://mannheim.adfc.de/hackathon",
+      "kaynak": "ADFC Mannheim"
     }
   ]
 }
